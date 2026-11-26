@@ -2,6 +2,57 @@
 
 ## Unreleased
 
+### 2026-11-26 — consolidación y verificación final del diagnóstico AIR-024
+
+- Integrados el informe y dictámenes previos y sincronizados los cinco documentos previstos, conservando las operaciones Docker del25/11 con sus fechas reales.
+- Verificados integridad de producto/herramientas/evidencias, informe histórico íntegro, enlaces y diff-check sin incidencias. Sin reejecutar auditoría, suites, proveedor o lifecycle Docker.
+- AIR-024 y AIR-023 permanecen Bloqueadas; checkpoint conservado y propuesta de otro reinicio pendiente de permiso específico. Sin instalación, modificación de producto, commit o push.
+
+
+### 2026-11-25 — recuperación Docker AIR-024 y sincronización del bloqueo
+
+- Registrados los intentos previos de adquisición/inicio y la recuperación controlada actual, conservando informes, entradas y evidencia Windows originales.
+- Ejecutadas las consultas de Docker/WSL y un único reinicio oficial con timeout: terminación inesperada, motor Linux no disponible y pipe ausente después. Documentado que info0 con campos vacíos/stderr no acredita salud; causa raíz sin demostrar y limitación del entorno mínimo separadas de hechos.
+- Sincronizados informe, VALIDATION, backlog y roadmap: AIR-024/AIR-023 Bloqueadas; imagen ya autorizada, ambos CLI Linux sin ejecutar y seguimiento conservado. Sin cambios de producto, herramientas instaladas, reset/prune/borrado, proveedores, commits o push.
+
+
+### 2026-11-24 — AIR-024, diagnóstico de validadores entregado con resolución bloqueada
+
+- Releída skill global íntegra y guía de validación; delegación efectiva a Security & QA, DevOps y Documentation. Identidades/guards y ambos CLI Windows reproducidos sin cambios: exit1 por constantes OS ausentes, antes de validar las entradas.
+- Confirmados Docker29.9.3 Linux/amd64 operativo sin imágenes locales, WSL solo docker-desktop sin Node en PATH y Git Bash con Node Windows. CI histórica del mismo HEAD consultada en lectura, sin ejecución nueva ni validadores de la skill.
+- Ampliado el [informe canónico](../docs/audits/AIR-023-PRODUCT-AUDIT.md), preservando íntegros el informe anterior y los artefactos estáticos. Sincronizados validación/planificación; AIR-024 y AIR-023 Bloqueadas hasta autorizar un runtime adicional y obtener ambos PASS oficiales. Plan local de imagen Node24 y contenedores limitados preparado, sin descargarlo ni ejecutarlo.
+- Sin cambios de producto, dependencias, infraestructura, skill global, proveedores, instalaciones, commits o push. Diagnóstico no equivale a certificación de seguridad.
+
+
+### 2026-11-24 — continuación integral AIR-023 entregada con bloqueo de cierre
+
+- Conservado el informe estático íntegro y sus artefactos; incorporadas ejecuciones reales21–24/11 de demo,280pruebas backend,53frontend y caso opt-in HTTP separado, typecheck/lint/build e integración de los tres endpoints.
+- Documentada revisión real Chrome: flujo de búsqueda/comparación,375/768/1440, teclado, axe con controles incompletos, métricas de desarrollo y tamaños comprimidos teóricos. Root completó carga/vacío/parcial/503 y conservó cinco capturas inspeccionadas sin alteración.
+- Registrado AIR023-V01: concordancia «1 alternativas», gravedad baja/P3, IMP-009 Propuesta sin implementar. No se confirma vulnerabilidad nueva ni conformidad WCAG completa.
+- Ambos validadores oficiales siguen código1 en Windows; AIR-023 Bloqueada y protocolo incomplete, con AIR-024 PropuestaP1 para resolver entorno sin quitar guards. Sin instalaciones, APIs, cambios de producto/infraestructura, commits o push.
+- Cerrados la sesión de navegador y los servidores propios, con identidad de procesos comprobada y puertos8080/5173libres. Se conserva seguimiento recuperable para el bloqueo pendiente.
+- Validador documental y guard propio satisfactorios:166archivos/43artefactos/11docs anteriores preservados, histórico exacto,5capturas idénticas,165enlaces/37anclas,437destinos globales y21tareas; diff-check0. Sin equivalencia con los CLI oficiales bloqueados.
+
+### 2026-11-21 — continuación de auditoría integral AIR-023 en curso
+
+- Reabierto AIR-023 por petición expresa para ejecutar demo local/pruebas existentes y completar revisión visual, responsive, accesible, funcional y de rendimiento, sin modificar producto ni infraestructura.
+- Conservados informe y artefactos estáticos anteriores; evidencias nuevas en continuación separada. El cierre previo se limita a entrega parcial, con protocolo security-audit incomplete por validadores Windows.
+- Delegadas realmente revisión Frontend, Backend y Security & QA; consolidación documental y verificaciones finales pendientes. Sin correcciones autorizadas, APIs externas, instalaciones globales o commits/push.
+
+### 2026-11-21 — entrega parcial de auditoría de seguridad AIR-023
+
+- Entregado [informe AIR-023](../docs/audits/AIR-023-PRODUCT-AUDIT.md) sobre frontend/backend, configuración y dependencias mediante security_qa y skill global security-audit; origen/huella y restricciones registrados.
+- Cuatro reconocimientos, seis hunters y tres críticos: 28 unidades/39 checks fuente,151archivos y3árboles. Dos huecos de cobertura detectados y revisados, cero candidatos o vulnerabilidades confirmadas; recomendaciones/riesgos futuros separados, sin autorizar implementaciones correctivas ni certificar ausencia de vulnerabilidades.
+- Ejecución del proyecto omitida al no acreditarse el sandbox OS completo. Ambas CLI oficiales bloqueadas por no-follow/nonblocking enWindows; protocolo estricto **incomplete**, comprobación semántica adicional PASS sin sustituirlo. Artefactos internos ignorados e informe versionable, sin herramientas nuevas.
+- AIR-023 Hecha solo para la entrega parcial permitida; revisión Orchestrator e integridad/enlaces/diff satisfactorios,166archivos protegidos; de15documentos previos,11idénticos y4rutas de planificación/validación actualizadas conservando su contenido anterior. AIR-022 sigue Propuesta. Sin código, APIs, producción, commits o push.
+
+### 2026-11-20 — diseño de persistencia AIR-017 completado
+
+- Decidida persistencia progresiva: demo sin PostgreSQL/ledger activo; consumo real, incluso un nodo, exige estado durable; varios procesos comparten el mismo almacén autoritativo. Sin aprovisionar servicios.
+- Añadidos diseño conceptual de cuatro grupos, guard transaccional compartido, reserva/ARMED/idempotencia/recuperación y ADR-0009; preferencia futura JDBC explícito frente a elegir JPA por defecto. Ninguna tabla, Java, SQL ejecutable o migración generados.
+- Matriz de19casos futuros separa unitarios, integración PostgreSQL, dos procesos/crash/restore y seguridad;42tests sintéticos/280previos no acreditan esas garantías. Propuesta AIR-022 sin iniciar.
+- Revisiones Database/Backend/QA/DevOps conformes, Documentation sincronizada y validación documental/hash/diff satisfactoria;166archivos previos intactos. AIR-017 Hecha solo como diseño. Permisos de proveedores y estado operativo durable siguen pendientes; sin APIs, dependencias, commits/push o implementación posterior.
+
 ### 2026-11-19 — promoción IMP-008 y núcleo sintético AIR-021 completado
 
 - Autorizado núcleo Java puro de admisión y estimación con dobles; contratos de cuota/intentos/coste, ledger atómico limitado y estados explícitos. Sin conectar al demo ni añadir dependencias o transporte.

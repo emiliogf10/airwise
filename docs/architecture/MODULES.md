@@ -74,7 +74,7 @@ JPA, Flyway y PostgreSQL están declarados, pero no justifican tablas. AIR-011 v
 | Historial/observaciones | Sin tabla aprobada; origen, ámbito, tiempos y borrado serían obligatorios | AIR-019 debe permitir retención/reutilización, incluida caché transitoria |
 | Presupuesto técnico | Reservas/contadores atómicos; durabilidad si despliegue lo exige | Integración y concurrencia autorizadas; separado del dominio de vuelos |
 
-Si se aprueba persistir el catálogo, la primera migración contendrá solo invariantes e índices justificados y se nombrará tras revisar migraciones existentes. AIR-017 concretará o ratificará el aplazamiento; no queda ejecutada. No diseñar ahora tablas de ciudades, ofertas, búsquedas o usuarios futuros.
+Si se aprueba persistir el catálogo en otra tarea, la primera migración contendrá solo invariantes e índices justificados y se nombrará tras revisar migraciones existentes. AIR-017 ratifica el aplazamiento de catálogo/demo y diseña únicamente el ledger técnico futuro; no ejecuta migraciones ni diseña tablas de ciudades, ofertas, búsquedas o usuarios futuros.
 
 ## Estructura inicial de paquetes propuesta en AIR-012
 
@@ -99,6 +99,12 @@ api/
 Los adaptadores HTTP transversales dependen de las APIs públicas de los cuatro módulos y del registro demo conectado en la composición raíz. El endpoint de catálogo puede combinar Airport con metadata DatasetDescriptor sin introducir dependencia de Airport hacia Search. api/demo es una frontera del proceso, no un quinto módulo de negocio. La composición raíz sigue en el proyecto existente.
 
 Los objetos de dominio carecen de anotaciones de Spring/JPA. Los DTO mantienen el contrato JSON y se mapean en API. Las fixtures pertenecen al adaptador demo. Si más adelante existe persistencia, sus entidades y repositorios quedarían en infraestructura del módulo que posea ese caso durable.
+
+## Persistencia acordada en AIR-017
+
+La demo mantiene catálogo/fixtures versionados y reconstrucción de búsqueda/comparación sin tablas. El núcleo `flightprovider.admission` de AIR-021 sigue Java puro, sin cableado al demo, y no recupera estado. [PERSISTENCE_STRATEGY](PERSISTENCE_STRATEGY.md) y [ADR-0009](../decisions/0009-progressive-persistence.md) proponen ledger durable para futuros proveedores, no una BD de negocio obligatoria.
+
+El futuro almacenamiento del ledger pertenece a infraestructura de Provider/Admission, con contrato durable explícito y sin entidades JPA compartidas con Search/Comparison/Airport. Backend posee contrato/aplicación/adaptador; Database modelo/invariantes/Flyway, coordinados. No se crea un nuevo módulo vacío ni se cambia el puerto actual. JDBC/SQL transaccional explícito es la opción recomendada para reservas críticas; JPA no se introduce por su mera presencia en POM.
 
 ## Estado de implementación y orden posterior
 

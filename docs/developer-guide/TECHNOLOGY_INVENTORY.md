@@ -6,6 +6,8 @@ Inventario inicial del **11/11/2026**, con histórico AIR-011/013 preservado y a
 
 **Actualización AIR-021 del 19/11/2026, Hecha:** IMP-008 se promueve a un núcleo Java puro en `flightprovider.admission`, sin Spring bean, HTTP, conexión al demo o adaptador real. No añade dependencias ni cambia versiones. El ledger en memoria es contabilidad de un escenario sintético, con atomicidad limitada a servicios que comparten la misma instancia; no es persistencia ni garantiza recuperación o coordinación multiproceso. Contrato y límites en [PROVIDER_ADMISSION](../architecture/PROVIDER_ADMISSION.md) y [ADR-0008](../decisions/0008-synthetic-admission-ledger.md). Compilación,42tests específicos y regresión280 satisfactoria en [VALIDATION](VALIDATION.md), con79fuentesmain/29tests y28clases ejecutadas; las cifras anteriores se conservan como histórico.
 
+**Actualización AIR-017 del 20/11/2026: diseño completado y validado, sin implementación.** Se mantienen las 15 dependencias directas, sus versiones y el código AIR-021. La [estrategia de persistencia](../architecture/PERSISTENCE_STRATEGY.md) y [ADR-0009](../decisions/0009-progressive-persistence.md) mantienen A/demo sin PostgreSQL ni ledger activo; B/consumo real con una instancia exige estado durable, y C/varios procesos exige el mismo ledger autoritativo compartido. PostgreSQL, JDBC/transacciones Spring y Flyway son diseño futuro; no hay servidor seleccionado, esquema, entidades, repositorios o migraciones implementados. Backend inspeccionó artefactos locales `spring-jdbc` y `spring-tx` 7.0.10 ya resueltos, sin añadir dependencias ni ejecutar Maven. No se repiten los 42/280 tests históricos ni se acreditan pruebas durables. [AIR-022](../../planning/BACKLOG.md#air-022--propuesta-de-implementación-local-del-ledger-durable) es una propuesta sin iniciar; la [matriz futura](TESTING_STRATEGY.md) requiere autorización propia.
+
 ## Base existente
 
 | Elemento | Evidencia observada | Límite de la afirmación |
@@ -43,11 +45,12 @@ Las quince dependencias se comprobaron en el POM efectivo y el árbol resuelto d
 
 Plugin explícito `spring-boot-maven-plugin`, resuelto a 4.1.2 por herencia. El parent resuelto hereda `spring-boot-dependencies:4.1.2`, que gestiona entre otros los BOM de Spring Framework, Spring Security y JUnit. No hay POM agregador en la raíz.
 
-## Versiones resueltas y compatibilidad observada en AIR-011
+## Versiones resueltas en AIR-011 y comprobaciones posteriores
 
 | Componente | Versión comprobada |
 |---|---|
 | Spring Framework | 7.0.10 |
+| Spring JDBC / transacciones (`spring-jdbc` / `spring-tx`) | 7.0.10; artefactos locales inspeccionados por Backend en AIR-017, sin ejecución de persistencia |
 | Spring Security | 7.1.2 |
 | Hibernate ORM | 7.4.13.Final |
 | Flyway Core y soporte PostgreSQL | 12.4.0 |
@@ -93,7 +96,7 @@ La instalación npm informó cero vulnerabilidades conocidas en su comprobación
 - **JUnit 5** fue el objetivo documental inicial. AIR-011 comprobó Jupiter/Platform **6.0.3**, gestionados por el parent actual. La propiedad heredada `junit.version=4.13.2` no supone que JUnit 4 participe en las pruebas. El árbol examinado carece de `junit:junit`. Se actualiza la descripción al resultado ejecutado.
 - H2 y Testcontainers están ausentes del árbol resuelto. Una herramienta OpenAPI no aparece como dependencia directa. No hay especificación OpenAPI ejecutable ni Javadoc del dominio.
 - React, TypeScript, Vite y Vitest están instalados para AIR-018. Tailwind CSS, TanStack Query, React Router y Redux no son necesarios para este flujo; Playwright no está instalado como dependencia del proyecto. No confundir herramienta prevista con componente presente.
-- PostgreSQL como servidor y Docker Compose: previstos; sin servicios configurados. AIR-020 prepara [GitHub Actions](CI.md) localmente mediante ci.yml, con validación estática y comandos equivalentes Windows; ejecución remota/Linux pendiente. No añade dependencias de producto ni cambia versiones de Java/Node/Python observadas.
+- PostgreSQL como servidor: opción futura del ledger durable AIR-017, sin versión seleccionada ni servicios configurados; demo sin BD. Docker Compose sigue previsto, sin configuración. AIR-020 prepara [GitHub Actions](CI.md) localmente mediante ci.yml, con validación estática y comandos equivalentes Windows; su evidencia del 19/11/2026 dejó ejecución remota/Linux pendiente. La información posterior del usuario se distingue de nueva ejecución en [VALIDATION](VALIDATION.md). No añade dependencias de producto ni cambia versiones de Java/Node/Python observadas.
 - Monolito modular: dominio/aplicación/proveedor AIR-013, fronteras HTTP y seguridad AIR-014, y flightcomparison.domain/application/api AIR-015. Search expone reconstrucción completa y Comparison no depende de fuentes reales. Adaptadores Travelpayouts/SerpApi siguen sin implementar.
 
 ## Compatibilidad estática revisada en AIR-016
@@ -112,6 +115,6 @@ Extensión instalada `openai.chatgpt` **26.51106.51428**, con requisito VS Code 
 
 AIR-011 valida el contexto demo sin persistencia tras aplicar el cambio autorizado al único archivo de test. El test conserva SpringBootTest y comprueba contexto activo, configuración principal presente como bean y ausencia de DataSources. La configuración de producción conserva su contenido.
 
-PostgreSQL, JPA y Flyway siguen pendientes de integración. El test original usa su exclusión local y perfil predeterminado; los tests AIR-014 activan demo explícitamente y acreditan ausencia de recursos persistentes y usuario generado, no funcionamiento de persistencia.
+PostgreSQL y Flyway siguen pendientes de integración. AIR-017 prefiere JDBC y transacciones Spring para el futuro ledger; JPA permanece declarado y no obliga a crear entidades. La documentación PostgreSQL 18/Spring consultada en el diseño no selecciona servidor ni actualiza las versiones locales. El test original usa su exclusión local y perfil predeterminado; los tests AIR-014 activan demo explícitamente y acreditan ausencia de recursos persistentes y usuario generado, no funcionamiento de persistencia.
 
 Actuator cerrado y reglas HTTP demo se verificaron en AIR-014. Conexiones PostgreSQL, transacciones, migraciones y controles de publicación siguen pendientes. El plazo absoluto de lectura lenta se verificó en HTTP/1.1 NIO local; TLS/HTTP2 requieren validación independiente. Las advertencias HTTP401 de metadatos pertenecen al diagnóstico histórico AIR-011; AIR-014 usó modo offline. `distributionSha256Sum` sigue ausente y no se ha modificado el Wrapper para incorporarla.

@@ -40,3 +40,11 @@ El adjunto posterior promueve IMP-008 y autoriza un núcleo Java aislado de admi
 Su ledger en memoria solo sirve para un escenario sintético que comparte una misma instancia: no protege reinicios, dos ledgers, réplicas o procesos. Los alcances no sintéticos se rechazan; no se incorpora transporte ni se habilita un proveedor real por obtener un permiso sintético. La política durable y los límites técnicos minuto/hora de una futura integración siguen pendientes, vinculados a AIR-017 y autorización posterior.
 
 La reserva del máximo multipaso no confirma vuelos ni permisos de uso público. Incertidumbre y fallos conservan compromisos; un intento iniciado no se devuelve automáticamente. Ninguna API o credencial participa en la prueba de este núcleo. Los permisos pendientes de AIR-019 se mantienen.
+
+## Diseño durable AIR-017
+
+[ADR-0009](../decisions/0009-progressive-persistence.md) y [PERSISTENCE_STRATEGY](../architecture/PERSISTENCE_STRATEGY.md) son diseño, sin BD o adaptador implementado. La demo no necesita persistencia; cualquier uso real necesita reservas durables, aun con un solo backend, y almacenamiento compartido entre procesos. Nada en esta decisión habilita proveedores, cuotas, planes o llamadas.
+
+El intento armado con posibilidad de envío no se libera por timeout, TTL, reinicio, cambio de ventana o restauración de backup. Commit desconocido cierra admisión/envío y requiere resolver identidad/estado en primario; una consulta/replay no autoriza otra petición. Saldo de proveedor sin evidencia vigente o conciliación insuficiente mantiene incertidumbre. Generación/fencing del ledger no garantizan cancelar HTTP externo ni exactly-once.
+
+No almacenar tokens, URLs autenticadas, parámetros personales o payloads de vuelos en el ledger. Identidades y auditoría operativa mínimas, retención/roles por aprobar antes de implementarlos. La seguridad HTTP demo no acredita autorización administrativa para modificar cuota o conciliar. Las pruebas durables usarán solo dobles locales; no cuentas o créditos reales.

@@ -59,7 +59,7 @@ try {
 
 Revisar el código de salida de cada comando mediante `$LASTEXITCODE`. Los resultados de las operaciones diagnósticas posteriores se evalúan individualmente. Los logs y reportes permanecen en rutas ignoradas y se sanitizan antes de compartirlos. Cargar el contexto de test y arrancar la aplicación con su configuración principal son comprobaciones de alcance diferente.
 
-No hay un proyecto Maven raíz, Compose ni pipeline que ejecutar. AIR-018 incorpora scripts npm dentro de `frontend/`, documentados en [FRONTEND](FRONTEND.md); su presencia se distingue del resultado ejecutado. No se debe inventar un usuario por defecto o un flujo de login para Airwise.
+No hay un proyecto Maven raíz ni Compose. AIR-020 incorpora el [workflow CI](CI.md), cuya preparación local se distingue de la información sobre ejecución remota registrada en [VALIDATION](VALIDATION.md). AIR-018 incorpora scripts npm dentro de `frontend/`, documentados en [FRONTEND](FRONTEND.md); su presencia se distingue del resultado ejecutado. No se debe inventar un usuario por defecto o un flujo de login para Airwise.
 
 ## Histórico: proveedor demo comprobado en AIR-013
 
@@ -79,9 +79,17 @@ No se sustituyó la configuración de producción ni se omitieron tests. La prue
 
 ## Núcleo de admisión sintético — AIR-021
 
-IMP-008 se promueve a AIR-021 con autorización de implementación; tarea Hecha tras compilación,42tests específicos y regresión280 satisfactoria. El paquete Java puro `flightprovider.admission` separa estimación, admisión y ledger, sin registrarse en Spring ni conectarse al proveedor demo, endpoints o transporte externo. No incorpora dependencias ni persistencia.
+IMP-008 se promueve a AIR-021 con autorización de implementación; tarea Hecha tras compilación, 42 tests específicos y regresión de 280 satisfactorios del 19/11/2026. El paquete Java puro `flightprovider.admission` separa estimación, admisión y ledger, sin registrarse en Spring ni conectarse al proveedor demo, endpoints o transporte externo. No incorpora dependencias ni persistencia; AIR-017 conserva ese código y no repite sus pruebas.
 
 El [contrato de admisión](../architecture/PROVIDER_ADMISSION.md) concentra las reglas de presupuesto, reservas y consumo incierto; [ADR-0008](../decisions/0008-synthetic-admission-ledger.md) limita la garantía a un escenario sintético con una misma instancia de ledger compartida. Memoria no ofrece recuperación tras reinicio ni coordinación multiproceso: esos alcances y la ejecución real se rechazan. La inicialización de un escenario nuevo no acredita recuperación de deuda anterior. Resultados ejecutados y pendientes se registran en [VALIDATION](VALIDATION.md); los resultados históricos de AIR-015 no verifican este nuevo paquete.
+
+## Persistencia progresiva — diseño AIR-017
+
+Diseño completado y validado el 20/11/2026, sin implementar persistencia. La [estrategia canónica](../architecture/PERSISTENCE_STRATEGY.md) y [ADR-0009](../decisions/0009-progressive-persistence.md) distinguen demo sin BD ni ledger activo (A), futuro consumo real con una instancia y estado durable obligatorio (B), y varios procesos con el mismo ledger autoritativo compartido (C). El núcleo sintético existente no satisface esos dos últimos escenarios.
+
+PostgreSQL, adaptador JDBC con transacciones Spring y migraciones Flyway son la preferencia futura de diseño, sin servidor/versionado de esquema elegidos ni integración ejecutada. El [inventario](TECHNOLOGY_INVENTORY.md) separa dependencias existentes y artefactos comprobados de capacidades pendientes. El modelo y los protocolos de idempotencia, commit incierto y recuperación se mantienen en la estrategia canónica; no garantizan exactly-once entre BD y HTTP.
+
+La [matriz de pruebas futuras](TESTING_STRATEGY.md) exige integración PostgreSQL, conexiones/procesos y recuperación con dobles bajo otra autorización. [AIR-022](../../planning/BACKLOG.md#air-022--propuesta-de-implementación-local-del-ledger-durable) es solo una propuesta de implementación local: no se ejecutan SQL, migraciones, pruebas durables o servicios en AIR-017. No habilita proveedores reales ni BD de negocio.
 
 ## Configuración y secretos
 
@@ -95,7 +103,7 @@ El snapshot inicial de diez archivos se conserva sin regenerarlo. Las diferencia
 
 ## Diseño de seguridad y ejecución AIR-016
 
-AIR-014 implementó el perfil demo y guardas diseñados en AIR-016: [DEMO_RUNTIME](DEMO_RUNTIME.md). AIR-015 conserva arranque, configuración común y test original; amplía solo las rutas/mapeos necesarios y el módulo de comparación. `clean test` offline actual pasa238 pruebas. El fallo de `package` offline por maven-jar-plugin3.5.1 pertenece a AIR-014; AIR-015 no acredita empaquetado ni descarga dependencias.
+AIR-014 implementó el perfil demo y guardas diseñados en AIR-016: [DEMO_RUNTIME](DEMO_RUNTIME.md). AIR-015 conserva arranque, configuración común y test original; amplía solo las rutas/mapeos necesarios y el módulo de comparación. Su `clean test` offline del 17/11/2026 pasó 238 pruebas; la regresión posterior de AIR-021 se registra arriba. El fallo de `package` offline por maven-jar-plugin3.5.1 pertenece a AIR-014; AIR-015 no acredita empaquetado ni descarga dependencias.
 
 [BASELINE](../security/BASELINE.md) fija permisos, gate anterior a CSRF, CORS, Actuator, errores y límites. Catálogo/búsqueda y comparación se verifican con esos controles, incluidos tipos/campos/selección inválidos y regresiones del transporte. [TESTING_STRATEGY](TESTING_STRATEGY.md) y [VALIDATION](VALIDATION.md) distinguen pruebas ejecutadas de persistencia, TLS/HTTP2 y publicación futuras.
 
@@ -103,6 +111,6 @@ O-01 y el plazo total de lectura están corregidos y probados en AIR-014. El tra
 
 ## Agentes y verificación
 
-AIR-020 añade el [workflow CI local y su guía](CI.md): documentación, backend y frontend con versiones fijadas, mínimos permisos y sin proveedores. Comandos equivalentes comprobados en Windows; ejecución de acciones y runner Linux pendientes. La guía distingue instalación, tests, integraciones opt-in y publicación; no se ha hecho push ni activado ajustes remotos.
+AIR-020 añade el [workflow CI local y su guía](CI.md): documentación, backend y frontend con versiones fijadas, mínimos permisos y sin proveedores. Su evidencia histórica del 19/11/2026 acredita comandos equivalentes en Windows y dejó ejecución de acciones y runner Linux pendientes. La información posterior comunicada por el usuario y sus límites constan en [VALIDATION](VALIDATION.md); AIR-017 no vuelve a verificar CI ni modifica su configuración. La guía distingue instalación, tests, integraciones opt-in y publicación.
 
 El [manual de Codex](CODEX_SETUP.md) explica los siete roles, las cinco skills, la activación y la diferencia entre archivo configurado y agente invocado. Consulte [VALIDATION.md](VALIDATION.md) para las comprobaciones reales y sus límites. La sesión principal conserva la responsabilidad de revisar y cerrar una tarea con evidencia.

@@ -18,6 +18,36 @@ El núcleo de [PROVIDER_ADMISSION](../architecture/PROVIDER_ADMISSION.md) requie
 
 Cubrir cancelación antes del inicio, incertidumbre/timeout después, conciliación única y conservadora, fallo de dobles y cierre sin permiso, handles ajenos/recreación, retroceso del reloj, cambios de ventana y retención de deuda. Recuperación/multiproceso/uso real se prueban como rechazo, no como durabilidad simulada. La ausencia de imports/transporte y de wiring se revisa estáticamente; no equivale a aislamiento de red del SO. Compilación, tests pertinentes y regresión completa mediante Wrapper se registrarán con resultados reales en VALIDATION. No se alteran los tests previos para conseguir verde.
 
+## AIR-017 — matriz futura del ledger durable
+
+**Diseño de pruebas, sin implementación o ejecución en AIR-017.** El [diseño de persistencia](../architecture/PERSISTENCE_STRATEGY.md) y [ADR-0009](../decisions/0009-progressive-persistence.md) fijan el protocolo propuesto. Los42casos de AIR-021 y la regresión280 son evidencia histórica del ledger sintético/demo; no acreditan PostgreSQL, persistencia, procesos independientes o recuperación de efectos HTTP.
+
+| ID / nivel | Escenario y estímulo controlado | Oráculo y evidencia exigida | Estado |
+|---|---|---|---|
+| U-01 / unitario | Negativos: coste desconocido/no0€, saldo ausente/caducado o límite excedido. Positivo: coste0 y crédito comercial0 explícitos con evidencia y cupo de intentos válidos | Negativos sin permiso/envío. Positivo admite y carga intento aunque no consuma crédito comercial; cero no equivale a desconocido | Pendiente para contrato durable; cobertura sintética parcial previa |
+| U-02 / unitario | Expansión multipaso, cantidades/overflow y presupuesto menor que flujo completo | Estimación máxima; reserva todo-o-nada, sin prefijo autorizado ni reintento implícito | Pendiente; lógica sintética previa no prueba transacción |
+| U-03 / unitario | Máquina de estados, claves/huellas/generaciones y evidencia contradictoria | Replay devuelve estado sin nuevo permiso; conflicto de huella rechazado; estados imposibles no devuelven saldo | Pendiente |
+| U-04 / unitario | Cruce día/mes UTC, ciclo comercial diferente, reloj atrás/adelante o nueva muestra de saldo | No borrar deuda/reservas ni simular renovación; evidencia/reloj no fiables cierran admisión | Pendiente |
+| PG-01 / PostgreSQL | Una instancia y dos servicios con conexiones independientes compiten por último crédito, operación y cuenta/proveedor compartidos | Exactamente una reserva obtiene unidad; suma de comprometido/consumido nunca supera tope; barreras y estados antes/después | Pendiente |
+| PG-02 / PostgreSQL | Dos conexiones crean el primer bucket de ventana y afectan varias cuentas/buckets | Unicidad; guard compartido serializa; ninguna ventana vacía reinicia deuda; no prefijo tras rollback | Pendiente |
+| PG-03 / PostgreSQL | Fallo inyectado a mitad de reserva o cancelación, antes del commit | Transacción abortada comprobada: ninguna modificación parcial ni permiso; no confundir rollback conocido con commit incierto | Pendiente |
+| PG-04 / PostgreSQL | Orden duplicada con misma key/huella; misma key distinta huella; dos clientes concurrentes | Una identidad/resultado durable, conflicto explícito si cambia huella; ninguna repetición autoriza HTTP de nuevo | Pendiente |
+| PG-05 / PostgreSQL | Cancelación/TTL compiten con arm de RESERVED | Una transición condicional gana. Solo RESERVED inequívocamente no armado libera; ARMED no se cancela ni reenvía por lease vencido | Pendiente |
+| PG-06 / PostgreSQL | Confirmación/conciliación y replay simultáneos, incluidos créditos0 fiables | Una compensación de crédito; intento armado no se devuelve; evidencia contradictoria conserva incertidumbre | Pendiente |
+| PG-07 / conexión | Pérdida de respuesta al commit de reserva, arm o confirmación; timeout y desconexión | Ningún envío/retry/liberación nuevo por error; resolver por ID en primario. Mientras no se conozca resultado, cerrar y conservar compromiso | Pendiente |
+| R-01 / crash | Caída antes de reservar y después de reservar pero antes de arm | Reinicio conserva reserva; solo prueba durable de estado no armado permite cancelación condicional. No reconstruir saldo0 | Pendiente |
+| R-02 / crash | Arm durable confirmado y muerte antes de invocar doble HTTP | Conservar posible consumo aunque contador del doble sea0; no redispatch automático ni permiso por consulta/replay | Pendiente |
+| R-03 / crash | Caída durante petición o timeout del doble | Posible consumo retenido e intento irrevocable; cero reintentos de red automáticos | Pendiente |
+| R-04 / crash | Respuesta recibida y muerte antes de registrar; confirmación con commit desconocido | No reenviar petición; recuperar por identidad y confirmar/conciliar solo con evidencia fiable, sin doble abono | Pendiente |
+| R-05 / dos JVM | Dos procesos independientes, rolling restart, trabajador pausado/epoch viejo y cuotas por minuto/hora/concurrencia | Un ledger primario común, límites agregados compartidos, permiso por fase y generaciones obsoletas rechazadas. Fencing SQL no prueba impedir HTTP ya liberado | Pendiente |
+| R-06 / restauración | Backup anterior al consumo externo, PITR y clon mientras original existe | Salida externa cerrada; estado perdido/desfasado tratado como desconocido. No abrir dos emisores ni borrar deuda con generación nueva | Pendiente |
+| S-01 / seguridad | Marcadores sintéticos de secreto, URL autenticada y dato personal en fallos; roles app/migrador/admin | Ausentes de errores/logs/ledger; rol app sin DDL o ajuste arbitrario de cuota; cambios autorizados/auditoría mínima trazables | Pendiente |
+| Z-01 / presupuesto | Proveedores deshabilitados, plan de pago no permitido, operación no aprobada o infraestructura sin autorización | Cero peticiones de proveedor y gasto API0€; infraestructura de pruebas aislada solo autorizada, nunca CI/producción por inferencia | Pendiente |
+
+Las pruebas PostgreSQL usarán el mismo motor/versión que se apruebe para el ledger, sin sustituir bloqueos/aislamiento por H2 o un mapa en memoria. JDBC y transacciones ya están en el árbol; un servidor de pruebas, Testcontainers u otra dependencia nueva requieren autorización antes de instalarlos. No se crean servicios, contenedores, datos productivos o credenciales en AIR-017.
+
+Para los casos de recuperación, usar procesos reales y puntos de fallo alrededor de cada commit/permiso/doble HTTP, no limitarse a recrear un objeto Java. Conservar timeline de barreras, código de salida, IDs opacos, estados, débitos y contador de solicitudes del servidor **local sintético**; una petición real al proveedor no es una prueba permitida. La restauración incluye verificación de cierre de salida y procedimiento de conciliación, sin prometer RPO/RTO o exactly-once externos.
+
 | Nivel | Qué observa / límite |
 |---|---|
 | Unitario | Invariantes/aplicación/admisión con reloj y dobles; no acredita cadena servlet |

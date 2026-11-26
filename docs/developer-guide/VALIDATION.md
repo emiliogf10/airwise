@@ -1,6 +1,178 @@
 # Registro de validación de Airwise
 
-Evidencia desde el **2026-11-11**, actualizada con AIR-021 del **19/11/2026**, posterior a la ampliación AIR-019. Cada apartado conserva su alcance, resultados y límites; las pruebas históricas no acreditan cambios nuevos. No hay nueva ejecución de navegador o GitHub en AIR-021.
+## AIR-024 — recuperación controlada25/11/2026, motor indisponible
+
+**Estado vigente: AIR-024 y AIR-023 Bloqueadas.** La descarga de la imagen oficial está autorizada. Esta continuación ejecutó únicamente el diagnóstico solicitado y una operación de reinicio normal; no repitió auditoría, suites, navegador del producto o validadores Windows. El [informe canónico](../audits/AIR-023-PRODUCT-AUDIT.md) contiene los comandos, evidencias e interpretación detallados. Los apartados posteriores conservan sus fechas históricas, incluida la autorización que entonces estaba pendiente.
+
+### Comprobaciones ejecutadas
+
+Orchestrator ejecutó los scripts de DevOps revisados con Security & QA, con entorno explícito, pipe Docker local, plazos y salida acotados. Evidencia nueva en `.local/air024/recovery-20261125/`; no se sobrescriben los intentos anteriores.
+
+| Consulta/operación | Exit | Resultado y límite |
+|---|---:|---|
+| `docker desktop status --format json` | 0 | stopped; no acredita causa ni disponibilidad del motor |
+| `docker context ls --format …` | 0 | default/current en configuración scratch; no es inventario global del usuario ni contacto con contextos remotos |
+| `docker version --format …` | 1 | Cliente29.9.3, servidor no disponible, `Docker Desktop is unable to start` |
+| `docker info --format …` | 0 | Campos del servidor vacíos y mismo error en stderr; **no es PASS de salud** |
+| `wsl --status` / `wsl --list --verbose` | 0 / 0 | Predeterminada docker-desktop; única distribución observada, Stopped, versión2 |
+| Ayuda instalada `docker desktop restart --help` | 0 | Admite timeout; backend booleano inspeccionado sin rawsettings, valor no verificable |
+| Único `docker desktop restart --timeout 30` | 1 | `Failed to start Docker Desktop`; `starting Docker Desktop: Docker Desktop terminated unexpectedly` |
+| Status después / version después / info después | 1 / 1 / 1 | Status no recuperable con timeout8s; version/info: pipe dockerDesktopLinuxEngine no encontrado |
+
+Las lecturas tenían límite8s/64KiB por stream; restart30s CLI/40s host y64KiB. La terminación inesperada es el resultado de esa operación, no una causa raíz demostrada. HOME/USERPROFILE/LOCALAPPDATA scratch y APPDATA no heredada son una limitación del sondeo operacional: no se ha probado equivalencia con el perfil habitual de Desktop ni que expliquen el fallo. Se conserva esta hipótesis sin atribuir causalidad a instalación, WSL, virtualización o Resource Saver. No se cambiará de backend o configuración para comprobarla sin el permiso necesario.
+
+### Consolidación verificada26/11/2026
+
+El26/11/2026, `py -3.14 .local/air024/recovery-20261125/verify_delivery.py` terminó0: 166 archivos de producto/configuración,43 artefactos estáticos,78 archivos de evidencia AIR-024 anterior, 17 cambios previos ajenos al alcance y5 archivos globales de la skill conservan sus SHA-256. El informe previo de67289 bytes aparece exactamente una vez como bloque continuo. Las22 rutas Git están dentro del alcance previo/autorizado;176 enlaces locales y39 anclas/referencias de línea válidos. UTF-8 y búsqueda acotada de patrones de credenciales/URLs autenticadas en los cinco documentos sin incidencias. `git -c core.fsmonitor=false diff --check --no-ext-diff --no-textconv` terminó0. Son verificaciones documentales/de preservación, no ejecución de los validadores oficiales ni auditoría nueva. Las operaciones Docker/WSL descritas son del25/11 y no se reejecutaron al consolidar el26/11.
+
+### Resultado y alcance
+
+No se completó una descarga, no se observó imagen ID/digest ni Node Linux y **ninguno de los dos CLI Linux se ejecutó**; sus exits son no disponibles. Los scripts globales y las entradas originales no se modifican. No hay contenedores propios nuevos que limpiar y no se hizo prune o borrado de objetos ajenos. Tampoco se acredita inventario global vacío con un motor inaccesible. El diagnóstico no produce hallazgos de seguridad de Airwise ni demuestra ausencia de vulnerabilidades.
+
+Se usaron `security-audit` en guidance y las skills locales `task-planning`, `testing-and-review` y `documentation-sync`. DevOps preparó el procedimiento, Orchestrator lo ejecutó, QA supervisó e interpretó y Documentation consolidó el informe. No se instaló ninguna skill/herramienta ni se realizó una nueva auditoría integral.
+
+El permiso de imagen continúa vigente, pero primero debe resolverse la disponibilidad del motor. No se repetirá el reinicio consumido sin autorización adicional. Cualquier reinstalación/reset/borrado o cambio de sistema sigue fuera del alcance; no se ha demostrado que sea necesario. Conservar `.local/ACTIVE_TASK.md`; no iniciar AIR-022 ni correcciones. La verificación final de documentación/integridad se registra separadamente y no sustituye los CLI oficiales.
+
+
+## AIR-024 — diagnóstico acotado24/11/2026, resolución bloqueada
+
+Estado vigente: **AIR-024 y AIR-023 Bloqueadas**. Se autorizó investigar alternativas existentes y ejecutar comprobaciones seguras, sin repetir la auditoría integral o suites del producto. Se aplicaron security-audit (lectura íntegra y guía de validación), task-planning, testing-and-review y documentation-sync. Delegaciones reales: security_qa principal, devops para entornos y documentation para el informe; Orchestrator integra y verifica. El [informe canónico](../audits/AIR-023-PRODUCT-AUDIT.md#air-024--diagnóstico-de-los-validadores-oficiales-24112026) conserva identidades SHA-256, comandos completos, resultados y límites; no hay versión semántica declarada verificable de la skill local.
+
+### Resultados ejecutados y límites
+
+- Security & QA invocó una vez cada CLI global intacto con Node24.21.0/win32/x64, entorno saneado y límite15s, sobre los JSON anteriores inmutables: `node <skill>/validate-findings.cjs <run-1>/findings.json` y `node <skill>/validate-coverage-ledger.cjs <run-1>/coverage-ledger.json`. Ambos exit1, stdout vacío y stderr respectivamente `Failed to read findings JSON: OS no-follow and nonblocking input protection is unavailable` y `Failed to read coverage ledger: OS no-follow and nonblocking input protection is unavailable`.
+- El sondeo Node terminó0: O_NOFOLLOW/O_NONBLOCK no expuestas. Los guards preceden a la apertura de entradas. Findings sí cargó/comprobó el schema de la herramienta; no se alcanzó validación protegida de los JSON de auditoría. No hay PASS oficial, ni vulnerabilidad o error de permisos/contenido demostrados por estos exits. Launcher0 solo acredita captura correcta de los fallos.
+- Docker local explícito `--host npipe:////./pipe/dockerDesktopLinuxEngine`: `version` exit0, cliente/servidor29.9.3 Linux/amd64; `image ls` e `image ls --all` exit0 y salida vacía. No hay imágenes locales; no se realiza pull/run.
+- `wsl.exe --list --quiet` exit0: solo docker-desktop. `wsl.exe --distribution docker-desktop --exec /bin/sh -c 'command -v node; command -v nodejs; uname -s'` exit0: Linux sin rutas Node/nodejs en ese PATH. El helper anterior con quoting erróneo dio127; se conserva como error de instrumentación y no sustituye la consulta directa. Git Bash exit0 usa `/c/Program Files/nodejs/node`, plataforma win32.
+- Los fallos iniciales de acceso del sandbox se conservaron por separado; las consultas posteriores con permiso demostraron las capacidades anteriores. No se deduce ausencia de herramientas de un permiso denegado.
+- CI consultada solo en lectura: [run44603695231](https://github.com/emiliogf10/airwise/actions/runs/44603695231), HEAD39d1ff0c2e5f0dd0dd653f7bea7a9d38dbafed40, tres jobs completed/success anteriores. El YAML local contempla Ubuntu24.04/Node24.21.0/workflow_dispatch, pero no estos CLI/skill/inputs. No hubo dispatch, subida, modificación de workflow ni ejecución Linux nueva.
+
+Estas son comprobaciones de diagnóstico ejecutadas; la validación integral de entradas queda **bloqueada**. No se confirmaron hallazgos nuevos en este alcance. Nueva revisión de producto, hunters, navegador, suites, proveedores y producción son **no aplicables** a esta petición; no se reetiquetan los resultados históricos como pruebas AIR-024. Un futuro PASS validaría el formato y coherencia implementados por los CLI, sin certificar exhaustividad ni ausencia de vulnerabilidades.
+
+### Evidencia y siguiente paso
+
+Evidencia nueva ignorada en `.local/air024/`: identidades, `security/windows-results.json`, `security/evidence.md`, diagnósticos DevOps, `wsl-direct-results.json` con exits individuales, `ci-readonly.json` y `delivery-check.json`. Permanecen separados de los43artefactos históricos. Las comprobaciones documentales/integridad del coordinador no sustituyen los CLI oficiales; no se vuelven a ejecutar tests/builds o el validador de repositorio en esta tarea.
+
+Plan concreto revisado: `.local/air024/devops/PLAN-NODE-LINUX.md`, candidato `docker.io/library/node:24-bookworm-slim`, digest todavía no observado. Requiere autorización expresa para una descarga adicional; no se ha ejecutado. Propone fijar ID observado y montar solo dos CLI/schema/dos JSON readonly, red none, usuario1000, rootfs readonly, sin capabilities, no-new-privileges, límites de recursos/plazo/salida y retirada exclusiva de contenedores propios. Si un requisito falla, se conserva el bloqueo sin relajar controles. No se instala Node en la distribución interna de Docker.
+
+Comprobación del coordinador: `py -3.14 .local/air024/verify_delivery.py` exit0; 166archivos de producto/configuración,43artefactos previos,17cambios anteriores ajenos al alcance y 5archivos globales de la herramienta intactos. Informe previo41903bytes presente exactamente una vez como bloque continuo;22rutas Git dentro del alcance previo/autorizado. Comprobados171enlaces locales y38anclas/líneas en los cinco documentos afectados; UTF-8 y búsqueda acotada de patrones de credenciales sin incidencias. `git -c core.fsmonitor=false diff --check --no-ext-diff --no-textconv` exit0. Son controles documentales/integridad, no validación oficial de los JSON ni certificación de seguridad.
+
+Se conserva `.local/ACTIVE_TASK.md`. Pendientes: autorización de esa provisión, capacidades Linux verificadas, ambos CLI intactos exit0 y revisión de DoD para reconciliar AIR-024/AIR-023. No se inicia una tarea nueva ni una corrección del producto.
+
+
+## AIR-023 — continuación integral21–24/11/2026, cierre bloqueado
+
+El adjunto b64a9442 autoriza expresamente arrancar la demo local y ejecutar pruebas existentes, revisar navegador/visual/responsive/accesibilidad/funcionalidad/rendimiento y diagnosticar validadores. Se conserva íntegra la pasada de fuentes anterior y sus artefactos, sin repetirla ni modificar su estado histórico. Esa autorización permite las nuevas comprobaciones locales del producto; no rebaja el protocolo de seguridad ni autoriza código, tests nuevos, dependencias o infraestructura. Seguimiento y evidencias nuevas en `.local/air023/continuation-1/`.
+
+Snapshot de inicio:166archivos de producto/configuración,16documentos previamente modificados o nuevos y43artefactos del run estático. El [informe canónico](../audits/AIR-023-PRODUCT-AUDIT.md) conserva el bloque histórico byte a byte y añade los resultados de esta continuación. AIR-023 queda **Bloqueada** por los dos CLI obligatorios, con la revisión local entregada; el cierre documental previo no equivale a auditoría integral terminada.
+
+### Ejecuciones y evidencias de producto
+
+| Comando / comprobación | Resultado ejecutado y límite |
+|---|---|
+| Wrapper offline `test`,21/11 | Código0;280tests/28clases,0fallos/errores/omitidos. Clases actualizadas, sin nueva compilación limpia o empaquetado |
+| `npm run test`,21/11 | Código0;53pasadas/1omitida opt-in en jsdom/mocks. El caso opt-in se ejecuta aparte con HTTP real |
+| `npm run typecheck`, `npm run lint`, `npm run build`, inventario npm | Código0; lint0avisos/errores, build25módulos,14dependencias directas presentes. Sin instalación o cambio de lockfile |
+| Java demo/Vite locales | Arranque real8080/5173, loopback, perfil demo y DevTools JVM desactivado antes de main, CORS exacto5173; home/catálogo200. No paquete de producción |
+| `npm run test:integration` / `test:integration:ui` | Códigos0; cliente12HTTP y React/jsdom1test/6HTTP, respectivamente. Son integración HTTP, sin navegador |
+| Matriz HTTP directa |17respuestas y16invariantes conformes; helper inicial esperaba400 en tres validaciones que el contrato define422. Capturas correctas conservadas, revisión de oráculo aparte; no defecto de producto |
+| Navegador22/11 | Chrome155/agent-browser0.39.1, sesión propia loopback: ida/vuelta, selección/comparación/estimaciones, ida8ofertas, filtros/orden/páginas/unknown0/USD, invalidación y teclado. CuatroPNG reales375/768/1440inspeccionados; sin overflow observado en estados medidos |
+| Navegador24/11, coordinador | Acceso directo resuelto tras escalación pendiente del agente. Controles nativos para OPO→MAD solo ida:14feb vacío200,19feb parcial200,13feb fallo503. MutationObserver de solo lectura registra aria-busy false→true→false, mensajes y anuncios; no mocks/alteración de estado de aplicación |
+| Accesibilidad | Axe4.12.1:0violaciones en inicio/comparación/validación, con contraste incompleto1/5/5nodos. Teclado/etiquetas/mensajes revisados parcialmente; no lector de pantalla, todos los contrastes o certificaciónWCAG2.2AA |
+| Rendimiento | Build JS276218B, CSS13487B, HTML671B; gzip/Brotli teóricos separados de transferencia. PerformanceAPI muestra una navegación Vite dev, no CWV de campo/SLA/producción. Listas de ocho y páginas observadas, sin estrés/listas grandes |
+
+No se repiten las suites al recuperar el24/11. Los intentos de helpers con COMSPEC/impresión cp1252 y la cancelación del escalado del agente se registran como incidencias de instrumentación. El coordinador obtuvo después acceso a la misma sesión y completó los estados pendientes; no se atribuye una denegación al usuario ni se afirma ejecución nueva del agente recuperado.
+
+El nuevo hallazgo de texto **AIR023-V01** está sustentado por el DOM real y App.tsx82/SearchResults.tsx9: «1 alternativas» en contador y role=status con una oferta. Gravedad baja, prioridadP3, esfuerzo pequeño; IMP-009 es Propuesta, sin corrección aplicada. No es una vulnerabilidad ni un incumplimientoWCAG demostrado.
+
+### Seguridad, conservación y cierre operativo
+
+`check_validators.py --resume24` reejecutó los dos CLI confiables con entradas previas inmutables y entorno vacío allowlisted. Node24.21.0/win32 tiene O_NOFOLLOW/O_NONBLOCKnull; ambos código1 por `OS no-follow and nonblocking input protection is unavailable`. Resultado nuevo en `.local/air023/continuation-1/validators-resume-2026-11-24/results.json`, preservando el diagnóstico21/11 y todo run-1. WSLlist24 vuelve a mostrar solo docker-desktop; el sondeo NodePATHLinux sigue siendo del21/11, no se re-fecha. No hay runner Linux Node compatible acreditado, instalación, nuevo contenedor o modificación de guards. El PASS semántico anterior no sustituye los CLI. AIR-024 sigue PropuestaP1; no se inicia.
+
+`agent-browser ... close` confirmó Browser closed el24/11. `py -3.14 .local/air023/continuation-1/cleanup_servers.py --stop` terminó0: ejecutable y nacimiento de PIDs33576Java/15200Vite coinciden con el registro original; se detuvieron con handles propios y ambos puertos quedaron libres. Archivo `server-cleanup.json`; no se mataron procesos ajenos ni se usó cierre global de sesiones de navegador.
+
+Skills aplicadas: task-planning, testing-and-review, documentation-sync y agent-browser; security-audit solo diagnóstico de sus CLI. Modern-web-guidance se consultó en caché pero retrieve falló loggerEPERM, sin guías aplicadas/cambios de código; graphify se descubrió24/11 y no se activó para esta recuperación sin grafo previo. Backend, Frontend, QA y Documentation actuaron realmente, con recuperación de las dos últimas asignaciones pendientes; Root completó los casos finales y cleanup. El informe especifica las responsabilidades. No se instala skill o herramienta ni se ejecutan proveedores/producción/CI remota/commits/push.
+
+Se conserva `.local/ACTIVE_TASK.md` para retomar el bloqueo. El siguiente paso propuesto es AIR-024; la auditoría integral no se declara Hecha ni libre de vulnerabilidades.
+
+### Comprobación final de entrega,24/11
+
+`py -3.14 .local/air023/continuation-1/verify_delivery.py` terminó0:166archivos protegidos idénticos,43artefactos estáticos previos idénticos,11documentos anteriores ajenos a la actualización idénticos y bloque histórico del informe byte a byte una sola vez. CincoPNG retenidos coinciden con sus originales;165enlaces y37anclas/líneas válidos, alcanceGit permitido y8080/5173cerrados. Resultado en `delivery-check.json` de la continuación. No es un escaneo general de secretos ni una certificación de seguridad.
+
+`run_doc_checks.py` ejecutó el validador existente como `C:/Python314/python.exe -I -B -X utf8 scripts/validate_repository.py`, en hijo con entorno vacío allowlisted, sin credenciales de proveedor suministradas: código0/CORRECTO,437destinos locales,21tareas,6TOML,5skills y118archivos backend enumerados. La comprobación de secretos disponible tuvo0valores de proveedor; no se consultó el entorno personal. `git diff --check` también terminó0, con avisos informativos LF/CRLF. Logs/comandos completos en `repository-validation/`; se repite la comprobación de entrega al incorporar esta evidencia documental. Estos resultados no sustituyen los dos CLI oficiales que siguen fallando.
+
+## Histórico de la entrega estática y fases anteriores
+
+Evidencia desde el **2026-11-11**, actualizada durante la auditoría AIR-023 del **20–21/11/2026**. Cada apartado conserva su alcance, resultados y límites; las pruebas históricas no acreditan cambios nuevos. AIR-017 solo inspeccionó/diseñó y validó documentación. AIR-023 revisa fuentes sin ejecutar código del proyecto, PostgreSQL, proveedores o CI remota.
+
+## AIR-023 — auditoría de seguridad de fuentes
+
+La petición autoriza una auditoría delegada a `security_qa`, sin cambios de código ni implementación de correcciones. La revisión parte de HEAD `39d1ff0c2e5f0dd0dd653f7bea7a9d38dbafed40` y un árbol con 15 documentos AIR-017 previamente modificados o nuevos, que se conservan. El snapshot inicial contiene 166 archivos de producto, configuración, instrucciones y scripts. El resultado canónico es el [informe AIR-023](../audits/AIR-023-PRODUCT-AUDIT.md): entrega parcial de fuentes terminada, sin presentar como completa la ejecución estricta de la skill.
+
+Se descubrieron las cinco skills locales (`task-planning`, `api-integration`, `database-migrations`, `testing-and-review`, `documentation-sync`) y las globales `agent-browser`, `aws-emulator`, `find-skills`, `modern-web-guidance`, `security-audit`. En el directorio de sistema se observaron `imagegen`, `openai-docs`, `skill-creator`, `skill-installer` y, solo en disco sin disponibilidad registrada en el catálogo actual, `create-statusline` y `review-agent`; presencia no equivale a disponibilidad. Las skills de plugins del catálogo no se requieren para esta revisión.
+
+Se aplican prioritariamente `security-audit` y, para coordinar la entrega sin duplicar su procedimiento, `task-planning`, `testing-and-review` y `documentation-sync`. `api-integration` y `database-migrations` no se activan: no hay integración ni cambio de esquema autorizado. Las demás descubiertas tampoco se activan. Se leyó íntegramente `C:/Users/Emilio/.agents/skills/security-audit/SKILL.md`; no declara versión u origen remoto verificable. Su SHA-256 es `2A68AB5531DFCCEDAC2B054E0814F2B6517DAAE9887B3EE40AFCC5D8A7063C3A`.
+
+El rol `security_qa` se invocó realmente mediante la herramienta de delegación, con las instrucciones de `.codex/agents/security-qa.toml`; la mera existencia del TOML no se usa como prueba de ejecución. El agente delegado es propietario exclusivo del informe y los artefactos internos; el coordinador conserva planificación, este registro y seguimiento. El 21/11 se reanudaron el mismo lead y sus revisores tras el límite de uso de la sesión anterior, conservando los cuatro reconocimientos iniciales.
+
+### Restricciones y desviaciones metodológicas
+
+- El código del proyecto no se ejecuta: no se han acreditado todos los controles OS que exige la skill (red aislada, entorno vacío permitido, fuentes/toolchain de solo lectura, escrituras solo en scratch y límites de recursos). No se ejecutan Maven, npm, pruebas, navegador, escáneres ni `scripts/validate_repository.py`. Los resultados históricos siguen siendo históricos.
+- El coordinador seleccionó `.local/air023/security-audit/run-1`, verificado como ignorado por Git, para los artefactos internos. El usuario eligió expresamente la ruta del informe final, pero no ese directorio interno. Esta adaptación a la restricción de workspace se declara como desviación respecto a la salida externa por defecto de la skill.
+- La CLI oficial `validate-coverage-ledger.cjs` devuelve código 1 en Windows: `OS no-follow and nonblocking input protection is unavailable`. No se modifican sus protecciones. La validación semántica mediante funciones exportadas es complementaria y no equivale a una CLI satisfactoria; el bloqueo impide declarar completo el procedimiento estricto de la skill.
+- No se promueven artefactos generados por el proyecto ni se simulan APIs de promoción segura no disponibles. No hay servicios de producción, pruebas ofensivas externas, instalaciones, cambios de seguridad ni llamadas a proveedores, incluidos endpoints de cuenta.
+
+### Cobertura, resultados y cierre permitido
+
+El agente personalizado `security_qa` coordinó cuatro reconocimientos, seis hunters y tres críticos independientes: 13 agentes hijos distintos y dos followups de reanudación. La primera onda cubrió 26 unidades; su crítico detectó dos huecos de mapa, buffering/cardinalidad y alcance de listeners/gestión, sin afirmar vulnerabilidades. Dos hunters nuevos cubrieron esas unidades; un crítico posterior y un final-clean distinto cerraron sin huecos ni reasignaciones.
+
+El ledger final enumera 28 unidades cubiertas exclusivamente por fuente y 39 checks, con 151 archivos y tres árboles de búsqueda referenciados. Hay cero candidatos y cero registros confirmados, needs_validation o rechazados; las fases de validación y verificación de registros fueron conjuntos vacíos, sin fingir verificadores de hallazgos. No se declararon severidades ni se abrieron tareas correctivas sin un hallazgo fundamentado. Los riesgos futuros y las recomendaciones de validación/endurecimiento quedan separados en el informe; AIR-022 sigue Propuesta.
+
+Las dos CLI oficiales se ejecutaron y devolvieron código 1 por la misma protección no disponible en Windows. Las funciones puras exportadas comprobaron nuestros JSON con PASS semántico, 28 unidades/0 registros/0 errores; no se interpreta como PASS de las CLI. Metadata y artefactos conservan `run_status: incomplete` y `incomplete_reason: mandatory_validator_cli_unavailable_windows`. Se entregan internamente REPORT, FINDINGS-DETAIL y NEEDS-VALIDATION, además del informe permanente; no había ledger previo compatible.
+
+El coordinador leyó íntegramente el informe y contrastó los registros de cobertura, crítica y validación. `py -3.14 .local/air023/verify_delivery.py`, comprobador propio del coordinador que no importa código del repositorio, terminó con código 0: 166 hashes de producto/configuración intactos, alcance de cambios permitido, enlaces/anclas/líneas de fuentes y patrones acotados de secretos en los documentos cambiados comprobados. De los 15 documentos AIR-017 previos, 11 permanecen idénticos; las otras cuatro rutas de planificación/validación conservan su contenido anterior y reciben la actualización AIR-023. También cotejó 28 unidades/39 checks/151 archivos/3 árboles, cero registros, crítica final limpia y el bloqueo de ambas CLI, sin ocultarlo como éxito. Resultado retenido en `.local/air023/delivery-check.json`; los artefactos ignorados no son requisitos para leer el informe en un clon.
+
+`git -c core.fsmonitor=false --no-optional-locks diff --no-ext-diff --no-textconv --check` terminó con código 0. Tras sincronizar la documentación se repitieron el helper y diff-check, ambos con código 0: 140 enlaces y 31 anclas/líneas válidos, conservando las demás métricas de integridad y cobertura. `git check-ignore` confirmó la exclusión del resultado propio y los artefactos del run. Los chequeos propios son estáticos y no constituyen pruebas del producto ni un escaneo exhaustivo de secretos, historial o CVE. La consulta pública de un aviso de Vite está delimitada y enlazada en el informe, sin extrapolar un certificado para todas las dependencias.
+
+AIR-023 se cierra únicamente como **entrega de la revisión parcial permitida**, tras En curso → En revisión → Hecha y verificación documental/integridad. El protocolo estricto de la skill permanece incompleto por el bloqueo descrito; no se afirma que Airwise esté libre de vulnerabilidades. No se ejecutaron el proyecto, pruebas dinámicas, proveedores, producción o CI remota ni se autorizaron instalaciones, correcciones, commits o push.
+
+## AIR-017 — diseño de persistencia y recuperación completado
+
+El adjunto156182bd autoriza exclusivamente análisis/diseño/documentación y validaciones estáticas. Inicio limpio, HEAD39d1ff0(AIR-021); AIR-017 Pendiente con AIR-010/011/016 Hechas. Se revisaron también AIR-019/021, código real y política; snapshot166archivos protegidos antes de editar. El usuario informa CI satisfactoria en GitHub en el adjunto: se conserva como declaración de contexto, sin atribuir una nueva ejecución/inspección remota a esta entrega ni reescribir la evidencia histórica AIR-020.
+
+### Decisión y entrega revisable
+
+[PERSISTENCE_STRATEGY](../architecture/PERSISTENCE_STRATEGY.md) es la fuente del modelo/protocolo; [ADR-0009](../decisions/0009-progressive-persistence.md) registra la decisión A demo sin BD/ledger activo, B real con una instancia necesita durabilidad, C real multiproceso necesita el mismo almacén autoritativo compartido. PostgreSQL se recomienda para el futuro ledger, condicionado a autorización y compatibilidad/operación; no se elige versión de servidor ni se afirma alojamiento gratuito. Demo, cuentas/historial y núcleo sintético mantienen sus límites.
+
+Modelo conceptual de cuatro agrupaciones: ledger_scope, budget_bucket, flow_reservation y dispatch_attempt. Se propone guard transaccional global, READ COMMITTED y JDBC/transacciones explícitas, sin red dentro de la transacción. Pasos RESERVED precreados y arm condicional durable; idempotencia/identidad/huella/generación, ventanas, partidas contables disjuntas y recuperación conservadora. Commit incierto o restore no autorizan reenvío/liberación; fencing SQL no controla HTTP externo. Las19pruebas futuras en [TESTING_STRATEGY](TESTING_STRATEGY.md) están pendientes. AIR-022 se crea como **Propuesta**, sin iniciar instalación, SQL, migración, Java o infraestructura.
+
+### Inspección, coordinación y fuentes
+
+Lectura real de POM Java21/Boot4.1.2 y15dependencias, cinco clases de admisión y cuatro de pruebas. Backend contrastó árbol de AIR-011 y JAR existentes: spring-jdbc/spring-tx7.0.10, JdbcTemplate/JdbcClient/TransactionTemplate y JPA presentes; no se añadió ni resolvió una dependencia nueva. El handle actual por identidad, monitor JVM, Clock local y scopes bloqueados impiden afirmar un adaptador SQL intercambiable. confirm sintético no verifica recibos externos;42tests/280regresión son históricos del19/11, no tests durables.
+
+Delegación real: `air017_database` redactó únicamente el canónico y entregó su propiedad a Root para integrar precisiones; `air017_backend` inspeccionó contratos/dependencias en lectura; `air017_qa` revisó escenarios/matriz/diseño; `air017_devops` revisó operación/restauración/roles/coste. `air017_documentation` revisó coherencia y editó solo README, guía e inventario; Root integró el resto. Sin escritores simultáneos ni delegaciones simuladas. Documentation comprobó85enlaces/anclas de sus tres rutas y detectó una referencia anterior a AIR-017 en MODULES, actualizada retrospectivamente por Root.
+
+QA y Root precisaron autoridad de pasos RESERVED antes del arm, particiones sin doble conteo, control positivo de crédito0 con cargo de intento, nueva admisión por reintento, ARMED durable distinto de STARTED sintético y autorización/auditoría de conciliación. Relectura QA final conforme, sin bloqueos abiertos de diseño. DevOps confirmó cierre externo de egreso antes de restore/clones, primario, límites WAL/HA/fencing y costes no acreditados. No se prometen exactamente-un-envío, RPO cero o recuperación implementada.
+
+Fuentes públicas oficiales consultadas20/11/2026: PostgreSQL18 sobre locks/aislamiento/restricciones/WAL/backup/tiempo; Spring7.0 JDBC/transacciones y Flyway tratamiento de migraciones, registradas en el canónico. DevOps contrastó también documentación PostgreSQL current(19), sin seleccionar ese servidor. Las inferencias del protocolo son decisiones de Airwise; ninguna página acredita ensayos del proyecto. No se consultaron condiciones privadas, saldos o endpoints de proveedor.
+
+### Comprobaciones documentales
+
+| Comando / comprobación | Resultado y límite |
+|---|---|
+| Lecturas UTF-8/rg, POM, fuentes/tests, árbol/JAR locales | Ejecutadas; contratos y dependencias identificados sin modificar código, compilar o instalar |
+| Revisión Database/Backend/QA/DevOps | Ejecutada en diseño/lectura; conforme tras integrar precisiones, sin nuevas pruebas durables |
+| `py -3.14 scripts/validate_repository.py` | Código0;378destinos locales,19tareas, seis TOML y cinco skills comprobados, sin validar PostgreSQL o permisos externos |
+| `py -3.14 .local/air017/verify_scope.py` | Código0;166hashes protegidos idénticos,15rutas Markdown autorizadas; seguridad/UTF-8/whitespace sin hallazgos, sin SQL ejecutable en documentos nuevos. No es escáner general de secretos |
+| `git diff --check` | Código0; avisos informativos LF/CRLF; helper complementa whitespace de archivos nuevos |
+
+Database ejecutó un chequeo local de nueve destinos de su canónico inicial, UTF-8/espacios y ausencia de patrones SQL, todos correctos; DevOps diff-check específico0 con límite declarado para untracked. El cierre global posterior incluye nuevos archivos y cambios integrados. No se atribuyen esos checks a una suite de producto.
+
+Skills descubiertas en catálogo de sesión y disco local/global/sistema: cinco locales; globales agent-browser/aws-emulator/find-skills/modern-web-guidance/security-audit; sistema y paquetes del catálogo. create-statusline/review-agent encontrados en disco no equivalen a registrados. Aplicadas task-planning, database-migrations, testing-and-review y documentation-sync, cada una para alcance, integridad/transacciones futuras, matriz/revisión y trazabilidad. No se usaron migraciones ejecutadas ni auditoría integral; no se instalaron skills. Pages no corresponde a esta documentación Markdown explícitamente dentro del repositorio.
+
+Límites: no servidor PostgreSQL, pruebas JDBC/PG, SQL/DDL, Flyway, entidades/repositorios, Java/tests nuevos, herramientas, contenedores o configuración global. No se repite Maven/npm porque no cambia comportamiento; no HTTP real, cuenta, credenciales, pagos, deploy, commit/push o implementación posterior. Operación/versión/retención/roles/parámetros y evidencia externa deben acreditarse antes de AIR-022/habilitación. Las decisiones esenciales del diseño están tomadas; los parámetros y ensayos pendientes pertenecen a implementación/operación futuras, no son garantías ya probadas.
+
+DoD documental satisfecha tras Pendiente → En curso → En revisión → Hecha, con revisiones y comprobaciones ejecutadas. Se conservan antecedentes de ADR-0004/0008 y código/CI íntegros. Al finalizar se retira solo el checkpoint, conservando logs locales y AIR-022 como Propuesta sin iniciar.
 
 ## AIR-021 — núcleo de admisión sintético completado
 

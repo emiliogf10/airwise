@@ -25,3 +25,5 @@ Una tarea posterior vinculada a AIR-017 deberá justificar durabilidad, identida
 ## Consecuencias
 
 La implementación demuestra reglas de presupuesto y atomicidad dentro de una simulación limitada, sin afirmar protección real. Demo, POM, Wrapper y endpoints previos se preservan. Los permisos pendientes de Travelpayouts/SerpApi y la decisión de solo DEMO de ADR-0007 siguen vigentes. Compilación,42tests específicos y regresión280 satisfactorios, con revisiones Database/DevOps/Security & QA; [VALIDATION](../developer-guide/VALIDATION.md) conserva evidencia y límites. La carrera inicial de muestreo del reloj quedó corregida serializando lectura, operación y cierre sobre el ledger.
+
+Evolución documental posterior,20/11/2026: AIR-017 y [ADR-0009](0009-progressive-persistence.md) deciden persistencia progresiva y protocolo durable propuesto. No modifican este ledger ni le añaden recuperación: la implementación PostgreSQL y su contrato siguen pendientes de autorización/ensayos. ADR-0008 conserva su alcance sintético.
