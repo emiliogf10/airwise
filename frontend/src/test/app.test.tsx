@@ -53,6 +53,66 @@ async function submitSearch(user: ReturnType<typeof userEvent.setup>) {
 }
 
 describe('experiencia Airwise demo', () => {
+  it('actualiza texto visible y anuncio al pasar de cero a una y varias alternativas filtradas', async () => {
+    const user = userEvent.setup()
+    const counts = [0, 1, 3]
+    let responseIndex = 0
+    installTransport(() => {
+      const count = counts[responseIndex++]
+      const result = searchFixture(Array.from({ length: count }, (_, index) => offerFixture(index + 1)))
+      result.pagination.baseCount = 9
+      return result
+    })
+    render(<App />)
+    await fillQuery(user)
+    await user.click(screen.getByRole('button', { name: 'Buscar vuelos' }))
+    for (const count of counts) {
+      const noun = count === 1 ? 'alternativa' : 'alternativas'
+      await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent(`${count} ${noun}. Búsqueda completada.`))
+      expect(screen.getByText((_text, element) => element?.tagName === 'P' && element.textContent === `${count} ${noun} de 9 en el conjunto base · Página 1`)).toBeInTheDocument()
+      if (count !== 3) await user.click(screen.getByRole('button', { name: 'Aplicar filtros' }))
+    }
+  })
+
+  it('anuncia una alternativa parcial con singular sin perder la advertencia', async () => {
+    const user = userEvent.setup()
+    installTransport(() => ({ ...searchFixture([offerFixture()]), status: 'PARTIAL' }))
+    render(<App />)
+    await submitSearch(user)
+    expect(screen.getByRole('status')).toHaveTextContent('1 alternativa. Resultado parcial.')
+  })
+
+  it('actualiza la concordancia de selección oculta de dos a una y a ninguna sin perder la selección', async () => {
+    const user = userEvent.setup()
+    installTransport(request => {
+      const result = searchFixture(request.filters.airlineCodes.length ? [offerFixture(3)] : [offerFixture(1), offerFixture(2), offerFixture(3)])
+      result.pagination.baseCount = 3
+      return result
+    })
+    render(<App />)
+    await submitSearch(user)
+    const choices = screen.getAllByRole('checkbox', { name: /^Seleccionar oferta/ })
+    await user.click(choices[0]); await user.click(choices[1])
+    await user.click(screen.getByRole('checkbox', { name: 'D1' }))
+    await user.click(screen.getByRole('button', { name: 'Aplicar filtros' }))
+    await screen.findByText('2 alternativas seleccionadas no están visibles en esta página o con estos filtros. Se conservan para comparar.')
+    await user.click(screen.getByRole('button', { name: `Quitar oferta ${offerId(1).slice(-8)}` }))
+    expect(screen.getByText('1 alternativa seleccionada no está visible en esta página o con estos filtros. Se conserva para comparar.')).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: `Quitar oferta ${offerId(2).slice(-8)}` }))
+    expect(screen.queryByText(/no est[áa]n? visibles? en esta página/)).not.toBeInTheDocument()
+    expect(screen.getByText('0 de 4 alternativas seleccionadas')).toBeInTheDocument()
+  })
+
+  it.each([['EUR', 'EUR'], ['EUR', 'USD']])('anuncia grupos compatibles según la cantidad en %j', async (first, second) => {
+    const user = userEvent.setup()
+    installTransport(() => searchFixture([offerFixture(1, '80.00', first), offerFixture(2, '120.00', second)]), comparisonFixture([first, second]))
+    render(<App />)
+    await submitSearch(user)
+    for (const choice of screen.getAllByRole('checkbox', { name: /^Seleccionar oferta/ })) await user.click(choice)
+    await user.click(screen.getByRole('button', { name: 'Comparar selección' }))
+    await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent(first === second ? 'Comparación completada en 1 grupo compatible.' : 'Comparación completada en 2 grupos compatibles.'))
+  })
+
   it('presenta landmarks, controles etiquetados y calendario obtenido del backend', async () => {
     installTransport()
     render(<App />)
@@ -312,7 +372,7 @@ describe('experiencia Airwise demo', () => {
     await user.selectOptions(screen.getByLabelText('Moneda del precio'), 'EUR')
     await user.click(screen.getByRole('checkbox', { name: 'D2' }))
     await user.click(screen.getByRole('button', { name: 'Aplicar filtros' }))
-    await screen.findByText(/seleccionada\(s\) no está\(n\) visible/)
+    await screen.findByText(/1 alternativa seleccionada no está visible/)
     expect(searches[1].filters).toMatchObject({ airlineCodes: ['D2'], currency: 'EUR', maxPrice: '99.90' })
     await user.click(screen.getByRole('checkbox', { name: /^Seleccionar oferta/ }))
     await user.click(screen.getByRole('button', { name: 'Comparar selección' }))

@@ -36,8 +36,8 @@ export function SearchForm({ airports, dataset, busy, onSearch }: Props) {
   }
 
   const hasExample = dataset.datasetVersion === 'demo-v1' && ['OPO', 'SCQ', 'MAD'].every(code => airports.some(airport => airport.code === code))
-  return <search id="buscar" className="search-panel">
-    <div className="section-heading"><div><p className="eyebrow">01 / Explora alternativas</p><h2 id="search-title">Tu viaje, con más perspectiva.</h2></div><span className="pill">1 adulto · Turista</span></div>
+  return <search id="buscar" className="search-panel" aria-labelledby="search-title">
+    <div className="section-heading"><div><p className="eyebrow">01 / Busca tu viaje</p><h2 id="search-title">Tu viaje, con más perspectiva.</h2></div><span className="pill">1 adulto · Turista</span></div>
     <p id="calendar-hint" className="hint">Calendario simulado: {date(dataset.calendarStart)} — {date(dataset.calendarEnd)}. Solo los escenarios con datos devolverán alternativas.</p>
     <form onSubmit={submit} noValidate aria-labelledby="search-title">
       {Object.values(errors).some(Boolean) && <div className="notice notice-error" tabIndex={-1} ref={errorRef}>
@@ -45,6 +45,10 @@ export function SearchForm({ airports, dataset, busy, onSearch }: Props) {
       </div>}
       <fieldset disabled={busy} className="form-body">
         <legend className="visually-hidden">Criterios de búsqueda</legend>
+          <fieldset className="trip-options"><legend>Tipo de viaje</legend><div className="inline-choices">
+            <div className="choice"><input id="one-way" type="radio" name="tripType" value="ONE_WAY" checked={tripType === 'ONE_WAY'} onChange={() => { setTripType('ONE_WAY'); clear('returnDate') }} /><label htmlFor="one-way">Solo ida</label></div>
+            <div className="choice"><input id="round-trip" type="radio" name="tripType" value="ROUND_TRIP" checked={tripType === 'ROUND_TRIP'} onChange={() => setTripType('ROUND_TRIP')} /><label htmlFor="round-trip">Ida y vuelta</label></div>
+          </div></fieldset>
         <fieldset id="origins-group" aria-describedby={`origins-hint${errors.origins ? ' origins-error' : ''}`} aria-invalid={Boolean(errors.origins)}>
           <legend>Aeropuertos de origen <span className="required">(obligatorio)</span></legend>
           <p className="hint" id="origins-hint">Compara entre 1 y 3 aeropuertos concretos. No se amplían ciudades automáticamente.</p>
@@ -60,10 +64,7 @@ export function SearchForm({ airports, dataset, busy, onSearch }: Props) {
               <option value="">Elige un destino</option>{airports.map(airport => <option key={airport.code} value={airport.code}>{airport.code} · {airport.city ?? airport.name}</option>)}
             </select>{errors.destination && <p id="destination-error" className="field-error">{errors.destination}</p>}
           </div>
-          <fieldset className="trip-options"><legend>Modalidad</legend><div className="inline-choices">
-            <div className="choice"><input id="one-way" type="radio" name="tripType" value="ONE_WAY" checked={tripType === 'ONE_WAY'} onChange={() => { setTripType('ONE_WAY'); clear('returnDate') }} /><label htmlFor="one-way">Solo ida</label></div>
-            <div className="choice"><input id="round-trip" type="radio" name="tripType" value="ROUND_TRIP" checked={tripType === 'ROUND_TRIP'} onChange={() => setTripType('ROUND_TRIP')} /><label htmlFor="round-trip">Ida y vuelta</label></div>
-          </div></fieldset>
+
           <div className="field"><label htmlFor="outboundDate">Fecha de ida <span className="required">(obligatorio)</span></label>
             <input id="outboundDate" name="outboundDate" type="date" required min={dataset.calendarStart > dataset.referenceDate ? dataset.calendarStart : dataset.referenceDate} max={dataset.calendarEnd} value={outboundDate} aria-invalid={Boolean(errors.outboundDate)} aria-describedby={`calendar-hint${errors.outboundDate ? ' outbound-error' : ''}`} onChange={event => { setOutboundDate(event.target.value); clear('outboundDate'); clear('returnDate') }} />
             {errors.outboundDate && <p id="outbound-error" className="field-error">{errors.outboundDate}</p>}

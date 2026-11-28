@@ -1,5 +1,5 @@
 import type { FlightOffer, Journey, Price } from '../api/types'
-import { baggageText, date, duration, label, localTime, money, offerTitle, shortId } from '../lib/format'
+import { baggageText, date, duration, label, localTime, money, offerTitle, plural, shortId } from '../lib/format'
 
 export function PriceDetails({ price }: { price: Price }) {
   return <><dl className="facts">
@@ -40,9 +40,9 @@ export function FlightCard({ offer, selected, selectionFull, disabled, onSelect 
     <div className="flight-card-main"><div className="flight-itinerary"><h3 id={`offer-${offer.offerId}`}>{offerTitle(offer)}</h3>
       {offer.itinerary.journeys.map(journey => { const first = journey.segments[0]; const last = journey.segments[journey.segments.length - 1]; return <div className="journey-summary" key={journey.direction}>
         <span className="direction">{journey.direction === 'OUTBOUND' ? 'Ida' : 'Vuelta'}</span><div><strong>{first.departureAirport} <span aria-hidden="true">→</span> {last.arrivalAirport}</strong><p>{localTime(first.departureTime)}</p><p>Llegada: {localTime(last.arrivalTime)}</p></div>
-        <span className="small">{duration(journey.durationSeconds)}<br />{journey.connections.length} conexión(es)</span>
+        <span className="small">{duration(journey.durationSeconds)}<br />{journey.connections.length} {plural(journey.connections.length, 'conexión', 'conexiones')}</span>
       </div> })}
-      <p className="small">Duración de vuelo total: {duration(offer.itinerary.durationSeconds)} · {offer.itinerary.connectionCount} conexión(es). Excluye estancia y transporte terrestre.</p>
+      <p className="small">Duración de vuelo total: {duration(offer.itinerary.durationSeconds)} · {offer.itinerary.connectionCount} {plural(offer.itinerary.connectionCount, 'conexión', 'conexiones')}. Excluye estancia y transporte terrestre.</p>
     </div><div className="flight-price"><p className="price">{money(offer.price.money)}</p><p className="small">{label(offer.price.evidenceKind)}</p><p className={`freshness ${offer.price.freshness === 'FRESH' ? '' : 'warning-text'}`}>{label(offer.price.freshness)}</p><p className="small">{label(offer.price.scope.coverage)}</p>
       <div className="choice select-offer"><input type="checkbox" id={`select-${offer.offerId}`} checked={selected} disabled={disabled || (!selected && selectionFull)} onChange={onSelect} /><label htmlFor={`select-${offer.offerId}`}>{`Seleccionar oferta ${id}`}</label></div>
     </div></div>

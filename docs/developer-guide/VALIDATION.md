@@ -1,5 +1,84 @@
 # Registro de validación de Airwise
 
+## AIR-026 — sistema visual y página principal,28/11/2026
+
+Implementación acotada en styles.css/App/SearchForm y dos tests de homepage; [DESIGN_SYSTEM](../architecture/DESIGN_SYSTEM.md) registra tokens, aliases, tipografía local, escalas, radios, foco, anchos/breakpoints y componentes reales. Marca/logotipo/eslogan conservados. Cabecera móvil compacta con tres enlaces y demo visible, hero de una columna, advertencia sin redundancias y formulario protagonista con modalidad al principio. Se mantienen controles nativos, orígenes alternativos, límites, fechas y payloads. No se añadieron selectores ficticios de moneda/viajeros ni recursos remotos.
+
+### Evidencia real y accesibilidad acotada
+
+Se inspeccionaron las cinco capturas históricas AIR-023 (anteriores a AIR-025). Frente a su cabecera móvil de aproximadamente166px y formulario fuera de844px, a375×844 la nueva cabecera mide102.25px; formulario comienza en436.64px y el primer radio termina en734.47px. Los primeros controles son visibles sin desplazar; no se fuerza todo el formulario al primer viewport. Se midieron320/375/768/1024/1440 en principal, resultados y comparación: sin overflow de documento en los15 estados medidos y sin controles sin etiqueta detectados. Enlaces de navegación44px y etiquetas de selección48px o más; la marca42.25px no implica fallo del mínimoAA de24px.
+
+Teclado real: Tab por marca/navegación, Enter hacia Buscar y Tab al radio nativo con foco sólido3px; envío vacío enfoca resumen con tres errores y aria-invalid/describedby. Cargar ejemplo y buscar devuelve dos ofertas reales del proveedor demo; selección de ambas y comparación produce «Comparación completada en1 grupo compatible.» sin alertas, conservando AIR-025. No se usaron mocks o mutaciones DOM en navegador.
+
+Contraste sRGB calculado:20 pares semánticos revisados por QA; texto/canvas12.611, secundario5.618, blanco/brand6.396, advertencia/canvas6.008. El ámbar definitivo#9A4708 corrige el contraste insuficiente del orientativo#B45309 sobre la superficie heredada de observaciones (4.353→5.552); borde secundario reutiliza#788B88 (3.591sobre blanco). Axe4.12.1 en principal y comparación:0violaciones,1comprobación incompleta en cada estado por símbolo decorativo; no conformidad WCAG completa, otros navegadores/estados no acreditados. No hay transiciones decorativas nuevas.
+
+| Evidencia | Móvil | Escritorio |
+|---|---|---|
+| Antes, AIR-023 | [375 histórico](../audits/assets/air-023/home-375.png) | [Comparador histórico](../audits/assets/air-023/comparison-1440.png) |
+| Página principal nueva | [375](../audits/assets/air-026/primary-375.png) | [1440](../audits/assets/air-026/primary-1440.png) |
+| Formulario nuevo | [375](../audits/assets/air-026/form-top-375.png) | [1440](../audits/assets/air-026/form-top-1440.png) |
+| Regresión resultados | [375](../audits/assets/air-026/results-375.png) | [1440](../audits/assets/air-026/results-1440.png) |
+| Regresión comparación | [375](../audits/assets/air-026/comparison-375.png) | [1440](../audits/assets/air-026/comparison-1440.png) |
+
+También se conserva [foco por teclado](../audits/assets/air-026/keyboard-focus.png). Capturas nuevas reales inspeccionadas, sin imágenes generadas. Cuatro intentos de captura de formulario recortados/parcialmente blancos se conservan solo en .local/air026/capture-attempts, no como prueba válida del formulario completo.
+
+### Pruebas, herramientas y limpieza
+
+| Comando | Resultado |
+|---|---|
+| `npm.cmd run typecheck` (frontend) | 0 |
+| `npm.cmd run lint` (frontend) | 0 con permiso de herramienta; carga del binario nativo existente bloqueada en sandbox, sin reinstalar |
+| `npm.cmd test -- --reporter=dot` | 70 satisfactorias,1 integración opt-in omitida en suite ordinaria |
+| `npm.cmd run build` (frontend) | 0 |
+| `node scripts/verify-demo.mjs` | 0;12 HTTP reales,3 endpoints y4 criterios |
+| `node scripts/verify-ui.mjs` | 0;1 test UI/jsdom contra HTTP real, ejecutado aparte |
+
+La advertencia preexistente jsdom/React sobre `<search>` se mantiene explícita: los tests verifican su etiqueta nativa y nombre del formulario sin añadir roles redundantes para silenciarla. Las dos regresiones nuevas cubren identidad/nav/transparencia/nombre accesible y modalidad/vuelta/validación/foco. No se debilitan las aserciones AIR-025.
+
+Se preservaron fallos operativos anteriores: expiración de servidores durante aprobaciones, codificación CP1252 del lanzador y espera de pipes heredados en Windows (resueltos capturando salida CLI en archivos). El proceso demo sin origen CORS produjo403 ACCESS_DENIED y timeout de búsqueda: se confirmó en HTTP/DOM, no era regresión CSS. El lanzamiento final añade únicamente `--airwise.demo.cors.allowed-origins=http://127.0.0.1:5173` al proceso temporal ya previsto por el backend; sin editar configuración global/backend ni wildcard. Los intentos iniciales con directorio npm raíz incorrecto dieronENOENT y se repitieron en frontend. El harness final reúne arranque, integraciones, navegador y limpieza para evitar expiraciones entre aprobaciones.
+
+Evidencias en .local/air026/live-run5: argv/salidas/15mediciones, snapshots/axe/integraciones/summary; la sesión air026-qa/namespaceair026 se cerró con Browser closed y los procesos propios18788/43380 constan detenidos. Los arranques anteriores registraron su limpieza o fueron interrumpidos por el coordinador; no se detuvieron procesos ajenos. No Docker, proveedores, pagos, instalaciones o nuevas dependencias.
+
+Frontend implementó; QA hizo revisión independiente de contratos, tokens/contraste, cinco PNG históricos y overview real inicial; Documentation preparó DESIGN_SYSTEM. La última revisión ampliada del agente QA quedó interrumpida por límite de uso; Orchestrator revisó directamente JSON/PNG finales y completó integración, sin atribuir un dictamen independiente final no emitido.
+
+Skills efectivas: task-planning/testing-and-review/documentation-sync y agent-browser con core instalado. modern-web-guidance se intentó offline «responsive search form», ENOTCACHED; no se aplicó una guía ni se instaló herramienta. Catálogos local/global/sistema contrastados; sin auditoría security-audit. AIR-023/AIR-024 Bloqueadas y sus archivos/evidencias preservados; AIR-022 aplazada. No commit/push ni tarea posterior.
+
+
+### Verificación de cierre AIR-026
+
+`py -3.14 scripts/validate_repository.py` exit0:470 destinos locales,23 tareas,6 roles y5 skills. `git diff --check` exit0. Guard propio `.local/air026/check_delivery.py` exit0:219 archivos de baseline revisados,211 protegidos intactos (incluyendo backend/REST/deps/CI, cambios AIR-025 previos, informe y5 capturas históricas); solo fuentes/documentos/evidencias autorizados afectados. Nueve PNG nuevos reales conservados. AIR-026 Hecha; AIR-023/AIR-024 Bloqueadas, AIR-022 aplazada. Revisiones acotadas, sin certificación global de accesibilidad. No se ejecutó commit, push o fase posterior.
+
+## AIR-025 — concordancia de textos dinámicos,26/11/2026
+
+Promoción expresa de IMP-009/AIR023-V01. Frontend implementó y probó; Security & QA revisó fuentes/tests de forma independiente, sin bloqueantes; Orchestrator integró, ejecutó checks completos y sincronizó documentos. No backend/Database/DevOps ni auditoría security-audit nuevos.
+
+Causa: literal `alternativas` junto a `pagination.filteredCount` tanto en App como SearchResults. Se añade `plural(count,singular,multiple)` en la utilidad de formato existente: solo1 singular; cero/varios plural. Se conservan los números, `<strong>`, role=status/aria-atomic, resultado parcial, base y página independientes. Equivalentes corregidos y justificados: selección oculta y exclusiones con `(s)/(n)`, anuncio de grupos, unidades/ofertas/observaciones por fuente, verbo de truncado según visibles y sustantivo según total, conexiones y piezas. No se cambia «n de4 alternativas seleccionadas» (se refiere al total4), adulto fijo MVP, abreviaturas o formatos monetarios/fecha; no se demostró defecto equivalente en ellos. Sin dependencias o i18n completo.
+
+Tests: cinco casos App y diez en dynamic-text.test.tsx, más una aserción previa actualizada. Incluyen cero/uno/varios, actualización dinámica, parcial singular, ocultas2→1→0, grupos1/2, página vacía con contador filtrado distinto de base, exclusiones/fuente, observaciones truncadas, conexiones/piezas y conservación de desconocidos por la guarda existente. QA no ejecutó suites duplicadas.
+
+| Comando ejecutado | Resultado |
+|---|---|
+| `npm.cmd run typecheck` | exit0 |
+| `npm.cmd run lint` | exit0 |
+| `npm.cmd test -- --reporter=dot src/test/dynamic-text.test.tsx src/test/app.test.tsx` | Frontend:36 pruebas,2 archivos, exit0 |
+| `npm.cmd test -- --reporter=dot` | Orchestrator:68 satisfactorias,1 integración opt-in omitida, exit0 |
+| `npm.cmd run build` | exit0; Vite8.3.8,25 módulos |
+
+Se mantiene una advertencia preexistente React/jsdom sobre la etiqueta HTML `<search>`; no acredita un fallo en navegador ni se cambia la semántica para silenciarla. No se ejecutó la integración opt-in: los cambios afectan presentación y tienen regresiones específicas con fixtures sintéticas, sin alterar el contrato o cliente HTTP.
+
+### Revisión visual intentada y limpieza
+
+agent-browser existente consultado con su skill/core, sin instalación. QA obtuvo socket no escribible y un reintento con permiso quedó abortado al interrumpir el coordinador la espera (no rechazo del usuario ni del auto-review). Orchestrator intentó dos navegaciones `air025-root` a127.0.0.1:5173: ERR_CONNECTION_REFUSED después de que los servidores demo alcanzaran su límite automático de300s. No hubo revisión visual válida ni capturas nuevas. Las comprobaciones RTL/jsdom anteriores no se presentan como E2E de navegador.
+
+La demo real se inició con Java/classpath ya resuelto y Vite existente, bind loopback, perfil demo y entorno sin claves. No se recompiló ni modificó backend. Los dos intentos dejaron cleanup=true para sus procesos propios (6920/43548 y23492/3248). Sesiones temporales air025-root y air025-qa cerradas con confirmación `Browser closed`. Ningún proceso ajeno detenido. No Docker ni llamadas a proveedores.
+
+### Skills, trazabilidad y pendientes
+
+Descubiertos catálogos local/global/sistema; aplicadas task-planning, testing-and-review, documentation-sync y agent-browser. modern-web-guidance se consultó offline con «announce dynamic counts»: ENOTCACHED; no se descargó o instaló herramienta ni se aplicaron guías. graphify consultada: sin grafo y búsqueda puntual se utilizó rg, sin generar un pipeline. security-audit no corresponde al alcance y no se ejecutó.
+
+AIR-023/AIR-024 siguen Bloqueadas. Seguimiento completo de AIR-024 archivado en `.local/air024/ACTIVE_TASK-ARCHIVED-20261126.md`, sin eliminar evidencias o planes. Evidencia AIR-025 bajo `.local/air025/`; informe histórico preservado como bloque anterior a su resolución. No commit/push o tarea posterior. Validación documental final y alcance se registran tras ejecutarlos; la limitación visual se mantiene explícita.
+
+
 ## AIR-024 — recuperación controlada25/11/2026, motor indisponible
 
 **Estado vigente: AIR-024 y AIR-023 Bloqueadas.** La descarga de la imagen oficial está autorizada. Esta continuación ejecutó únicamente el diagnóstico solicitado y una operación de reinicio normal; no repitió auditoría, suites, navegador del producto o validadores Windows. El [informe canónico](../audits/AIR-023-PRODUCT-AUDIT.md) contiene los comandos, evidencias e interpretación detallados. Los apartados posteriores conservan sus fechas históricas, incluida la autorización que entonces estaba pendiente.
@@ -1034,3 +1113,5 @@ airwise/
 Tras la primera suite de180 pruebas, el proceso Java independiente encontró un fallo que SpringBootTest no reproducía: goteo400 tras8,09s. DevTools había cargado BodyReadDeadline en AppClassLoader y RestartClassLoader; Protocol y filtro no compartían el ThreadLocal. La traza `.local/air014/deadline-classloaders.log` confirma la causa. Se añadió una guarda previa al bind por identidad real del handler/loader y una regresión con URLClassLoader aislado, sin puentes globales, reflexión propia, cambio del main o retirada de la dependencia.
 
 Receta corregida: `-Dspring.devtools.restart.enabled=false` en la JVM, antes del main; application-demo.properties desactiva además defaults de desarrollo. Java independiente/curl repetido con DevTools presente: cuatro estados esperados y goteo400 en5,01s. Arranque negativo con restart habilitado: mensaje fijo de guarda y Spring abortado sin puerto abierto, `.local/air014/restart-guard-results.json`. DevTools RestartLauncher devolvió código0 a pesar del fallo; no se confunde con un contexto arrancado. Todos los procesos de verificación se detuvieron. La suite final se repitió desde limpio después de esta guarda, con el total indicado en el cierre AIR-014.
+
+AIR-025: cierre verificado26/11/2026 tras QA conforme. `py -3.14 scripts/validate_repository.py` exit0 (451 destinos/22 tareas/6 roles/5 skills); `git diff --check` exit0; guard local de alcance exit0,218 archivos trackeados y208 protegidos intactos, informe histórico77070 bytes preservado como prefijo exacto. La primera validación detectó en AIR-024 la etiqueta «Evidencia histórica» en vez de «Evidencia»; se normalizó solo la etiqueta sin alterar hechos o estado. Limpieza de los dos pares Java/Vite propios y de ambas sesiones de navegador confirmada; la limitación visual permanece. Sin código backend/config/deps/CI/Docker o proveedores.

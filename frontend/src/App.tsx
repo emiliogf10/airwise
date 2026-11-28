@@ -4,6 +4,7 @@ import { ApiError, compareFlights, getAirports, searchFlights } from './api/clie
 import { ComparisonPanel } from './components/ComparisonPanel'
 import { SearchFilters } from './components/SearchFilters'
 import { emptyFilters } from './lib/search'
+import { plural } from './lib/format'
 import { SearchForm } from './components/SearchForm'
 import { SearchResults } from './components/SearchResults'
 import { ErrorPanel, LoadingPanel } from './components/StatusPanel'
@@ -79,7 +80,7 @@ export default function App() {
       if (previous && (previous.datasetVersion !== response.context.datasetVersion || previous.fingerprint !== response.context.fingerprint)) clearSelection('La versión o la consulta canónica ha cambiado. Selecciona de nuevo las alternativas.')
       contextRef.current = response.context; setContext(response.context); setResult(response)
       setRequest({ ...next, query: response.context.query, datasetVersion: response.context.datasetVersion })
-      setSearchLoading(false); setAnnouncement(`${response.pagination.filteredCount} alternativas. ${response.status === 'PARTIAL' ? 'Resultado parcial.' : 'Búsqueda completada.'}`)
+      setSearchLoading(false); setAnnouncement(`${response.pagination.filteredCount} ${plural(response.pagination.filteredCount, 'alternativa', 'alternativas')}. ${response.status === 'PARTIAL' ? 'Resultado parcial.' : 'Búsqueda completada.'}`)
       requestAnimationFrame(() => resultsHeading.current?.focus())
     } catch (error) {
       if (controller.signal.aborted || isAborted(error)) return
@@ -119,7 +120,7 @@ export default function App() {
       if (!active || response.context.datasetVersion !== active.datasetVersion || response.context.fingerprint !== active.fingerprint) {
         clearSelection('El contexto de comparación ha cambiado. Repite la búsqueda y selecciona de nuevo.'); return
       }
-      setComparison(response); setComparisonLoading(false); setAnnouncement(`Comparación completada en ${response.groups.length} grupo(s) compatible(s).`)
+      setComparison(response); setComparisonLoading(false); setAnnouncement(`Comparación completada en ${response.groups.length} ${plural(response.groups.length, 'grupo compatible', 'grupos compatibles')}.`)
       requestAnimationFrame(() => compareHeading.current?.focus())
     } catch (error) {
       if (controller.signal.aborted || isAborted(error)) return
@@ -134,9 +135,9 @@ export default function App() {
     <a className="skip-link" href="#contenido">Saltar al contenido</a>
     <header className="site-header"><a className="brand" href="#contenido" aria-label="Airwise, inicio"><span className="brand-symbol" aria-hidden="true">↗</span>airwise<span className="brand-dot" aria-hidden="true">.</span></a><nav aria-label="Principal"><a href="#buscar">Buscar</a><a href="#resultados">Resultados</a><a href="#comparar">Comparar</a></nav><span className="demo-indicator"><span aria-hidden="true">●</span> Modo demo</span></header>
     <main>
-      <section className="hero"><div><p className="eyebrow">Vuela con criterio</p><h1 id="contenido" tabIndex={-1}>Más alternativas.<br /><span>Mejores decisiones.</span></h1><p className="hero-description">Compara aeropuertos, entiende cada trayecto y descubre lo que hay detrás de un precio.</p></div><div className="hero-note"><span className="pill">DEMO · Entorno de exploración</span><p>Transparencia desde el primer vuelo.</p><span>Datos sintéticos, condiciones visibles y comparaciones explicables. Sin reservas ni disponibilidad real.</span></div></section>
+      <section className="hero" aria-labelledby="contenido"><div><p className="eyebrow">Vuela con criterio</p><h1 id="contenido" tabIndex={-1}>Más alternativas.<br /><span>Mejores decisiones.</span></h1><p className="hero-description">Compara aeropuertos de salida y entiende cada opción antes de decidir.</p></div></section>
       <div className="workspace">
-        <div className="demo-banner"><strong>Estás explorando un escenario simulado.</strong><span>Los vuelos, precios y tiempos son sintéticos; su vigencia se evalúa con el reloj fijo del dataset, no con la fecha actual.</span></div>
+        <div className="demo-banner"><strong>Demo con datos sintéticos.</strong><span>Sin reservas ni disponibilidad real. Precios y tiempos simulados, evaluados con el reloj fijo del dataset, no con la fecha actual.</span></div>
         {catalogLoading && <LoadingPanel>Cargando aeropuertos del escenario demo…</LoadingPanel>}
         {catalogError !== null && <ErrorPanel error={catalogError} onRetry={() => { setCatalogLoading(true); setCatalogError(null); setCatalogAttempt(value => value + 1) }} />}
         {catalog && <SearchForm key={catalog.dataset.datasetVersion} airports={catalog.items} dataset={catalog.dataset} busy={searchLoading} onSearch={search} />}
@@ -152,7 +153,7 @@ export default function App() {
         <section id="comparar" className="compare-section" aria-busy={comparisonLoading}>
           <div className="section-heading"><div><p className="eyebrow">03 / Decide con contexto</p><h2 tabIndex={-1} ref={compareHeading}>Compara tus alternativas</h2></div><span className="pill">De 2 a 4 ofertas</span></div>
           {selectionNotice && <p className="notice">{selectionNotice}</p>}
-          {hiddenSelection > 0 && <p className="notice">{hiddenSelection} alternativa(s) seleccionada(s) no está(n) visible(s) en esta página o con estos filtros. Se conservan para comparar.</p>}
+          {hiddenSelection > 0 && <p className="notice">{hiddenSelection} {plural(hiddenSelection, 'alternativa seleccionada no está visible', 'alternativas seleccionadas no están visibles')} en esta página o con estos filtros. {plural(hiddenSelection, 'Se conserva', 'Se conservan')} para comparar.</p>}
           {context && catalog ? <ComparisonPanel key={`${context.fingerprint}:${[...selected.keys()].join(',')}`} selected={[...selected.values()]} context={context} dataset={catalog.dataset} result={comparison} busy={comparisonLoading || searchLoading} onRemove={removeSelection} onCompare={next => void runComparison(next)} onInvalidate={invalidateComparison} /> : <p className="hint">Busca vuelos y selecciona al menos dos itinerarios para comparar precios, duración, conexiones o componentes conocidos con estimaciones.</p>}
           {comparisonLoading && <LoadingPanel>Comparando alternativas en el servidor demo…</LoadingPanel>}
           {comparisonError !== null && <div tabIndex={-1} ref={compareErrorFocus}><ErrorPanel error={comparisonError} /></div>}

@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+### 2026-11-28 — AIR-026: sistema de diseño y página principal
+
+- Cierre verificado:470 enlaces/23 tareas, diff-check0 y211 archivos protegidos intactos; nueve capturas reales. AIR-023/AIR-024 siguen Bloqueadas.
+
+- Tokens CSS semánticos con aliases existentes; cabecera móvil compacta, introducción más breve y formulario protagonista, conservando identidad y transparencia demo.
+- Modalidad nativa al principio y formulario/landmark nombrados; reglas y payloads intactos. Dos regresiones nuevas;70 tests ordinarios y1 opt-in omitida, integraciones aparte satisfactorias, typecheck/lint/build0.
+- Nueve capturas reales nuevas y comprobaciones responsive/teclado/contraste acotadas documentadas, sin afirmar WCAG completa. Sesión y procesos propios cerrados; sin backend/deps/CI/Docker/proveedores o commit/push.
+
+
+### 2026-11-26 — AIR-025: concordancia de textos dinámicos
+
+- Promovida IMP-009: corregidos contador visible y anuncio accesible singular/plural sin cambiar filteredCount; utilidad mínima compartida y concordancias equivalentes justificadas.
+- Añadidos15 casos de regresión;68 pruebas frontend satisfactorias y1 integración opt-in omitida. Typecheck/lint/build correctos; QA conforme. Revisión visual intentada sin evidencia válida por límites del entorno local, documentada sin capturas ficticias.
+- AIR-023/AIR-024 permanecen Bloqueadas; seguimiento AIR-024 archivado íntegro. Sin backend, dependencias, contratos, estilos, CI, Docker, proveedores, commit o push.
+
+
 ### 2026-11-26 — consolidación y verificación final del diagnóstico AIR-024
 
 - Integrados el informe y dictámenes previos y sincronizados los cinco documentos previstos, conservando las operaciones Docker del25/11 con sus fechas reales.
@@ -140,3 +156,5 @@
 - Aplicadas diez exclusiones preventivas para temporales, nombres de credenciales e informes privados antes del primer commit; actualizado el informe con AIR-006 y la revisión real de `security_qa`, conservando la evidencia histórica y el backend original.
 
 No hay versión publicada. `backend:0.0.1-SNAPSHOT` es la coordenada generada, no una release de Airwise. Existe el primer commit local `439826c`; AIR-010 no hace commits, push, despliegues ni llamadas a las APIs de vuelos.
+
+AIR-025: cierre verificado26/11/2026 tras QA conforme. `py -3.14 scripts/validate_repository.py` exit0 (451 destinos/22 tareas/6 roles/5 skills); `git diff --check` exit0; guard local de alcance exit0,218 archivos trackeados y208 protegidos intactos, informe histórico77070 bytes preservado como prefijo exacto. La primera validación detectó en AIR-024 la etiqueta «Evidencia histórica» en vez de «Evidencia»; se normalizó solo la etiqueta sin alterar hechos o estado. Limpieza de los dos pares Java/Vite propios y de ambas sesiones de navegador confirmada; la limitación visual permanece. Sin código backend/config/deps/CI/Docker o proveedores.

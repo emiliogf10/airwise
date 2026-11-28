@@ -1,9 +1,14 @@
 import type { Allowance, FlightOffer, Money } from '../api/types'
 
+/** Spanish count agreement: only one uses the singular form; zero uses plural. */
+export function plural(count: number, singular: string, multiple: string): string {
+  return count === 1 ? singular : multiple
+}
+
 export function baggageText(value: Allowance): string {
   if (value.status === 'NOT_INCLUDED') return 'No incluido; precio de compra desconocido'
   if (value.status !== 'INCLUDED') return 'Desconocido; no implica gratuidad'
-  return `Incluido · ${value.pieces === null ? 'piezas desconocidas' : `${value.pieces} pieza(s)`} · ${value.weightKg === null ? 'peso desconocido' : `${value.weightKg} kg`}`
+  return `Incluido · ${value.pieces === null ? 'piezas desconocidas' : `${value.pieces} ${plural(value.pieces, 'pieza', 'piezas')}`} · ${value.weightKg === null ? 'peso desconocido' : `${value.weightKg} kg`}`
 }
 
 /** Money is formatted from its decimal string, without floating-point conversion. */
