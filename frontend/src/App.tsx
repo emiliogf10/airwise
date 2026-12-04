@@ -8,6 +8,7 @@ import { plural } from './lib/format'
 import { SearchForm } from './components/SearchForm'
 import { SearchResults } from './components/SearchResults'
 import { ErrorPanel, LoadingPanel } from './components/StatusPanel'
+import { availableDemoScenarios } from './lib/demoScenarios'
 
 function baseKey(request: SearchRequest) { return JSON.stringify({ datasetVersion: request.datasetVersion, query: { ...request.query, origins: [...request.query.origins].sort() } }) }
 function isAborted(error: unknown) { return typeof error === 'object' && error !== null && 'name' in error && error.name === 'AbortError' }
@@ -36,6 +37,7 @@ export default function App() {
   const compareHeading = useRef<HTMLHeadingElement>(null)
   const errorFocus = useRef<HTMLDivElement>(null)
   const compareErrorFocus = useRef<HTMLDivElement>(null)
+  const scenariosDetails = useRef<HTMLDetailsElement>(null)
 
   useEffect(() => {
     const controller = new AbortController()
@@ -140,15 +142,19 @@ export default function App() {
         <div className="demo-banner"><strong>Demo con datos sintéticos.</strong><span>Sin reservas ni disponibilidad real. Precios y tiempos simulados, evaluados con el reloj fijo del dataset, no con la fecha actual.</span></div>
         {catalogLoading && <LoadingPanel>Cargando aeropuertos del escenario demo…</LoadingPanel>}
         {catalogError !== null && <ErrorPanel error={catalogError} onRetry={() => { setCatalogLoading(true); setCatalogError(null); setCatalogAttempt(value => value + 1) }} />}
-        {catalog && <SearchForm key={catalog.dataset.datasetVersion} airports={catalog.items} dataset={catalog.dataset} busy={searchLoading} onSearch={search} />}
+        {catalog && <SearchForm key={catalog.dataset.datasetVersion} airports={catalog.items} dataset={catalog.dataset} busy={searchLoading} onSearch={search} submittedQuery={request?.query} scenariosUnavailable={versionUnavailable} scenariosRef={scenariosDetails} />}
         <section id="resultados" className="results-section" aria-busy={searchLoading}>
           <div className="section-heading"><div><p className="eyebrow">02 / Entiende cada opción</p><h2 tabIndex={-1} ref={resultsHeading}>Resultados de tu búsqueda</h2></div>{result && <span className="pill pill-soft">DEMO · {result.status === 'PARTIAL' ? 'Parcial' : 'Completa'}</span>}</div>
           {!request && !searchLoading && <div className="initial-state"><span className="initial-icon" aria-hidden="true">↗</span><h3>El viaje empieza con una buena comparación.</h3><p>Elige tus aeropuertos y fechas o carga el ejemplo demo. Aquí encontrarás itinerarios y condiciones para decidir con contexto.</p></div>}
-          {request && catalog && <SearchFilters key={baseKey(request)} query={request.query} dataset={catalog.dataset} initial={request.filters} sort={request.sort} pageSize={request.pageSize} busy={searchLoading || versionUnavailable} onApply={(filters, sort, pageSize) => void runSearch({ ...request, filters, sort, pageSize, page: 0 })} />}
+          <div className="results-workspace">
+          {request && catalog && <SearchFilters key={baseKey(request)} query={request.query} dataset={catalog.dataset} initial={request.filters} sort={request.sort} pageSize={request.pageSize} confirmed={result !== null} busy={searchLoading || versionUnavailable} onApply={(filters, sort, pageSize) => void runSearch({ ...request, filters, sort, pageSize, page: 0 })} />}
+          <div className="results-content">
           {searchLoading && <LoadingPanel>Buscando alternativas en el escenario demo…</LoadingPanel>}
           {searchError !== null && <div tabIndex={-1} ref={errorFocus}><ErrorPanel error={searchError} onRetry={request && !versionUnavailable ? () => void runSearch(request) : undefined} /></div>}
           {versionUnavailable && <button type="button" className="button" onClick={resetCatalog}>Reiniciar catálogo y búsqueda</button>}
-          {result && <SearchResults result={result} selected={selected} busy={searchLoading || comparisonLoading} onSelect={toggleSelection} onPage={page => { if (request) void runSearch({ ...request, page }) }} />}
+          {result && <SearchResults result={result} airports={catalog?.items} selected={selected} busy={searchLoading || comparisonLoading} onSelect={toggleSelection} onPage={page => { if (request) void runSearch({ ...request, page }) }} />}
+          {result?.pagination.baseCount === 0 && catalog && !versionUnavailable && availableDemoScenarios(catalog.dataset, catalog.items).length > 0 && <div className="demo-empty-access"><p className="small">Puedes explorar otras consultas preparadas del conjunto sintético sin cambiar estos resultados.</p><button type="button" className="button button-secondary" onClick={() => { const details = scenariosDetails.current; if (details) { details.open = true; details.querySelector('summary')?.focus() } }}>Explorar escenarios demo</button></div>}
+          </div></div>
         </section>
         <section id="comparar" className="compare-section" aria-busy={comparisonLoading}>
           <div className="section-heading"><div><p className="eyebrow">03 / Decide con contexto</p><h2 tabIndex={-1} ref={compareHeading}>Compara tus alternativas</h2></div><span className="pill">De 2 a 4 ofertas</span></div>

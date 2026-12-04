@@ -1,4 +1,4 @@
-import type { Allowance, FlightOffer, Money } from '../api/types'
+import type { Allowance, FlightOffer, FlightTime, Money, SearchSort } from '../api/types'
 
 /** Spanish count agreement: only one uses the singular form; zero uses plural. */
 export function plural(count: number, singular: string, multiple: string): string {
@@ -34,6 +34,23 @@ export function date(value: string | null): string {
 export function localTime(value: { localDateTime: string | null; offset: string | null; zoneId: string | null }): string {
   if (!value.localDateTime) return 'Horario desconocido'
   return `${date(value.localDateTime)} · ${value.localDateTime.slice(11, 16)}${value.zoneId ? ` · ${value.zoneId}` : ''}${value.offset ? ` (UTC${value.offset === 'Z' ? '' : value.offset})` : ''}`
+}
+
+export function localClock(value: FlightTime): string {
+  return value.localDateTime?.slice(11, 16) || 'Horario desconocido'
+}
+
+/** Calendar-day difference in the supplied local dates, never elapsed flight time. */
+export function localDayChange(departure: FlightTime, arrival: FlightTime): number | null {
+  const values = [departure.localDateTime, arrival.localDateTime].map(value => value?.slice(0, 10))
+  if (values.some(value => !value || !/^\d{4}-\d{2}-\d{2}$/.test(value))) return null
+  const days = values.map(value => Date.parse(`${value}T00:00:00Z`))
+  if (days.some((value, index) => !Number.isFinite(value) || new Date(value).toISOString().slice(0, 10) !== values[index])) return null
+  return (days[1] - days[0]) / 86400000
+}
+
+export function sortLabel(sort: SearchSort): string {
+  return { DEFAULT: 'Orden predeterminado', PRICE_ASC: 'Precio dentro de cada grupo compatible', DURATION_ASC: 'Menor duración', CONNECTIONS_ASC: 'Menos conexiones' }[sort]
 }
 
 export function offerTitle(offer: FlightOffer): string {

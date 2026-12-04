@@ -6,7 +6,7 @@ import type { ComparisonRequest, ComparisonResponse, SearchRequest, SearchRespon
 import { airportFixture, comparisonFixture, errorFixture, jsonResponse, offerFixture, offerId, searchFixture } from './fixtures'
 
 type SearchHandler = (request: SearchRequest) => SearchResponse | Response | Promise<SearchResponse | Response>
-type ComparisonHandler = (request: ComparisonRequest) => ComparisonResponse | Promise<ComparisonResponse>
+type ComparisonHandler = (request: ComparisonRequest) => ComparisonResponse | Response | Promise<ComparisonResponse | Response>
 
 function installTransport(search: SearchHandler = () => searchFixture(), comparison: ComparisonResponse | ComparisonHandler = comparisonFixture()) {
   const searches: SearchRequest[] = []
@@ -26,6 +26,7 @@ function installTransport(search: SearchHandler = () => searchFixture(), compari
       const request = JSON.parse(String(options?.body)) as ComparisonRequest
       comparisons.push(request)
       const result = typeof comparison === 'function' ? await comparison(request) : comparison
+      if (result instanceof Response) return result
       return jsonResponse({ ...result, context: { ...result.context, query: request.query }, primary: request.primary, requiredComponents: request.requiredComponents })
     }
     throw new Error('La prueba ha intentado una ruta no demo')
@@ -69,7 +70,7 @@ describe('experiencia Airwise demo', () => {
     for (const count of counts) {
       const noun = count === 1 ? 'alternativa' : 'alternativas'
       await waitFor(() => expect(screen.getByRole('status')).toHaveTextContent(`${count} ${noun}. Búsqueda completada.`))
-      expect(screen.getByText((_text, element) => element?.tagName === 'P' && element.textContent === `${count} ${noun} de 9 en el conjunto base · Página 1`)).toBeInTheDocument()
+      expect(screen.getByText((_text, element) => element?.tagName === 'P' && element.textContent === `${count} ${noun} de 9 antes de aplicar filtros · Página 1`)).toBeInTheDocument()
       if (count !== 3) await user.click(screen.getByRole('button', { name: 'Aplicar filtros' }))
     }
   })
@@ -223,6 +224,30 @@ describe('experiencia Airwise demo', () => {
     expect(await screen.findByRole('alert')).toBeInTheDocument()
     expect(screen.queryByText(/internal-stack-marker/)).not.toBeInTheDocument()
     expect(screen.queryByRole('checkbox', { name: /^Seleccionar oferta/ })).not.toBeInTheDocument()
+  })
+
+  it('mantiene la comparación sin resultado ante un error HTTP sanitizado y permite reintentar explícitamente', async () => {
+    const user = userEvent.setup()
+    let fail = true
+    const { comparisons } = installTransport(() => searchFixture(), () => {
+      if (fail) { fail = false; return jsonResponse({ ...errorFixture(), message: 'comparison-internal-marker' }, 503) }
+      return comparisonFixture()
+    })
+    const { container } = render(<App />)
+    await submitSearch(user)
+    for (const offer of screen.getAllByRole('checkbox', { name: /^Seleccionar oferta/ })) await user.click(offer)
+    await user.click(screen.getByRole('button', { name: 'Comparar selección' }))
+    expect(await screen.findByRole('alert')).toBeVisible()
+    expect(screen.queryByText(/comparison-internal-marker/)).not.toBeInTheDocument()
+    expect(container.querySelector('.comparison-results')).toBeNull()
+    expect(screen.getByText('Sin resultado vigente. Elige un criterio y pulsa Comparar selección.')).toBeVisible()
+    expect(screen.getByLabelText('Criterio de comparación')).toBeEnabled()
+    expect(screen.getByRole('button', { name: 'Comparar selección' })).toBeEnabled()
+    expect(comparisons).toHaveLength(1)
+    await user.click(screen.getByRole('button', { name: 'Comparar selección' }))
+    expect(await screen.findByRole('heading', { name: 'Grupo compatible 1' })).toBeVisible()
+    expect(comparisons).toHaveLength(2)
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument()
   })
 
   it('presenta el estado vacío sin fabricar ofertas', async () => {
@@ -415,5 +440,133 @@ describe('experiencia Airwise demo', () => {
     expect(screen.queryByRole('heading', { name: /^Grupo compatible/ })).not.toBeInTheDocument()
     expect(screen.queryByRole('button', { name: 'Comparar selección' })).not.toBeInTheDocument()
     expect(screen.getAllByRole('checkbox', { name: /^Seleccionar oferta/ }).every((choice) => !(choice as HTMLInputElement).checked)).toBe(true)
+  })
+
+  it('prepara otro escenario conservando filtros, selección, comparación y estimaciones hasta un envío válido', async () => {
+    const user = userEvent.setup()
+    const { searches, comparisons } = installTransport()
+    render(<App />)
+    await submitSearch(user)
+    await user.selectOptions(screen.getByLabelText('Ordenar por'), 'DURATION_ASC')
+    await user.click(screen.getByRole('button', { name: 'Aplicar filtros' }))
+    await waitFor(() => expect(searches).toHaveLength(2))
+    for (const choice of await screen.findAllByRole('checkbox', { name: /^Seleccionar oferta/ })) await user.click(choice)
+    await user.click(screen.getByRole('button', { name: 'Añadir estimaciones de traslado' }))
+    await user.click(screen.getByRole('checkbox', { name: 'Traslado al aeropuerto de ida' }))
+    const estimates = screen.getAllByRole('textbox', { name: /^Traslado al aeropuerto de ida ·/ })
+    await user.type(estimates[0], '40'); await user.type(estimates[1], '0')
+    await user.click(screen.getByRole('button', { name: 'Comparar selección' }))
+    await screen.findByRole('heading', { name: 'Grupo compatible 1' })
+    await user.click(screen.getByText('Explora Airwise'))
+    const preset = screen.getByRole('button', { name: 'Cargar escenario: Explora precios y conexiones' })
+    await user.click(preset)
+    expect(searches).toHaveLength(2); expect(comparisons).toHaveLength(1)
+    expect(screen.getByRole('heading', { name: 'Grupo compatible 1' })).toBeInTheDocument()
+    expect(screen.getByLabelText('Ordenar por')).toHaveValue('DURATION_ASC')
+    expect(estimates[0]).toHaveValue('40'); expect(estimates[1]).toHaveValue('0')
+    expect(screen.getByText('2 de 4 alternativas seleccionadas')).toBeInTheDocument()
+    expect(screen.getByText(/Los resultados y la selección corresponden a la última búsqueda enviada/)).toBeInTheDocument()
+    await user.selectOptions(screen.getByLabelText(/^Aeropuerto de destino/), 'OPO')
+    await user.click(screen.getByRole('button', { name: 'Buscar vuelos' }))
+    expect(searches).toHaveLength(2)
+    expect(screen.getByRole('heading', { name: 'Grupo compatible 1' })).toBeInTheDocument()
+    await user.click(preset)
+    await user.click(screen.getByRole('button', { name: 'Buscar vuelos' }))
+    await waitFor(() => expect(searches).toHaveLength(3))
+    await screen.findAllByRole('checkbox', { name: /^Seleccionar oferta/ })
+    expect(searches[2]).toMatchObject({ query: { outboundDate: '2027-02-12', returnDate: null }, sort: 'DEFAULT', page: 0 })
+    expect(screen.queryByRole('heading', { name: 'Grupo compatible 1' })).not.toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Comparar selección' })).not.toBeInTheDocument()
+    expect(screen.queryByRole('textbox', { name: /^Traslado al aeropuerto de ida ·/ })).not.toBeInTheDocument()
+    expect(screen.getByLabelText('Ordenar por')).toHaveValue('DEFAULT')
+    expect(screen.getAllByRole('checkbox', { name: /^Seleccionar oferta/ }).every(choice => !(choice as HTMLInputElement).checked)).toBe(true)
+    expect(comparisons).toHaveLength(1)
+  })
+
+  it('abre escenarios desde vacío sin consultar, conserva el vacío al cargar y busca solo al enviar', async () => {
+    const user = userEvent.setup()
+    const { searches, comparisons } = installTransport(request => request.query.outboundDate === '2027-02-14' ? searchFixture([]) : searchFixture())
+    render(<App />)
+    await screen.findByRole('button', { name: 'Cargar ejemplo demo' })
+    await user.click(screen.getByText('Explora Airwise'))
+    await user.click(screen.getByText('Otros estados de la demo'))
+    await user.click(screen.getByRole('button', { name: 'Cargar escenario: Búsqueda sin alternativas' }))
+    expect(searches).toHaveLength(0)
+    await user.click(screen.getByRole('button', { name: 'Buscar vuelos' }))
+    await screen.findByRole('heading', { name: 'No hay alternativas en este escenario' })
+    await user.click(screen.getByText('Explora Airwise'))
+    const details = document.querySelector('#demo-scenarios') as HTMLDetailsElement
+    expect(details.open).toBe(false)
+    await user.click(screen.getByRole('button', { name: 'Explorar escenarios demo' }))
+    expect(details.open).toBe(true)
+    expect(details.querySelector('summary')).toHaveFocus()
+    expect(searches).toHaveLength(1)
+    await user.click(screen.getByRole('button', { name: 'Cargar escenario: Empieza con un vuelo de ida' }))
+    expect(screen.getByRole('heading', { name: 'No hay alternativas en este escenario' })).toBeInTheDocument()
+    expect(searches).toHaveLength(1); expect(comparisons).toHaveLength(0)
+    await user.click(screen.getByRole('button', { name: 'Buscar vuelos' }))
+    await screen.findAllByRole('checkbox', { name: /^Seleccionar oferta/ })
+    expect(searches).toHaveLength(2)
+    expect(screen.queryByRole('heading', { name: 'No hay alternativas en este escenario' })).not.toBeInTheDocument()
+  })
+
+  it('conserva fallo503 al preparar otra consulta y distingue el parcial posterior', async () => {
+    const user = userEvent.setup()
+    const { searches } = installTransport(request => request.query.outboundDate === '2027-02-13'
+      ? jsonResponse(errorFixture(), 503) : { ...searchFixture(), status: 'PARTIAL' })
+    render(<App />)
+    await screen.findByRole('button', { name: 'Cargar ejemplo demo' })
+    await user.click(screen.getByText('Explora Airwise')); await user.click(screen.getByText('Otros estados de la demo'))
+    await user.click(screen.getByRole('button', { name: 'Cargar escenario: Fallo de búsqueda' }))
+    await user.click(screen.getByRole('button', { name: 'Buscar vuelos' }))
+    await screen.findByRole('alert')
+    expect(screen.queryByRole('heading', { name: 'No hay alternativas en este escenario' })).not.toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: 'Cargar escenario: Resultado parcial' }))
+    expect(searches).toHaveLength(1)
+    expect(screen.getByRole('alert')).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: 'Buscar vuelos' }))
+    await screen.findByText('Resultado parcial', { selector: 'strong' })
+    await screen.findAllByRole('checkbox', { name: /^Seleccionar oferta/ })
+    expect(searches).toHaveLength(2)
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument()
+    expect(screen.getByRole('status')).toHaveTextContent('Resultado parcial.')
+  })
+
+  it('bloquea cargas tras409 y las restablece únicamente al reiniciar catálogo', async () => {
+    const user = userEvent.setup()
+    const { searches } = installTransport(() => jsonResponse(errorFixture('DATASET_VERSION_UNAVAILABLE'), 409))
+    render(<App />)
+    await screen.findByRole('button', { name: 'Cargar ejemplo demo' })
+    await user.click(screen.getByText('Explora Airwise'))
+    await user.click(screen.getByRole('button', { name: 'Cargar escenario: Empieza con un vuelo de ida' }))
+    await user.click(screen.getByRole('button', { name: 'Buscar vuelos' }))
+    const restart = await screen.findByRole('button', { name: 'Reiniciar catálogo y búsqueda' })
+    for (const button of screen.getAllByRole('button', { name: /^Cargar/ })) expect(button).toBeDisabled()
+    expect(screen.getByRole('alert')).toBeInTheDocument()
+    expect(screen.queryByText('En el formulario')).not.toBeInTheDocument()
+    expect(searches).toHaveLength(1)
+    await user.click(restart)
+    expect(await screen.findByRole('button', { name: 'Cargar ejemplo demo' })).toBeEnabled()
+    expect(searches).toHaveLength(1)
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument()
+  })
+
+  it('descarta comparación tardía después de cargar y enviar otro escenario', async () => {
+    const user = userEvent.setup()
+    let resolve: ((value: ComparisonResponse) => void) | undefined
+    const { searches, comparisons } = installTransport(() => searchFixture(), () => new Promise<ComparisonResponse>(done => { resolve = done }))
+    render(<App />)
+    await submitSearch(user)
+    for (const choice of screen.getAllByRole('checkbox', { name: /^Seleccionar oferta/ })) await user.click(choice)
+    await user.click(screen.getByRole('button', { name: 'Comparar selección' }))
+    await user.click(screen.getByText('Explora Airwise'))
+    await user.click(screen.getByRole('button', { name: 'Cargar escenario: Explora precios y conexiones' }))
+    expect(searches).toHaveLength(1); expect(comparisons).toHaveLength(1)
+    await user.click(screen.getByRole('button', { name: 'Buscar vuelos' }))
+    await waitFor(() => expect(searches).toHaveLength(2))
+    await screen.findAllByRole('checkbox', { name: /^Seleccionar oferta/ })
+    await act(async () => { resolve?.(comparisonFixture()) })
+    expect(screen.queryByRole('heading', { name: /^Grupo compatible/ })).not.toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Comparar selección' })).not.toBeInTheDocument()
   })
 })

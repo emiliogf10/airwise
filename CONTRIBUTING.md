@@ -20,6 +20,8 @@ Antes de editar, consulta [AGENTS.md](AGENTS.md), el [backlog](planning/BACKLOG.
 
 ## Revisión y aceptación
 
+Registra hallazgos y evidencias con el [protocolo común](docs/developer-guide/REVIEW_PROTOCOL.md), sin duplicar la planificación ni convertir su detección en autorización de implementación.
+
 La PR debe explicar problema, cambio, AIR, evidencia y riesgos. Usa la [plantilla](.github/pull_request_template.md). Revisa alcance, corrección, seguridad, pruebas, errores y documentación; las comprobaciones automáticas no sustituyen la revisión ni acreditan ejecución remota por tener un YAML.
 
 Un cambio se acepta cuando satisface sus criterios y DoD, no expone secretos, no amplía silenciosamente el alcance y declara lo no comprobado. Las tareas exclusivamente documentales se verifican con enlaces, formatos y coherencia; no requieren arrancar una aplicación que no se cambió.

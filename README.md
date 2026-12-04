@@ -4,6 +4,8 @@ Proyecto de portfolio full stack para explorar y comparar alternativas de viaje:
 
 **Estado actual: backend demo operativo y frontend AIR-018 completado.** El cliente incorpora búsqueda, filtros, paginación, selección y comparación, con revisión de flujos, teclado y responsive en navegador real. El perfil `demo` arranca sin PostgreSQL ni ledger de admisión activo. La evidencia backend más reciente es la regresión de 280 pruebas de AIR-021 del 19/11/2026; AIR-017 revisa diseño sin repetir esos tests. Las verificaciones frontend y sus límites se detallan por separado. Consulte la [guía frontend](docs/developer-guide/FRONTEND.md), el [manual de usuario](docs/user-manual/README.md), la [revisión de navegador](docs/developer-guide/BROWSER_REVIEW.md) y la [evidencia por nivel](docs/developer-guide/VALIDATION.md).
 
+Para explorar la demo local, abre **Explora Airwise** en el buscador y carga uno de los tres recorridos: ida sencilla, aeropuertos y traslados o precios y conexiones. Revisa los campos y pulsa **Buscar vuelos**; cargar no consulta ni selecciona ofertas. Todos los datos son sintéticos. Los [escenarios y sus límites](docs/developer-guide/DEMO_SCENARIOS.md) y el [arranque local](docs/developer-guide/DEMO_RUNTIME.md#arranque-conjunto-desde-powershell--revisión-post-air-027) están documentados; el bootstrap desde un clon sin caché sigue pendiente.
+
 ## Qué está presente y qué está previsto
 
 | Área | Presente en este checkout | Previsto, aún sin implementar o validar |
@@ -70,6 +72,8 @@ airwise/
 El frontend tiene su [estructura y comandos](docs/developer-guide/FRONTEND.md); los resultados están en [VALIDATION.md](docs/developer-guide/VALIDATION.md). No se ha creado un proyecto Maven raíz ni una base de datos.
 
 ## Trabajar desde PowerShell
+
+Para abrir la aplicación completa en el workspace existente, siga el [arranque conjunto de backend demo y Vite](docs/developer-guide/DEMO_RUNTIME.md#arranque-conjunto-desde-powershell--revisión-post-air-027). La [revisión post-AIR-027](docs/audits/POST-AIR-027-REVIEW.md) confirma ejecución local y límites de caché, recoge hallazgos y prepara AIR-028 solo como propuesta.
 
 Abra la raíz `airwise/` en VS Code. No regenere el backend ni cambie su POM para ajustarlo a documentación previa.
 

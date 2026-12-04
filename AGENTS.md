@@ -16,3 +16,5 @@
 - Actualiza documentación y ADR afectados de forma proporcional. Tras completar una tarea, registra comando/resultado o evidencia revisable en el backlog y aplica su Definition of Done.
 - Al finalizar cada tarea, entrega un mensaje de commit completo listo para copiar, siguiendo `CONTRIBUTING.md`: título `tipo(ámbito): descripción`, identificador AIR cuando corresponda y cuerpo con cambios, verificaciones ejecutadas y limitaciones relevantes.
 - No cambies configuración global, instales herramientas globales, hagas commits, push, despliegues o publicaciones sin autorización expresa. No reduzcas controles del sandbox ni de aprobación.
+
+- En revisiones, usa IDs estables y distingue hallazgos, evidencias y autorización según [REVIEW_PROTOCOL](docs/developer-guide/REVIEW_PROTOCOL.md); conserva historial y separa verificación de resolución.

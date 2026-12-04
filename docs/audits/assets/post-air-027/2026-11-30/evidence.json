@@ -1,0 +1,1225 @@
+{
+  "review": "REV-POST-AIR027-20261130",
+  "date": "2026-11-30",
+  "head": "ea774f9aa0c4e3a0482fa62e2698760ad210b128",
+  "worktree": "AIR-027 changes uncommitted at review start; production bytes preserved",
+  "codeDigestSha256": "3e2265360a27e63dd12101a88d9803716974b531bbf7188668be5659482c40d8",
+  "codeDigestMethod": "SHA256 UTF8 JSON sorted compact mapping of baseline backend/frontend relative paths to file SHA256; excludes generated/ignored files",
+  "dataset": {
+    "version": "demo-v1",
+    "evaluationInstant": "2027-01-01T00:00:00Z",
+    "evidence": "Current GET /api/v1/demo/airports and existing integration assertions"
+  },
+  "screenshots": [
+    {
+      "obtainedAt": "2026-11-30T20:42:50.868Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-results-375.png",
+      "label": "image-375",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-results-375.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:42:51.184Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 768,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-results-768.png",
+      "label": "image-768",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-results-768.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:42:51.622Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-results-1440.png",
+      "label": "image-1440",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-results-1440.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:42:52.173Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-home-375.png",
+      "label": "regression-image-home-375",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-home-375.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:42:52.589Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-home-1440.png",
+      "label": "regression-image-home-1440",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-home-1440.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:42:53.260Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [],
+      "selectionText": "0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-filters-closed-375.png",
+      "label": "regression-image-filters-closed-375",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-filters-closed-375.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:42:53.766Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-filters-open-375.png",
+      "label": "regression-image-filters-open-375",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-filters-open-375.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:42:54.905Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD · b7b45378 · 110,00 EURQuitar\nOPO → MAD · 577b08df · 100,00 EURQuitar",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 de 4 alternativas seleccionadas.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "INPUT",
+        "id": "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-roundtrip-selected-375.png",
+      "label": "regression-image-roundtrip-selected-375",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-roundtrip-selected-375.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:42:55.410Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD · b7b45378 · 110,00 EURQuitar\nOPO → MAD · 577b08df · 100,00 EURQuitar",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página",
+        "Ver itinerario y condiciones\nde la oferta b7b45378"
+      ],
+      "status": "2 de 4 alternativas seleccionadas.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-details-375.png",
+      "label": "regression-image-details-375",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-details-375.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:42:56.316Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD · b7b45378 · 110,00 EURQuitar\nOPO → MAD · 577b08df · 100,00 EURQuitar",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-comparison-375.png",
+      "label": "regression-image-comparison-375",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-comparison-375.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:42:57.165Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD · b7b45378 · 110,00 EURQuitar\nOPO → MAD · 577b08df · 100,00 EURQuitar",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-comparison-1440.png",
+      "label": "regression-image-comparison-1440",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-comparison-1440.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:42:59.219Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "8 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-oneway-1440.png",
+      "label": "regression-image-oneway-1440",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-oneway-1440.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:42:59.738Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "8 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-unknown-price-375.png",
+      "label": "regression-image-unknown-price-375",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-unknown-price-375.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:43:00.256Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "8 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-zero-price-375.png",
+      "label": "regression-image-zero-price-375",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-zero-price-375.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:43:03.592Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-14",
+        "returned": null
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [],
+      "selectionText": "0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [],
+      "status": "0 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-empty-375.png",
+      "label": "regression-image-empty-375",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-empty-375.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:43:04.502Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-13",
+        "returned": null
+      },
+      "filters": "Criterios enviados, sin resultados confirmados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [],
+      "expanded": [],
+      "status": "La búsqueda no se ha podido completar.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "DIV",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/post-air-027/2026-11-30/after-error-375.png",
+      "label": "regression-image-error-375"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:43:07.728Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-11",
+        "returned": "2027-02-18"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [],
+      "selectionText": "0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [],
+      "status": "1 alternativa. Resultado parcial.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-partial-375.png",
+      "label": "regression-image-partial-375",
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-partial-375.png"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:43:14.299Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nPrecio dentro de cada grupo compatible · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df",
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378"
+      ],
+      "selectionText": "2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD · 577b08df · 100,00 EURQuitar\nSCQ → MAD · b7b45378 · 110,00 EURQuitar",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/post-air-027/2026-11-30/comparison-ground-375.png",
+      "label": "extra-image-comparison-ground-375"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:43:15.711Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nPrecio dentro de cada grupo compatible · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df",
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378"
+      ],
+      "selectionText": "2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD · 577b08df · 100,00 EURQuitar\nSCQ → MAD · b7b45378 · 110,00 EURQuitar",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/post-air-027/2026-11-30/comparison-ground-1440.png",
+      "label": "extra-image-comparison-ground-1440"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:43:16.254Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nPrecio dentro de cada grupo compatible · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df",
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378"
+      ],
+      "selectionText": "2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD · 577b08df · 100,00 EURQuitar\nSCQ → MAD · b7b45378 · 110,00 EURQuitar",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/post-air-027/2026-11-30/comparison-ground-form-375.png",
+      "label": "extra-image-comparison-ground-form-375"
+    },
+    {
+      "obtainedAt": "2026-11-30T20:43:17.370Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nPrecio dentro de cada grupo compatible · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df",
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378"
+      ],
+      "selectionText": "2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD · 577b08df · 100,00 EURQuitar\nSCQ → MAD · b7b45378 · 110,00 EURQuitar",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/post-air-027/2026-11-30/comparison-ground-missing-375.png",
+      "label": "extra-image-comparison-ground-missing-375"
+    }
+  ],
+  "heightComparison": [
+    {
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "offerId": "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+      "previousAIR027HeightPx": 777.0625,
+      "currentHeightPx": 777.0625,
+      "deltaPx": 0.0,
+      "overflow": false,
+      "filters": "none",
+      "selection": false,
+      "detailsOpen": false
+    },
+    {
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "offerId": "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+      "previousAIR027HeightPx": 709.1875,
+      "currentHeightPx": 709.1875,
+      "deltaPx": 0.0,
+      "overflow": false,
+      "filters": "none",
+      "selection": false,
+      "detailsOpen": false
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 844
+      },
+      "offerId": "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+      "previousAIR027HeightPx": 656.625,
+      "currentHeightPx": 656.625,
+      "deltaPx": 0.0,
+      "overflow": false,
+      "filters": "none",
+      "selection": false,
+      "detailsOpen": false
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 844
+      },
+      "offerId": "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+      "previousAIR027HeightPx": 415.625,
+      "currentHeightPx": 415.625,
+      "deltaPx": 0.0,
+      "overflow": false,
+      "filters": "none",
+      "selection": false,
+      "detailsOpen": false
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "offerId": "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+      "previousAIR027HeightPx": 415.625,
+      "currentHeightPx": 415.625,
+      "deltaPx": 0.0,
+      "overflow": false,
+      "filters": "none",
+      "selection": false,
+      "detailsOpen": false
+    }
+  ],
+  "frontendChecks": [
+    {
+      "command": [
+        "node.EXE",
+        "--version"
+      ],
+      "cwd": "frontend",
+      "date_utc": "2026-11-30T19:59:41.031790+00:00",
+      "profile": "local synthetic, offline",
+      "exit": 0,
+      "seconds": 0.089,
+      "log": ".local/post-air027/checks/versions.log"
+    },
+    {
+      "command": [
+        "npm.cmd",
+        "run",
+        "typecheck"
+      ],
+      "cwd": "frontend",
+      "date_utc": "2026-11-30T19:59:41.121874+00:00",
+      "profile": "local synthetic, offline",
+      "exit": 0,
+      "seconds": 4.796,
+      "log": ".local/post-air027/checks/typecheck.log"
+    },
+    {
+      "command": [
+        "npm.cmd",
+        "run",
+        "lint"
+      ],
+      "cwd": "frontend",
+      "date_utc": "2026-11-30T19:59:45.919884+00:00",
+      "profile": "local synthetic, offline",
+      "exit": 0,
+      "seconds": 1.407,
+      "log": ".local/post-air027/checks/lint.log"
+    },
+    {
+      "command": [
+        "npm.cmd",
+        "test",
+        "--",
+        "--reporter=dot"
+      ],
+      "cwd": "frontend",
+      "date_utc": "2026-11-30T19:59:47.328378+00:00",
+      "profile": "local synthetic, offline",
+      "exit": 0,
+      "seconds": 19.408,
+      "log": ".local/post-air027/checks/unit.log"
+    },
+    {
+      "command": [
+        "npm.cmd",
+        "run",
+        "build"
+      ],
+      "cwd": "frontend",
+      "date_utc": "2026-11-30T20:00:06.737148+00:00",
+      "profile": "local synthetic, offline",
+      "exit": 0,
+      "seconds": 1.837,
+      "log": ".local/post-air027/checks/build.log"
+    }
+  ],
+  "axe": [
+    {
+      "record": "after-extra-a11y-ground.stdout.log",
+      "counts": {
+        "inapplicable": 44,
+        "incomplete": 1,
+        "passes": 45,
+        "violations": 0
+      },
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "record": "after-regression-a11y-oneway.stdout.log",
+      "counts": {
+        "inapplicable": 46,
+        "incomplete": 1,
+        "passes": 43,
+        "violations": 0
+      },
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    },
+    {
+      "record": "after-regression-a11y-roundtrip.stdout.log",
+      "counts": {
+        "inapplicable": 44,
+        "incomplete": 1,
+        "passes": 45,
+        "violations": 0
+      },
+      "incompleteRules": [
+        "color-contrast"
+      ]
+    }
+  ],
+  "loadingBrowser": {
+    "state": "NOT OBSERVED",
+    "searchBusy": "false",
+    "unitCoverage": "existing loading test in app.test.tsx executed"
+  },
+  "comparison": {
+    "sort": {
+      "before": {
+        "requests": 10,
+        "applied": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página."
+      },
+      "pending": {
+        "requests": 10,
+        "applied": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+        "draft": "Cambios pendientes. Pulsa Aplicar filtros para actualizar los resultados."
+      }
+    },
+    "priceRows": [
+      {
+        "title": "OPO → MAD 577b08df",
+        "rank": "#1\nRango en el grupo",
+        "recommended": true,
+        "metrics": [
+          {
+            "name": "Precio de vuelo",
+            "value": "100,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 20 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          }
+        ],
+        "text": "#1\nRango en el grupo\nOPO → MAD 577b08df\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0"
+      },
+      {
+        "title": "SCQ → MAD b7b45378",
+        "rank": "#2\nRango en el grupo",
+        "recommended": false,
+        "metrics": [
+          {
+            "name": "Precio de vuelo",
+            "value": "110,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 0 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          }
+        ],
+        "text": "#2\nRango en el grupo\nSCQ → MAD b7b45378\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0"
+      }
+    ],
+    "groundRows": [
+      {
+        "title": "SCQ → MAD b7b45378",
+        "rank": "#1\nRango en el grupo",
+        "recommended": true,
+        "metrics": [
+          {
+            "name": "Precio de vuelo",
+            "value": "110,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 0 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          },
+          {
+            "name": "Subtotal de componentes seleccionados con estimaciones",
+            "value": "110,00 EUR"
+          }
+        ],
+        "text": "#1\nRango en el grupo\nSCQ → MAD b7b45378\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0\nSubtotal de componentes seleccionados con estimaciones\n110,00 EUR\nTraslado al aeropuerto de ida: 0,00 EUR · Estimación manual de usuario para el grupo de 1 adulto."
+      },
+      {
+        "title": "OPO → MAD 577b08df",
+        "rank": "#2\nRango en el grupo",
+        "recommended": false,
+        "metrics": [
+          {
+            "name": "Precio de vuelo",
+            "value": "100,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 20 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          },
+          {
+            "name": "Subtotal de componentes seleccionados con estimaciones",
+            "value": "140,00 EUR"
+          }
+        ],
+        "text": "#2\nRango en el grupo\nOPO → MAD 577b08df\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0\nSubtotal de componentes seleccionados con estimaciones\n140,00 EUR\nTraslado al aeropuerto de ida: 40,00 EUR · Estimación manual de usuario para el grupo de 1 adulto."
+      }
+    ],
+    "missingRows": [
+      {
+        "title": "SCQ → MAD b7b45378",
+        "rank": "—\nSin clasificar",
+        "recommended": false,
+        "metrics": [
+          {
+            "name": "Precio de vuelo",
+            "value": "110,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 0 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          },
+          {
+            "name": "Subtotal de componentes seleccionados con estimaciones",
+            "value": "Subtotal desconocido"
+          }
+        ],
+        "text": "—\nSin clasificar\nSCQ → MAD b7b45378\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0\nSubtotal de componentes seleccionados con estimaciones\nSubtotal desconocido\nTraslado al aeropuerto de ida: 0,00 EUR · Estimación manual de usuario para el grupo de 1 adulto.\n\nDatos ausentes: Traslado desde el aeropuerto de regreso\n\nFalta una estimación terrestre requerida\n\nEl valor del criterio principal es desconocido."
+      },
+      {
+        "title": "OPO → MAD 577b08df",
+        "rank": "—\nSin clasificar",
+        "recommended": false,
+        "metrics": [
+          {
+            "name": "Precio de vuelo",
+            "value": "100,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 20 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          },
+          {
+            "name": "Subtotal de componentes seleccionados con estimaciones",
+            "value": "Subtotal desconocido"
+          }
+        ],
+        "text": "—\nSin clasificar\nOPO → MAD 577b08df\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0\nSubtotal de componentes seleccionados con estimaciones\nSubtotal desconocido\nTraslado al aeropuerto de ida: 40,00 EUR · Estimación manual de usuario para el grupo de 1 adulto.\n\nDatos ausentes: Traslado desde el aeropuerto de regreso\n\nFalta una estimación terrestre requerida\n\nEl valor del criterio principal es desconocido."
+      }
+    ]
+  },
+  "limits": [
+    "One local Chromium; no screen-reader or exhaustive keyboard testing",
+    "Historical screenshots are separate and unchanged",
+    "No cold-cache bootstrap or production deployment",
+    "No provider calls or external security audit"
+  ]
+}

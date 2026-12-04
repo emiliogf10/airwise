@@ -1,5 +1,7 @@
 # Frontend demo — AIR-018
 
+Actualización de inventario30/11/2026: estructura de pruebas actualizada tras AIR-025/026/027; los conteos de ejecución AIR-018 de este documento son históricos. Ver [revisión actual](../audits/POST-AIR-027-REVIEW.md) y [arranque conjunto PowerShell](DEMO_RUNTIME.md#arranque-conjunto-desde-powershell--revisión-post-air-027).
+
 AIR-018 implementa el cliente React/TypeScript/Vite en `frontend/`, integrado con el backend demo existente. **Estado: Hecha.** Se verificaron automatizaciones, navegación/teclado y responsive en navegador real; la [revisión de navegador](BROWSER_REVIEW.md) registra alcance, incidencia corregida y límites. Evidencia por nivel en [VALIDATION](VALIDATION.md).
 
 ## Fuentes de verdad y responsabilidades
@@ -69,7 +71,7 @@ frontend/
 
 `SearchForm`, `SearchFilters`, `FlightCard`, `SearchResults`, `ComparisonPanel` y `StatusPanel` contienen las piezas funcionales. `App` coordina catálogo, abortos, contexto/versión, reinicios y anuncios de estado. Los detalles usan controles nativos; no hay rutas vacías, login ni páginas de reserva. Las comprobaciones de esas responsabilidades se registran separadamente de este inventario de fuentes.
 
-`src/test/` contiene cuatro archivos de pruebas (`app`, `client`, `comparison` y `local.integration`) y dos de soporte (`fixtures` y `setup`). `src/lib/` contiene `format.ts` y `search.ts`; no se conservan assets o pantallas del template.
+`src/test/` contiene siete archivos de pruebas (`app`, `client`, `comparison`, `local.integration`, `homepage`, `dynamic-text` y `results-design`) y dos de soporte (`fixtures` y `setup`). `src/lib/` contiene `format.ts` y `search.ts`; no se conservan assets o pantallas del template.
 
 ## Estado de búsqueda y comparación
 

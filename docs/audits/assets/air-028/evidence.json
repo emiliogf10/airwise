@@ -1,0 +1,4423 @@
+{
+  "task": "AIR-028",
+  "closureDate": "2026-12-02",
+  "head": "ea774f9aa0c4e3a0482fa62e2698760ad210b128",
+  "worktree": "dirty at start; preceding AIR027/review work preserved",
+  "codeBeforeSha256": "3e2265360a27e63dd12101a88d9803716974b531bbf7188668be5659482c40d8",
+  "codeAfterSha256": "1724edb6a26bcf8faed8b37d3bc821c439363541146ff8fe201c79d4ca8b5ebf",
+  "digestMethod": "SHA256 compact UTF8 sorted JSON relative code path to file SHA256, excludes ignored/generated outputs",
+  "datasetVersion": "demo-v1",
+  "evaluationInstant": "2027-01-01T00:00:00Z",
+  "phases": [
+    {
+      "stage": "before",
+      "commands": 82,
+      "commandFailures": 0,
+      "cleanup": true,
+      "steps": [
+        "before"
+      ]
+    },
+    {
+      "stage": "after-final",
+      "commands": 615,
+      "commandFailures": 0,
+      "cleanup": true,
+      "steps": [
+        {
+          "script": "verify-demo.mjs",
+          "exit": 0
+        },
+        {
+          "script": "verify-ui.mjs",
+          "exit": 0
+        },
+        "after-final"
+      ]
+    },
+    {
+      "stage": "supplement",
+      "commands": 91,
+      "commandFailures": 0,
+      "cleanup": true,
+      "steps": [
+        "supplement"
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "phase": "before",
+      "sha256": "9123b2969b557ea6a72e8cb31291dec941b5c487ddadf4ecdd5987f314107235",
+      "obtainedAt": "2026-11-30T21:17:57.939Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD · b7b45378 · 110,00 EURQuitar\nOPO → MAD · 577b08df · 100,00 EURQuitar",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/before/comparison-2-375.png",
+      "label": "image-2-375"
+    },
+    {
+      "phase": "before",
+      "sha256": "d0662888a240b096276270e831ffd25f8013c3ce5d59dee24e5bab5bc650f4da",
+      "obtainedAt": "2026-11-30T21:17:58.250Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 768,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD · b7b45378 · 110,00 EURQuitar\nOPO → MAD · 577b08df · 100,00 EURQuitar",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/before/comparison-2-768.png",
+      "label": "image-2-768"
+    },
+    {
+      "phase": "before",
+      "sha256": "a59f237fb033426a2a2d84ac1fdc8e418a8b925d2b10453d3bd1c665694699ab",
+      "obtainedAt": "2026-11-30T21:17:58.683Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD · b7b45378 · 110,00 EURQuitar\nOPO → MAD · 577b08df · 100,00 EURQuitar",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/before/comparison-2-1440.png",
+      "label": "image-2-1440"
+    },
+    {
+      "phase": "before",
+      "sha256": "2eaab2742170a268e269e87801a0ad7c9cad3e329aeef62b8a1f686e0ee8b7df",
+      "obtainedAt": "2026-11-30T21:18:01.294Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      ],
+      "selectionText": "4 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD · 09afd5b2 · 105,00 EURQuitar\nOPO → MAD · 1dec27d3 · 100,00 EURQuitar\nOPO → MAD · d41e2e3d · 100,00 EURQuitar\nOPO → MAD · ed6cc9a2 · 90,00 EURQuitar",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/before/comparison-4-375.png",
+      "label": "image-4-375"
+    },
+    {
+      "phase": "before",
+      "sha256": "b95792f4dbb291103a55437d59bfadd8f9627d3415781bba6fdaf3626e90479b",
+      "obtainedAt": "2026-11-30T21:18:01.906Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      ],
+      "selectionText": "4 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD · 09afd5b2 · 105,00 EURQuitar\nOPO → MAD · 1dec27d3 · 100,00 EURQuitar\nOPO → MAD · d41e2e3d · 100,00 EURQuitar\nOPO → MAD · ed6cc9a2 · 90,00 EURQuitar",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/before/comparison-4-1440.png",
+      "label": "image-4-1440"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "7b57bd0542f98ea4ad0f2555f466368b38d22af1510a457fd5d9e1fd81207ad7",
+      "obtainedAt": "2026-12-01T19:05:04.561Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-results-375.png",
+      "label": "image-375",
+      "originalPath": "docs/audits/assets/air-028/after/after-results-375.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "b3c87336e549ac77f39bc35d673b8bfa67658b38ab1553824aa31fcfeb158ad0",
+      "obtainedAt": "2026-12-01T19:05:05.125Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 768,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-results-768.png",
+      "label": "image-768",
+      "originalPath": "docs/audits/assets/air-028/after/after-results-768.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "75e95dd48a10ac1b49b1e756e109337ec12e6b1607602af72a88b5053c2de097",
+      "obtainedAt": "2026-12-01T19:05:05.912Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-results-1440.png",
+      "label": "image-1440",
+      "originalPath": "docs/audits/assets/air-028/after/after-results-1440.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "c28b01c374199840f1e5557c587d389ca0a18581627979034a1031f666a9d676",
+      "obtainedAt": "2026-12-01T19:05:06.628Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-home-375.png",
+      "label": "regression-image-home-375",
+      "originalPath": "docs/audits/assets/air-028/after/after-home-375.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "7fcf857c38c95e602c6908b2e01de3a8bb74e3292b178950262e7bff6c8e0599",
+      "obtainedAt": "2026-12-01T19:05:07.067Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-home-1440.png",
+      "label": "regression-image-home-1440",
+      "originalPath": "docs/audits/assets/air-028/after/after-home-1440.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "47cd4ffeb0206b5471e01a3d39443c6833dba41e18b746cda1b33da72429d7c1",
+      "obtainedAt": "2026-12-01T19:05:07.745Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-filters-closed-375.png",
+      "label": "regression-image-filters-closed-375",
+      "originalPath": "docs/audits/assets/air-028/after/after-filters-closed-375.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "ce55be7eca136ef3cd05a528ec80a1b2ff7ce481ef52b4e6edc5f1cfae1b323f",
+      "obtainedAt": "2026-12-01T19:05:08.590Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-filters-open-375.png",
+      "label": "regression-image-filters-open-375",
+      "originalPath": "docs/audits/assets/air-028/after/after-filters-open-375.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "95a6e8fba38e9ef43f6e74c3790369407c18b5582d6b6bfb8d314bc589df4cdb",
+      "obtainedAt": "2026-12-01T19:05:10.298Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 de 4 alternativas seleccionadas.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "INPUT",
+        "id": "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-roundtrip-selected-375.png",
+      "label": "regression-image-roundtrip-selected-375",
+      "originalPath": "docs/audits/assets/air-028/after/after-roundtrip-selected-375.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "753fe07da98ace75d6835c65ceb291c01e94c5852e076a00c66a4a3a14c4911b",
+      "obtainedAt": "2026-12-01T19:05:10.979Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página",
+        "Ver itinerario y condiciones\nde la oferta b7b45378"
+      ],
+      "status": "2 de 4 alternativas seleccionadas.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-details-375.png",
+      "label": "regression-image-details-375",
+      "originalPath": "docs/audits/assets/air-028/after/after-details-375.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "5845039f69236887bc246488fb4113fbd814f3a2151ade903b4727ce0dd8df43",
+      "obtainedAt": "2026-12-01T19:05:12.165Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/after-comparison-375.png",
+      "label": "regression-image-comparison-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "fe0b80556c08f4166bf6688a3e992ce3baa0290eebb59876b3766b4a683b8036",
+      "obtainedAt": "2026-12-01T19:05:13.649Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/after-comparison-1440.png",
+      "label": "regression-image-comparison-1440"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "6946878685f588a2409e1936b261e428d228a2e47211216791a3b490101ee211",
+      "obtainedAt": "2026-12-01T19:05:16.373Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "8 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-oneway-1440.png",
+      "label": "regression-image-oneway-1440",
+      "originalPath": "docs/audits/assets/air-028/after/after-oneway-1440.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "f89d7c55cb646a0cc694c07c959dde5a1373c6c75c7c24c9cb152ca047d73a99",
+      "obtainedAt": "2026-12-01T19:05:16.961Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "8 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-unknown-price-375.png",
+      "label": "regression-image-unknown-price-375",
+      "originalPath": "docs/audits/assets/air-028/after/after-unknown-price-375.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "add2b05c62fbb38d9597904fc52215ff1c5d200931f69c19dd3b8ae6d294ad61",
+      "obtainedAt": "2026-12-01T19:05:17.368Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "8 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-zero-price-375.png",
+      "label": "regression-image-zero-price-375",
+      "originalPath": "docs/audits/assets/air-028/after/after-zero-price-375.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "b2ffb9e1ed37621df1358bf9a7ac2b2979a77d26b74d8c04118c977f98f318a7",
+      "obtainedAt": "2026-12-01T19:05:21.247Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-14",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [],
+      "status": "0 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/after-empty-375.png",
+      "label": "regression-image-empty-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "777aa02cfbacab72ea8808d4b74f4519d6fc337a467fd7bdac58f9a3057b5e34",
+      "obtainedAt": "2026-12-01T19:05:22.697Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-13",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": null,
+      "filters": "Criterios enviados, sin resultados confirmados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [],
+      "expanded": [],
+      "status": "La búsqueda no se ha podido completar.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "DIV",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/after-error-375.png",
+      "label": "regression-image-error-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "bc57b9cadac09b62156fa08977acb46707c8f03dc977f3ef6548cb08f1999222",
+      "obtainedAt": "2026-12-01T19:05:24.684Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-11",
+        "returned": "2027-02-18"
+      },
+      "comparison": {
+        "selectedCriterion": null,
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [],
+      "status": "1 alternativa. Resultado parcial.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-027/verified/after-partial-375.png",
+      "label": "regression-image-partial-375",
+      "originalPath": "docs/audits/assets/air-028/after/after-partial-375.png"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "bf91a6a69294f789ccf0261741f85ba59a5806cef1cc52546b38860a354c031e",
+      "obtainedAt": "2026-12-01T19:05:29.619Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "KNOWN_SUBTOTAL",
+        "responseCriterion": "Criterio utilizado: Subtotal conocido con estimaciones",
+        "requiredComponents": [
+          "ORIGIN_GROUND_OUTBOUND"
+        ],
+        "estimateInputs": [
+          {
+            "id": "estimate-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df-ORIGIN_GROUND_OUTBOUND",
+            "amount": "40.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · 577b08df",
+            "invalid": "false"
+          },
+          {
+            "id": "estimate-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378-ORIGIN_GROUND_OUTBOUND",
+            "amount": "0.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · b7b45378",
+            "invalid": "false"
+          }
+        ]
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nPrecio dentro de cada grupo compatible · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df",
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-ground-375.png",
+      "label": "extra-image-comparison-ground-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "dc79b67d778cf26a37e40854444525c640b39f75a4422ca84cae51ef6baecff2",
+      "obtainedAt": "2026-12-01T19:05:31.208Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "KNOWN_SUBTOTAL",
+        "responseCriterion": "Criterio utilizado: Subtotal conocido con estimaciones",
+        "requiredComponents": [
+          "ORIGIN_GROUND_OUTBOUND"
+        ],
+        "estimateInputs": [
+          {
+            "id": "estimate-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df-ORIGIN_GROUND_OUTBOUND",
+            "amount": "40.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · 577b08df",
+            "invalid": "false"
+          },
+          {
+            "id": "estimate-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378-ORIGIN_GROUND_OUTBOUND",
+            "amount": "0.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · b7b45378",
+            "invalid": "false"
+          }
+        ]
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nPrecio dentro de cada grupo compatible · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df",
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-ground-1440.png",
+      "label": "extra-image-comparison-ground-1440"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "ff5e96b05b23cb415e7d8d2b84f9c69b6560fd467e900b0828f056847851b6d8",
+      "obtainedAt": "2026-12-01T19:05:31.930Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "KNOWN_SUBTOTAL",
+        "responseCriterion": "Criterio utilizado: Subtotal conocido con estimaciones",
+        "requiredComponents": [
+          "ORIGIN_GROUND_OUTBOUND"
+        ],
+        "estimateInputs": [
+          {
+            "id": "estimate-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df-ORIGIN_GROUND_OUTBOUND",
+            "amount": "40.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · 577b08df",
+            "invalid": "false"
+          },
+          {
+            "id": "estimate-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378-ORIGIN_GROUND_OUTBOUND",
+            "amount": "0.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · b7b45378",
+            "invalid": "false"
+          }
+        ]
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nPrecio dentro de cada grupo compatible · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df",
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-ground-form-375.png",
+      "label": "extra-image-comparison-ground-form-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "06ceac70f1670bed422b13ad4638f467dbd380fa870c36a6cbff58583bf47611",
+      "obtainedAt": "2026-12-01T19:05:32.779Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "KNOWN_SUBTOTAL",
+        "responseCriterion": "Criterio utilizado: Subtotal conocido con estimaciones",
+        "requiredComponents": [
+          "ORIGIN_GROUND_OUTBOUND",
+          "ORIGIN_GROUND_RETURN"
+        ],
+        "estimateInputs": [
+          {
+            "id": "estimate-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df-ORIGIN_GROUND_OUTBOUND",
+            "amount": "40.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · 577b08df",
+            "invalid": "false"
+          },
+          {
+            "id": "estimate-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df-ORIGIN_GROUND_RETURN",
+            "amount": "",
+            "currency": "EUR",
+            "label": "Traslado desde el aeropuerto de regreso  · 577b08df",
+            "invalid": "false"
+          },
+          {
+            "id": "estimate-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378-ORIGIN_GROUND_OUTBOUND",
+            "amount": "0.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · b7b45378",
+            "invalid": "false"
+          },
+          {
+            "id": "estimate-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378-ORIGIN_GROUND_RETURN",
+            "amount": "",
+            "currency": "EUR",
+            "label": "Traslado desde el aeropuerto de regreso  · b7b45378",
+            "invalid": "false"
+          }
+        ]
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nPrecio dentro de cada grupo compatible · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df",
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-ground-missing-375.png",
+      "label": "extra-image-comparison-ground-missing-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "d67b73738144e6e128fa7e2f4cd258f6eee54fb71853431b7c3a6d4f88ac889b",
+      "obtainedAt": "2026-12-01T19:05:36.477Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-2-375.png",
+      "label": "final-image-comparison-2-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "b8c6221a73caa3f0e599a7788b80e4308974e46a33e0f9eae60142d399b2cea3",
+      "obtainedAt": "2026-12-01T19:05:37.098Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 768,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-2-768.png",
+      "label": "final-image-comparison-2-768"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "c326e98fd3038ca6ad735f11c521fc91823ca0cc46a78f21f70ba5072c50e545",
+      "obtainedAt": "2026-12-01T19:05:38.078Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "SUMMARY",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-2-1440.png",
+      "label": "final-image-comparison-2-1440"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "85557d8246a85a712c1ff06161b7dc34ad63af5c2db50950db49a71da142ccef",
+      "obtainedAt": "2026-12-01T19:05:38.976Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_DURATION",
+        "responseCriterion": "Criterio utilizado: Duración de vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-flight_duration-1440.png",
+      "label": "final-image-comparison-flight_duration-1440"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "54378236e3911926ac993602e32592f7d89024523d59a985fca8bcde8c36f838",
+      "obtainedAt": "2026-12-01T19:05:39.914Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "CONNECTIONS",
+        "responseCriterion": "Criterio utilizado: Número de conexiones",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-connections-375.png",
+      "label": "final-image-comparison-connections-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "6485020cc835b93dfb8fb9d39bab38aa8dad4fb9388ff2c90409d60d5035aa95",
+      "obtainedAt": "2026-12-01T19:05:41.814Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "KNOWN_SUBTOTAL",
+        "responseCriterion": null,
+        "requiredComponents": [
+          "ORIGIN_GROUND_OUTBOUND"
+        ],
+        "estimateInputs": [
+          {
+            "id": "estimate-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378-ORIGIN_GROUND_OUTBOUND",
+            "amount": "1e2",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · b7b45378",
+            "invalid": "true"
+          },
+          {
+            "id": "estimate-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df-ORIGIN_GROUND_OUTBOUND",
+            "amount": "40.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · 577b08df",
+            "invalid": "false"
+          }
+        ]
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "P",
+        "id": "comparison-validation"
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-validation-375.png",
+      "label": "final-image-comparison-validation-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "cb2012b48e9344fd5c94630fc2f8adb4a3dfa78156f1de192f6630d7cdf0ce20",
+      "obtainedAt": "2026-12-01T19:05:42.675Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "KNOWN_SUBTOTAL",
+        "responseCriterion": "Criterio utilizado: Subtotal conocido con estimaciones",
+        "requiredComponents": [
+          "ORIGIN_GROUND_OUTBOUND"
+        ],
+        "estimateInputs": [
+          {
+            "id": "estimate-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378-ORIGIN_GROUND_OUTBOUND",
+            "amount": "0.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · b7b45378",
+            "invalid": "false"
+          },
+          {
+            "id": "estimate-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df-ORIGIN_GROUND_OUTBOUND",
+            "amount": "40.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · 577b08df",
+            "invalid": "false"
+          }
+        ]
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-validation-fixed-375.png",
+      "label": "final-image-comparison-validation-fixed-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "995f04b273fde0dd000d78f9c2c10b3b884ec866b3203e7328a58e2ca598bd04",
+      "obtainedAt": "2026-12-01T19:05:45.860Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n3 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n105,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-3-375.png",
+      "label": "final-image-comparison-3-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "6e7f7359bdd209976625646b33c68f53c7cae6264fe493940e22c12006c97702",
+      "obtainedAt": "2026-12-01T19:05:47.260Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n3 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n105,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-3-1440.png",
+      "label": "final-image-comparison-3-1440"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "f1cc3c4244ba559e43b3bb8d55b08ee25edf4906ce459eae98110aaf1949e296",
+      "obtainedAt": "2026-12-01T19:05:49.113Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n4 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n105,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n90,00 EUR\n4 h 10 min · 1 conexión\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-4-375.png",
+      "label": "final-image-comparison-4-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "5d1af46fd62f30b948992537a239f41d447431f27634368a079bd62062d0cb32",
+      "obtainedAt": "2026-12-01T19:05:50.490Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n4 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n105,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n90,00 EUR\n4 h 10 min · 1 conexión\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-4-1440.png",
+      "label": "final-image-comparison-4-1440"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "14d81ce7c148fa223bf3b66d3621f0464e89ca5077f0a70faba18de67c31b782",
+      "obtainedAt": "2026-12-01T19:05:52.327Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-tie-375.png",
+      "label": "final-image-comparison-tie-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "824146f07bd720d1f7a8ea13c3cf99c11405ff743f40d53a5a77a4d974c6517b",
+      "obtainedAt": "2026-12-01T19:05:57.535Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_cd73c06aa756668eb7e0089a155e3b5edcdf82cf2e0e9f74cb5a01092b87eff3"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n3 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n95,00 USD\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 2 grupos compatibles.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-incompatible-375.png",
+      "label": "image-comparison-incompatible-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "9a3b86aec22950a07afcb482e7452a8fc40048fca0a351242f694c0ad9286df2",
+      "obtainedAt": "2026-12-01T19:05:57.956Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_cd73c06aa756668eb7e0089a155e3b5edcdf82cf2e0e9f74cb5a01092b87eff3"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n3 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n95,00 USD\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 2 grupos compatibles.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-incompatible-second-375.png",
+      "label": "image-comparison-incompatible-second-375"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "4af0db01b9cfee54a936f05f2c70d3fcfc9e34b4a5f81c7e3581a644fbb3820e",
+      "obtainedAt": "2026-12-01T19:05:59.579Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_cd73c06aa756668eb7e0089a155e3b5edcdf82cf2e0e9f74cb5a01092b87eff3"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n3 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n95,00 USD\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 2 grupos compatibles.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-incompatible-1440.png",
+      "label": "image-comparison-incompatible-1440"
+    },
+    {
+      "phase": "after-final",
+      "sha256": "289d6e21f0e49206c4ee7c2443df34e7bc996c42ef2df82693f2182556c1f74e",
+      "obtainedAt": "2026-12-01T19:06:00.056Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": "Criterio utilizado: Precio del vuelo",
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_cd73c06aa756668eb7e0089a155e3b5edcdf82cf2e0e9f74cb5a01092b87eff3"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n3 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n95,00 USD\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [],
+      "status": "Comparación completada en 2 grupos compatibles.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/after/comparison-incompatible-second-1440.png",
+      "label": "image-comparison-incompatible-second-1440"
+    },
+    {
+      "phase": "supplement",
+      "sha256": "05ccf1a0b5cdb02ec7490a186314012bbb5d4a639b20a58ab5c6d188f70d19c0",
+      "obtainedAt": "2026-12-01T19:10:49.959Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 de 4 alternativas seleccionadas.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "INPUT",
+        "id": "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/supplement/selection-2-375.png",
+      "label": "image-selection-2-375"
+    },
+    {
+      "phase": "supplement",
+      "sha256": "1643e10ca346e950eafcf389b076e3914f6066fee85b64c7ba612177ca9b33ac",
+      "obtainedAt": "2026-12-01T19:10:50.645Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "2 de 4 alternativas seleccionadas.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "INPUT",
+        "id": "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/supplement/selection-2-1440.png",
+      "label": "image-selection-2-1440"
+    },
+    {
+      "phase": "supplement",
+      "sha256": "781a09b6947db85257e03a34d4a53ad5c3096e78a0609d80a9eb356efbf96146",
+      "obtainedAt": "2026-12-01T19:10:51.941Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "KNOWN_SUBTOTAL",
+        "responseCriterion": "Criterio utilizado: Subtotal conocido con estimaciones",
+        "requiredComponents": [
+          "ORIGIN_GROUND_OUTBOUND"
+        ],
+        "estimateInputs": [
+          {
+            "id": "estimate-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378-ORIGIN_GROUND_OUTBOUND",
+            "amount": "0.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · b7b45378",
+            "invalid": "false"
+          },
+          {
+            "id": "estimate-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df-ORIGIN_GROUND_OUTBOUND",
+            "amount": "40.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · 577b08df",
+            "invalid": "false"
+          }
+        ]
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/supplement/comparison-ground-values-375.png",
+      "label": "image-comparison-ground-values-375"
+    },
+    {
+      "phase": "supplement",
+      "sha256": "389d55528f301b18712bfc8d3d82edb8631e6d52c41334402afcd8c54621c114",
+      "obtainedAt": "2026-12-01T19:10:52.490Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "comparison": {
+        "selectedCriterion": "KNOWN_SUBTOTAL",
+        "responseCriterion": "Criterio utilizado: Subtotal conocido con estimaciones",
+        "requiredComponents": [
+          "ORIGIN_GROUND_OUTBOUND"
+        ],
+        "estimateInputs": [
+          {
+            "id": "estimate-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378-ORIGIN_GROUND_OUTBOUND",
+            "amount": "0.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · b7b45378",
+            "invalid": "false"
+          },
+          {
+            "id": "estimate-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df-ORIGIN_GROUND_OUTBOUND",
+            "amount": "40.00",
+            "currency": "EUR",
+            "label": "Traslado al aeropuerto de ida  · 577b08df",
+            "invalid": "false"
+          }
+        ]
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "Comparación completada en 1 grupo compatible.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/supplement/comparison-ground-values-1440.png",
+      "label": "image-comparison-ground-values-1440"
+    },
+    {
+      "phase": "supplement",
+      "sha256": "1a40069084296491f7edb1181c34a506e33d936262333bf66909cadc3e2c3f2a",
+      "obtainedAt": "2026-12-01T19:10:56.200Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n4 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n105,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n90,00 EUR\n4 h 10 min · 1 conexión\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "4 de 4 alternativas seleccionadas.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "INPUT",
+        "id": "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/supplement/selection-4-375.png",
+      "label": "image-selection-4-375"
+    },
+    {
+      "phase": "supplement",
+      "sha256": "c19e34e6d2bd43e7820efa27edc016302d613d80cac8f743012c9f2ec5e84da6",
+      "obtainedAt": "2026-12-01T19:10:57.051Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n4 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n105,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n90,00 EUR\n4 h 10 min · 1 conexión\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "4 de 4 alternativas seleccionadas.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "INPUT",
+        "id": "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/supplement/selection-4-bottom-375.png",
+      "label": "image-selection-4-bottom-375"
+    },
+    {
+      "phase": "supplement",
+      "sha256": "ee4d1ed760b5f1ffa6006da8e7bffdaf53abe2b9e2ecb5b93a90ff50d5774900",
+      "obtainedAt": "2026-12-01T19:10:57.733Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "comparison": {
+        "selectedCriterion": "FLIGHT_PRICE",
+        "responseCriterion": null,
+        "requiredComponents": [],
+        "estimateInputs": []
+      },
+      "datasetVersionText": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": true,
+      "selected": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      ],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n4 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n105,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n90,00 EUR\n4 h 10 min · 1 conexión\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas",
+      "expanded": [
+        "Filtrar y ordenar\nTodos los resultados, no solo esta página"
+      ],
+      "status": "4 de 4 alternativas seleccionadas.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "INPUT",
+        "id": "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      },
+      "fontsReady": "loaded",
+      "artifact": "docs/audits/assets/air-028/supplement/selection-4-1440.png",
+      "label": "image-selection-4-1440"
+    }
+  ],
+  "measurements": [
+    {
+      "selectedCount": 2,
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "offerIds": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "detailsOpen": false,
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "zoom": 1,
+      "dpr": 1,
+      "beforeSelectionPx": 298.578125,
+      "afterSelectionPx": 714.5,
+      "beforeResultsPx": 1107.484375,
+      "afterResultsPx": 1572.984375,
+      "overflow": false
+    },
+    {
+      "selectedCount": 2,
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "offerIds": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "detailsOpen": false,
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "zoom": 1,
+      "dpr": 1,
+      "beforeSelectionPx": 278.234375,
+      "afterSelectionPx": 585.1875,
+      "beforeResultsPx": 978.03125,
+      "afterResultsPx": 1445.125,
+      "overflow": false
+    },
+    {
+      "selectedCount": 2,
+      "viewport": {
+        "width": 768,
+        "height": 844
+      },
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "offerIds": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "detailsOpen": false,
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "zoom": 1,
+      "dpr": 1,
+      "beforeSelectionPx": 206.703125,
+      "afterSelectionPx": 366.640625,
+      "beforeResultsPx": 665.875,
+      "afterResultsPx": 939.078125,
+      "overflow": false
+    },
+    {
+      "selectedCount": 2,
+      "viewport": {
+        "width": 1024,
+        "height": 844
+      },
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "offerIds": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "detailsOpen": false,
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "zoom": 1,
+      "dpr": 1,
+      "beforeSelectionPx": 206.703125,
+      "afterSelectionPx": 366.640625,
+      "beforeResultsPx": 642.828125,
+      "afterResultsPx": 849.625,
+      "overflow": false
+    },
+    {
+      "selectedCount": 2,
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "offerIds": [
+        "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+        "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+      ],
+      "detailsOpen": false,
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "zoom": 1,
+      "dpr": 1,
+      "beforeSelectionPx": 206.703125,
+      "afterSelectionPx": 366.640625,
+      "beforeResultsPx": 642.828125,
+      "afterResultsPx": 849.625,
+      "overflow": false
+    },
+    {
+      "selectedCount": 4,
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "offerIds": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      ],
+      "detailsOpen": false,
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "zoom": 1,
+      "dpr": 1,
+      "beforeSelectionPx": 445.765625,
+      "afterSelectionPx": 1058.75,
+      "beforeResultsPx": 1798.3125,
+      "afterResultsPx": 2489.59375,
+      "overflow": false
+    },
+    {
+      "selectedCount": 4,
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "offerIds": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      ],
+      "detailsOpen": false,
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "zoom": 1,
+      "dpr": 1,
+      "beforeSelectionPx": 425.421875,
+      "afterSelectionPx": 921.4375,
+      "beforeResultsPx": 1668.859375,
+      "afterResultsPx": 2361.734375,
+      "overflow": false
+    },
+    {
+      "selectedCount": 4,
+      "viewport": {
+        "width": 768,
+        "height": 844
+      },
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "offerIds": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      ],
+      "detailsOpen": false,
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "zoom": 1,
+      "dpr": 1,
+      "beforeSelectionPx": 302.703125,
+      "afterSelectionPx": 534.765625,
+      "beforeResultsPx": 1111.109375,
+      "afterResultsPx": 1439.734375,
+      "overflow": false
+    },
+    {
+      "selectedCount": 4,
+      "viewport": {
+        "width": 1024,
+        "height": 844
+      },
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "offerIds": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      ],
+      "detailsOpen": false,
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "zoom": 1,
+      "dpr": 1,
+      "beforeSelectionPx": 302.703125,
+      "afterSelectionPx": 534.765625,
+      "beforeResultsPx": 1088.0625,
+      "afterResultsPx": 1370.625,
+      "overflow": false
+    },
+    {
+      "selectedCount": 4,
+      "viewport": {
+        "width": 1440,
+        "height": 844
+      },
+      "query": {
+        "tripType": "ONE_WAY",
+        "origins": [
+          "OPO"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-12",
+        "returned": null
+      },
+      "offerIds": [
+        "select-of_10287cc8f0f8c7a5daa8043f2e9edae732491b72bc91bbd2db1b5a1e09afd5b2",
+        "select-of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+        "select-of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+        "select-of_7e13560029ebcc547a7914247cb4c22a2431b43d8541d80a86ed8a93ed6cc9a2"
+      ],
+      "detailsOpen": false,
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "zoom": 1,
+      "dpr": 1,
+      "beforeSelectionPx": 302.703125,
+      "afterSelectionPx": 534.765625,
+      "beforeResultsPx": 1088.0625,
+      "afterResultsPx": 1370.625,
+      "overflow": false
+    }
+  ],
+  "frontendChecks": [
+    {
+      "command": [
+        "node.EXE",
+        "--version"
+      ],
+      "cwd": "frontend",
+      "date_utc": "2026-12-01T19:00:37.735799+00:00",
+      "profile": "local synthetic, offline",
+      "exit": 0,
+      "seconds": 0.145,
+      "log": ".local/air028/checks/versions.log"
+    },
+    {
+      "command": [
+        "npm.cmd",
+        "run",
+        "typecheck"
+      ],
+      "cwd": "frontend",
+      "date_utc": "2026-12-01T19:00:37.881418+00:00",
+      "profile": "local synthetic, offline",
+      "exit": 0,
+      "seconds": 2.405,
+      "log": ".local/air028/checks/typecheck.log"
+    },
+    {
+      "command": [
+        "npm.cmd",
+        "run",
+        "lint"
+      ],
+      "cwd": "frontend",
+      "date_utc": "2026-12-01T19:00:40.287336+00:00",
+      "profile": "local synthetic, offline",
+      "exit": 0,
+      "seconds": 0.77,
+      "log": ".local/air028/checks/lint.log"
+    },
+    {
+      "command": [
+        "npm.cmd",
+        "test",
+        "--",
+        "--reporter=dot"
+      ],
+      "cwd": "frontend",
+      "date_utc": "2026-12-01T19:00:41.057713+00:00",
+      "profile": "local synthetic, offline",
+      "exit": 0,
+      "seconds": 20.83,
+      "log": ".local/air028/checks/unit.log"
+    },
+    {
+      "command": [
+        "npm.cmd",
+        "run",
+        "build"
+      ],
+      "cwd": "frontend",
+      "date_utc": "2026-12-01T19:01:01.888369+00:00",
+      "profile": "local synthetic, offline",
+      "exit": 0,
+      "seconds": 2.711,
+      "log": ".local/air028/checks/build.log"
+    }
+  ],
+  "ordinaryTests": {
+    "passed": 93,
+    "skipped": 1,
+    "failed": 0
+  },
+  "backendTests": {
+    "status": "NOT RUN",
+    "reason": "Backend bytes intact; 280 tests were prior review evidence, not current execution"
+  },
+  "runtimeReview": {
+    "commands": 615,
+    "commandFailures": [],
+    "runtimeStates": 51,
+    "overflow": [],
+    "unlabeled": [],
+    "observationCheckboxStates": [],
+    "contrastEvaluations": 3110,
+    "contrastUnique": 32,
+    "contrastFailed": [],
+    "contrastUnverifiable": [],
+    "contrastMin": 5.138231770827033,
+    "axes": [
+      {
+        "file": "after-extra-a11y-ground.stdout.log",
+        "axeVersion": "4.12.1",
+        "counts": {
+          "inapplicable": 44,
+          "incomplete": 1,
+          "passes": 45,
+          "violations": 0
+        },
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".demo-indicator > span[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card.is-selected:nth-child(1) > .flight-card-main > .flight-itinerary > .journey-summary:nth-child(1) > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card.is-selected:nth-child(1) > .flight-card-main > .flight-itinerary > .journey-summary:nth-child(2) > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card.is-selected:nth-child(2) > .flight-card-main > .flight-itinerary > .journey-summary:nth-child(1) > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card.is-selected:nth-child(2) > .flight-card-main > .flight-itinerary > .journey-summary:nth-child(2) > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "file": "after-final-a11y.stdout.log",
+        "axeVersion": "4.12.1",
+        "counts": {
+          "inapplicable": 44,
+          "incomplete": 1,
+          "passes": 45,
+          "violations": 0
+        },
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".demo-indicator > span[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card:nth-child(1) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".is-selected.flight-card:nth-child(2) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".is-selected.flight-card:nth-child(3) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card:nth-child(4) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card:nth-child(5) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card:nth-child(6) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card:nth-child(7) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card:nth-child(8) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "file": "after-regression-a11y-oneway.stdout.log",
+        "axeVersion": "4.12.1",
+        "counts": {
+          "inapplicable": 46,
+          "incomplete": 1,
+          "passes": 43,
+          "violations": 0
+        },
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".demo-indicator > span[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card.is-selected:nth-child(1) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card.is-selected:nth-child(2) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "file": "after-regression-a11y-roundtrip.stdout.log",
+        "axeVersion": "4.12.1",
+        "counts": {
+          "inapplicable": 44,
+          "incomplete": 1,
+          "passes": 45,
+          "violations": 0
+        },
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".demo-indicator > span[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card.is-selected:nth-child(1) > .flight-card-main > .flight-itinerary > .journey-summary:nth-child(1) > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card.is-selected:nth-child(1) > .flight-card-main > .flight-itinerary > .journey-summary:nth-child(2) > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card.is-selected:nth-child(2) > .flight-card-main > .flight-itinerary > .journey-summary:nth-child(1) > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card.is-selected:nth-child(2) > .flight-card-main > .flight-itinerary > .journey-summary:nth-child(2) > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "file": "currency-a11y.stdout.log",
+        "axeVersion": "4.12.1",
+        "counts": {
+          "inapplicable": 44,
+          "incomplete": 1,
+          "passes": 45,
+          "violations": 0
+        },
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "targets": [
+              [
+                ".demo-indicator > span[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card:nth-child(1) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".is-selected.flight-card:nth-child(2) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".is-selected.flight-card:nth-child(3) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card:nth-child(4) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card:nth-child(5) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".is-selected.flight-card:nth-child(6) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card:nth-child(7) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ],
+              [
+                ".flight-card:nth-child(8) > .flight-card-main > .flight-itinerary > .journey-summary > .journey-timeline > .journey-path > .route-line[aria-hidden=\"true\"]"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "screenshots": 37,
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+    "obtainedFrom": "2026-12-01T19:05:04.561Z",
+    "obtainedTo": "2026-12-01T19:06:00.056Z",
+    "zoomPairs": [
+      [
+        1,
+        1
+      ]
+    ],
+    "comparison": [
+      {
+        "count": 2,
+        "width": 320,
+        "selectionBefore": 298.578125,
+        "selectionAfter": 714.5,
+        "resultsBefore": 1107.484375,
+        "resultsAfter": 1572.984375,
+        "rowsBefore": [
+          {
+            "x": 36.1875,
+            "y": 405.546875,
+            "width": 247.625,
+            "height": 307.078125,
+            "bottom": 712.625
+          },
+          {
+            "x": 36.1875,
+            "y": 728.625,
+            "width": 247.625,
+            "height": 226.484375,
+            "bottom": 955.109375
+          }
+        ],
+        "rowsAfter": [
+          {
+            "x": 33,
+            "y": 761.75,
+            "width": 254,
+            "height": 426.34375,
+            "bottom": 1188.09375
+          },
+          {
+            "x": 33,
+            "y": 1204.09375,
+            "width": 254,
+            "height": 356.828125,
+            "bottom": 1560.921875
+          }
+        ]
+      },
+      {
+        "count": 2,
+        "width": 375,
+        "selectionBefore": 278.234375,
+        "selectionAfter": 585.1875,
+        "resultsBefore": 978.03125,
+        "resultsAfter": 1445.125,
+        "rowsBefore": [
+          {
+            "x": 36.1875,
+            "y": 362.203125,
+            "width": 302.625,
+            "height": 286.609375,
+            "bottom": 648.8125
+          },
+          {
+            "x": 36.1875,
+            "y": 664.8125,
+            "width": 302.625,
+            "height": 226.484375,
+            "bottom": 891.296875
+          }
+        ],
+        "rowsAfter": [
+          {
+            "x": 33,
+            "y": 654.125,
+            "width": 309,
+            "height": 405.875,
+            "bottom": 1060
+          },
+          {
+            "x": 33,
+            "y": 1076,
+            "width": 309,
+            "height": 356.828125,
+            "bottom": 1432.828125
+          }
+        ]
+      },
+      {
+        "count": 2,
+        "width": 768,
+        "selectionBefore": 206.703125,
+        "selectionAfter": 366.640625,
+        "resultsBefore": 665.875,
+        "resultsAfter": 939.078125,
+        "rowsBefore": [
+          {
+            "x": 52.1875,
+            "y": 450.9375,
+            "width": 663.625,
+            "height": 153.515625,
+            "bottom": 604.453125
+          },
+          {
+            "x": 52.1875,
+            "y": 620.453125,
+            "width": 663.625,
+            "height": 113.859375,
+            "bottom": 734.3125
+          }
+        ],
+        "rowsAfter": [
+          {
+            "x": 49,
+            "y": 519,
+            "width": 327,
+            "height": 407.875,
+            "bottom": 926.875
+          },
+          {
+            "x": 392,
+            "y": 519,
+            "width": 327,
+            "height": 407.875,
+            "bottom": 926.875
+          }
+        ]
+      },
+      {
+        "count": 2,
+        "width": 1024,
+        "selectionBefore": 206.703125,
+        "selectionAfter": 366.640625,
+        "resultsBefore": 642.828125,
+        "resultsAfter": 849.625,
+        "rowsBefore": [
+          {
+            "x": 52.1875,
+            "y": 439.921875,
+            "width": 919.625,
+            "height": 153.515625,
+            "bottom": 593.4375
+          },
+          {
+            "x": 52.1875,
+            "y": 609.4375,
+            "width": 919.625,
+            "height": 113.859375,
+            "bottom": 723.296875
+          }
+        ],
+        "rowsAfter": [
+          {
+            "x": 49,
+            "y": 470.453125,
+            "width": 455,
+            "height": 367.0625,
+            "bottom": 837.515625
+          },
+          {
+            "x": 520,
+            "y": 470.453125,
+            "width": 455,
+            "height": 367.0625,
+            "bottom": 837.515625
+          }
+        ]
+      },
+      {
+        "count": 2,
+        "width": 1440,
+        "selectionBefore": 206.703125,
+        "selectionAfter": 366.640625,
+        "resultsBefore": 642.828125,
+        "resultsAfter": 849.625,
+        "rowsBefore": [
+          {
+            "x": 132.1875,
+            "y": 439.734375,
+            "width": 1175.625,
+            "height": 153.515625,
+            "bottom": 593.25
+          },
+          {
+            "x": 132.1875,
+            "y": 609.25,
+            "width": 1175.625,
+            "height": 113.859375,
+            "bottom": 723.109375
+          }
+        ],
+        "rowsAfter": [
+          {
+            "x": 129,
+            "y": 470.265625,
+            "width": 583,
+            "height": 367.0625,
+            "bottom": 837.328125
+          },
+          {
+            "x": 728,
+            "y": 470.265625,
+            "width": 583,
+            "height": 367.0625,
+            "bottom": 837.328125
+          }
+        ]
+      },
+      {
+        "count": 4,
+        "width": 320,
+        "selectionBefore": 445.765625,
+        "selectionAfter": 1058.75,
+        "resultsBefore": 1798.3125,
+        "resultsAfter": 2489.59375,
+        "rowsBefore": [
+          {
+            "x": 36.1875,
+            "y": 124.8125,
+            "width": 247.625,
+            "height": 307.078125,
+            "bottom": 431.890625
+          },
+          {
+            "x": 36.1875,
+            "y": 447.890625,
+            "width": 247.625,
+            "height": 261.828125,
+            "bottom": 709.71875
+          },
+          {
+            "x": 36.1875,
+            "y": 725.71875,
+            "width": 247.625,
+            "height": 261.828125,
+            "bottom": 987.546875
+          },
+          {
+            "x": 36.1875,
+            "y": 1003.546875,
+            "width": 247.625,
+            "height": 297.8125,
+            "bottom": 1301.359375
+          }
+        ],
+        "rowsAfter": [
+          {
+            "x": 33,
+            "y": 825.078125,
+            "width": 254,
+            "height": 406,
+            "bottom": 1231.078125
+          },
+          {
+            "x": 33,
+            "y": 1247.078125,
+            "width": 254,
+            "height": 392.171875,
+            "bottom": 1639.25
+          },
+          {
+            "x": 33,
+            "y": 1655.25,
+            "width": 254,
+            "height": 392.171875,
+            "bottom": 2047.421875
+          },
+          {
+            "x": 33,
+            "y": 2063.421875,
+            "width": 254,
+            "height": 413.59375,
+            "bottom": 2477.015625
+          }
+        ]
+      },
+      {
+        "count": 4,
+        "width": 375,
+        "selectionBefore": 425.421875,
+        "selectionAfter": 921.4375,
+        "resultsBefore": 1668.859375,
+        "resultsAfter": 2361.734375,
+        "rowsBefore": [
+          {
+            "x": 36.1875,
+            "y": 80.3125,
+            "width": 302.625,
+            "height": 286.609375,
+            "bottom": 366.921875
+          },
+          {
+            "x": 36.1875,
+            "y": 382.921875,
+            "width": 302.625,
+            "height": 261.828125,
+            "bottom": 644.75
+          },
+          {
+            "x": 36.1875,
+            "y": 660.75,
+            "width": 302.625,
+            "height": 261.828125,
+            "bottom": 922.578125
+          },
+          {
+            "x": 36.1875,
+            "y": 938.578125,
+            "width": 302.625,
+            "height": 297.8125,
+            "bottom": 1236.390625
+          }
+        ],
+        "rowsAfter": [
+          {
+            "x": 33,
+            "y": 717.296875,
+            "width": 309,
+            "height": 385.53125,
+            "bottom": 1102.828125
+          },
+          {
+            "x": 33,
+            "y": 1118.828125,
+            "width": 309,
+            "height": 392.171875,
+            "bottom": 1511
+          },
+          {
+            "x": 33,
+            "y": 1527,
+            "width": 309,
+            "height": 392.171875,
+            "bottom": 1919.171875
+          },
+          {
+            "x": 33,
+            "y": 1935.171875,
+            "width": 309,
+            "height": 413.59375,
+            "bottom": 2348.765625
+          }
+        ]
+      },
+      {
+        "count": 4,
+        "width": 768,
+        "selectionBefore": 302.703125,
+        "selectionAfter": 534.765625,
+        "resultsBefore": 1111.109375,
+        "resultsAfter": 1439.734375,
+        "rowsBefore": [
+          {
+            "x": 52.1875,
+            "y": 272.546875,
+            "width": 663.625,
+            "height": 153.515625,
+            "bottom": 426.0625
+          },
+          {
+            "x": 52.1875,
+            "y": 442.0625,
+            "width": 663.625,
+            "height": 149.203125,
+            "bottom": 591.265625
+          },
+          {
+            "x": 52.1875,
+            "y": 607.265625,
+            "width": 663.625,
+            "height": 149.203125,
+            "bottom": 756.46875
+          },
+          {
+            "x": 52.1875,
+            "y": 772.46875,
+            "width": 663.625,
+            "height": 185.1875,
+            "bottom": 957.65625
+          }
+        ],
+        "rowsAfter": [
+          {
+            "x": 49,
+            "y": 561.734375,
+            "width": 327,
+            "height": 420.875,
+            "bottom": 982.609375
+          },
+          {
+            "x": 392,
+            "y": 561.734375,
+            "width": 327,
+            "height": 420.875,
+            "bottom": 982.609375
+          },
+          {
+            "x": 49,
+            "y": 998.609375,
+            "width": 327,
+            "height": 428.15625,
+            "bottom": 1426.765625
+          },
+          {
+            "x": 392,
+            "y": 998.609375,
+            "width": 327,
+            "height": 428.15625,
+            "bottom": 1426.765625
+          }
+        ]
+      },
+      {
+        "count": 4,
+        "width": 1024,
+        "selectionBefore": 302.703125,
+        "selectionAfter": 534.765625,
+        "resultsBefore": 1088.0625,
+        "resultsAfter": 1370.625,
+        "rowsBefore": [
+          {
+            "x": 52.1875,
+            "y": 260.53125,
+            "width": 919.625,
+            "height": 153.515625,
+            "bottom": 414.046875
+          },
+          {
+            "x": 52.1875,
+            "y": 430.046875,
+            "width": 919.625,
+            "height": 149.203125,
+            "bottom": 579.25
+          },
+          {
+            "x": 52.1875,
+            "y": 595.25,
+            "width": 919.625,
+            "height": 149.203125,
+            "bottom": 744.453125
+          },
+          {
+            "x": 52.1875,
+            "y": 760.453125,
+            "width": 919.625,
+            "height": 185.1875,
+            "bottom": 945.640625
+          }
+        ],
+        "rowsAfter": [
+          {
+            "x": 49,
+            "y": 513.1875,
+            "width": 455,
+            "height": 400.40625,
+            "bottom": 913.59375
+          },
+          {
+            "x": 520,
+            "y": 513.1875,
+            "width": 455,
+            "height": 400.40625,
+            "bottom": 913.59375
+          },
+          {
+            "x": 49,
+            "y": 929.59375,
+            "width": 455,
+            "height": 428.15625,
+            "bottom": 1357.75
+          },
+          {
+            "x": 520,
+            "y": 929.59375,
+            "width": 455,
+            "height": 428.15625,
+            "bottom": 1357.75
+          }
+        ]
+      },
+      {
+        "count": 4,
+        "width": 1440,
+        "selectionBefore": 302.703125,
+        "selectionAfter": 534.765625,
+        "resultsBefore": 1088.0625,
+        "resultsAfter": 1370.625,
+        "rowsBefore": [
+          {
+            "x": 132.1875,
+            "y": 260.703125,
+            "width": 1175.625,
+            "height": 153.515625,
+            "bottom": 414.21875
+          },
+          {
+            "x": 132.1875,
+            "y": 430.21875,
+            "width": 1175.625,
+            "height": 149.203125,
+            "bottom": 579.421875
+          },
+          {
+            "x": 132.1875,
+            "y": 595.421875,
+            "width": 1175.625,
+            "height": 149.203125,
+            "bottom": 744.625
+          },
+          {
+            "x": 132.1875,
+            "y": 760.625,
+            "width": 1175.625,
+            "height": 185.1875,
+            "bottom": 945.8125
+          }
+        ],
+        "rowsAfter": [
+          {
+            "x": 129,
+            "y": 513.359375,
+            "width": 583,
+            "height": 400.40625,
+            "bottom": 913.765625
+          },
+          {
+            "x": 728,
+            "y": 513.359375,
+            "width": 583,
+            "height": 400.40625,
+            "bottom": 913.765625
+          },
+          {
+            "x": 129,
+            "y": 929.765625,
+            "width": 583,
+            "height": 428.15625,
+            "bottom": 1357.921875
+          },
+          {
+            "x": 728,
+            "y": 929.765625,
+            "width": 583,
+            "height": 428.15625,
+            "bottom": 1357.921875
+          }
+        ]
+      }
+    ],
+    "tabs": [
+      {
+        "tag": "INPUT",
+        "id": "filter-origin-OPO",
+        "text": "",
+        "outline": "rgb(163, 60, 0) solid 3px",
+        "outlineOffset": "4px",
+        "background": {
+          "color": [
+            232,
+            242,
+            237
+          ],
+          "supported": true
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "filter-origin-SCQ",
+        "text": "",
+        "outline": "rgb(163, 60, 0) solid 3px",
+        "outlineOffset": "4px",
+        "background": {
+          "color": [
+            232,
+            242,
+            237
+          ],
+          "supported": true
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "filter-airline-D1",
+        "text": "",
+        "outline": "rgb(163, 60, 0) solid 3px",
+        "outlineOffset": "4px",
+        "background": {
+          "color": [
+            232,
+            242,
+            237
+          ],
+          "supported": true
+        }
+      },
+      {
+        "tag": "INPUT",
+        "id": "filter-airline-D2",
+        "text": "",
+        "outline": "rgb(163, 60, 0) solid 3px",
+        "outlineOffset": "4px",
+        "background": {
+          "color": [
+            232,
+            242,
+            237
+          ],
+          "supported": true
+        }
+      },
+      {
+        "tag": "SELECT",
+        "id": "max-connections",
+        "text": "CualquieraSin conexiones123456",
+        "outline": "rgb(163, 60, 0) solid 3px",
+        "outlineOffset": "4px",
+        "background": {
+          "color": [
+            255,
+            255,
+            255
+          ],
+          "supported": true
+        }
+      }
+    ],
+    "sorting": {
+      "before": {
+        "requests": 10,
+        "applied": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página."
+      },
+      "pending": {
+        "requests": 10,
+        "applied": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+        "draft": "Cambios pendientes. Pulsa Aplicar filtros para actualizar los resultados."
+      }
+    },
+    "priceRows": [
+      {
+        "title": "OPO → MAD\n· 577b08df",
+        "rank": "#1\nRango en el grupo",
+        "recommended": true,
+        "metrics": [
+          {
+            "name": "Precio de vuelo",
+            "value": "100,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 20 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          }
+        ],
+        "text": "#1\nRango en el grupo\nOPO → MAD\n· 577b08df\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0"
+      },
+      {
+        "title": "SCQ → MAD\n· b7b45378",
+        "rank": "#2\nRango en el grupo",
+        "recommended": false,
+        "metrics": [
+          {
+            "name": "Precio de vuelo",
+            "value": "110,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 0 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          }
+        ],
+        "text": "#2\nRango en el grupo\nSCQ → MAD\n· b7b45378\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0"
+      }
+    ],
+    "groundRows": [
+      {
+        "title": "SCQ → MAD\n· b7b45378",
+        "rank": "#1\nRango en el grupo",
+        "recommended": true,
+        "metrics": [
+          {
+            "name": "Subtotal de componentes seleccionados con estimaciones",
+            "value": "110,00 EUR"
+          },
+          {
+            "name": "Precio de vuelo",
+            "value": "110,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 0 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          }
+        ],
+        "text": "#1\nRango en el grupo\nSCQ → MAD\n· b7b45378\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nSubtotal de componentes seleccionados con estimaciones\n110,00 EUR\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n0,00 EUR\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes."
+      },
+      {
+        "title": "OPO → MAD\n· 577b08df",
+        "rank": "#2\nRango en el grupo",
+        "recommended": false,
+        "metrics": [
+          {
+            "name": "Subtotal de componentes seleccionados con estimaciones",
+            "value": "140,00 EUR"
+          },
+          {
+            "name": "Precio de vuelo",
+            "value": "100,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 20 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          }
+        ],
+        "text": "#2\nRango en el grupo\nOPO → MAD\n· 577b08df\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nSubtotal de componentes seleccionados con estimaciones\n140,00 EUR\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n40,00 EUR\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes."
+      }
+    ],
+    "missingRows": [
+      {
+        "title": "SCQ → MAD\n· b7b45378",
+        "rank": "—\nSin clasificar",
+        "recommended": false,
+        "metrics": [
+          {
+            "name": "Subtotal de componentes seleccionados con estimaciones",
+            "value": "Subtotal desconocido"
+          },
+          {
+            "name": "Precio de vuelo",
+            "value": "110,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 0 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          }
+        ],
+        "text": "—\nSin clasificar\nSCQ → MAD\n· b7b45378\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nSubtotal de componentes seleccionados con estimaciones\nSubtotal desconocido\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n0,00 EUR\nTraslado desde el aeropuerto de regreso\nEstimación desconocida\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes.\n\nDatos ausentes: Traslado desde el aeropuerto de regreso\n\nFalta una estimación terrestre requerida\n\nEl valor del criterio principal es desconocido."
+      },
+      {
+        "title": "OPO → MAD\n· 577b08df",
+        "rank": "—\nSin clasificar",
+        "recommended": false,
+        "metrics": [
+          {
+            "name": "Subtotal de componentes seleccionados con estimaciones",
+            "value": "Subtotal desconocido"
+          },
+          {
+            "name": "Precio de vuelo",
+            "value": "100,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 20 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          }
+        ],
+        "text": "—\nSin clasificar\nOPO → MAD\n· 577b08df\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nSubtotal de componentes seleccionados con estimaciones\nSubtotal desconocido\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n40,00 EUR\nTraslado desde el aeropuerto de regreso\nEstimación desconocida\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes.\n\nDatos ausentes: Traslado desde el aeropuerto de regreso\n\nFalta una estimación terrestre requerida\n\nEl valor del criterio principal es desconocido."
+      }
+    ],
+    "loadingObservation": {
+      "obtainedAt": "2026-12-01T19:05:25.137Z",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+      "viewport": {
+        "width": 375,
+        "height": 844
+      },
+      "devicePixelRatio": 1,
+      "visualViewportScale": 1,
+      "url": "http://127.0.0.1:5173/",
+      "query": {
+        "tripType": "ROUND_TRIP",
+        "origins": [
+          "OPO",
+          "SCQ"
+        ],
+        "destination": "MAD",
+        "outbound": "2027-02-10",
+        "returned": "2027-02-17"
+      },
+      "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nOrden predeterminado · 20 resultados por página.",
+      "filterExpanded": false,
+      "selected": [],
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n0 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.",
+      "expanded": [],
+      "status": "2 alternativas. Búsqueda completada.",
+      "busy": {
+        "search": "false",
+        "comparison": "false"
+      },
+      "focus": {
+        "tag": "H2",
+        "id": ""
+      },
+      "fontsReady": "loaded"
+    },
+    "validation": {
+      "focus": "comparison-validation",
+      "valid": "false",
+      "invalid": "true",
+      "invalidDescribedBy": "estimate-hint comparison-validation",
+      "text": "Cada estimación debe ser un decimal con punto, sin comas ni exponentes, de 0 a 1.000.000 y con la precisión de la moneda."
+    },
+    "correctedRows": [
+      {
+        "title": "SCQ → MAD\n· b7b45378",
+        "rank": "#1\nRango en el grupo",
+        "recommended": true,
+        "metrics": [
+          {
+            "name": "Subtotal de componentes seleccionados con estimaciones",
+            "value": "110,00 EUR"
+          },
+          {
+            "name": "Precio de vuelo",
+            "value": "110,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 0 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          }
+        ],
+        "text": "#1\nRango en el grupo\nSCQ → MAD\n· b7b45378\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nSubtotal de componentes seleccionados con estimaciones\n110,00 EUR\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n0,00 EUR\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes."
+      },
+      {
+        "title": "OPO → MAD\n· 577b08df",
+        "rank": "#2\nRango en el grupo",
+        "recommended": false,
+        "metrics": [
+          {
+            "name": "Subtotal de componentes seleccionados con estimaciones",
+            "value": "140,00 EUR"
+          },
+          {
+            "name": "Precio de vuelo",
+            "value": "100,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "2 h 20 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          }
+        ],
+        "text": "#2\nRango en el grupo\nOPO → MAD\n· 577b08df\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nSubtotal de componentes seleccionados con estimaciones\n140,00 EUR\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n40,00 EUR\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes."
+      }
+    ],
+    "removal": {
+      "selected": 3,
+      "rows": 0,
+      "selectionText": "Tu selección para comparar\nDEMO · 1 adulto · Turista\n\n3 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n105,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nSolo ida · 12/02/2027\n\n100,00 EUR\n1 h 10 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas"
+    },
+    "tieRows": [
+      {
+        "title": "OPO → MAD\n· 1dec27d3",
+        "rank": "#1\nRango en el grupo",
+        "recommended": true,
+        "metrics": [
+          {
+            "name": "Precio de vuelo",
+            "value": "100,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "1 h 10 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          }
+        ],
+        "text": "#1\nRango en el grupo\nOPO → MAD\n· 1dec27d3\n\nSolo ida · 12/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n1 h 10 min\nConexiones\n0\nEmpate"
+      },
+      {
+        "title": "OPO → MAD\n· d41e2e3d",
+        "rank": "#1\nRango en el grupo",
+        "recommended": true,
+        "metrics": [
+          {
+            "name": "Precio de vuelo",
+            "value": "100,00 EUR"
+          },
+          {
+            "name": "Duración de vuelo",
+            "value": "1 h 10 min"
+          },
+          {
+            "name": "Conexiones",
+            "value": "0"
+          }
+        ],
+        "text": "#1\nRango en el grupo\nOPO → MAD\n· d41e2e3d\n\nSolo ida · 12/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n1 h 10 min\nConexiones\n0\nEmpate"
+      }
+    ],
+    "currencyGroups": [
+      {
+        "title": "Grupo compatible 1",
+        "currency": "EUR · DEMO",
+        "rows": [
+          {
+            "id": "of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+            "price": "100,00 EUR",
+            "rank": "#1\nRango en el grupo",
+            "recommended": true
+          },
+          {
+            "id": "of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+            "price": "100,00 EUR",
+            "rank": "#1\nRango en el grupo",
+            "recommended": true
+          }
+        ],
+        "text": "Grupo compatible 1\nEUR · DEMO\n\nCriterio: Precio del vuelo\n\nResultado reciente de búsqueda · Itinerario completo · Grupo de 1 adulto · Impuestos: Incluido\n\nClasificación completa dentro del grupo.\n\n#1\nRango en el grupo\nOPO → MAD\n· 1dec27d3\n\nSolo ida · 12/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n1 h 10 min\nConexiones\n0\nEmpate\n#1\nRango en el grupo\nOPO → MAD\n· d41e2e3d\n\nSolo ida · 12/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n1 h 10 min\nConexiones\n0\nEmpate\nCondiciones que definen este grupo"
+      },
+      {
+        "title": "Grupo compatible 2",
+        "currency": "USD · DEMO",
+        "rows": [
+          {
+            "id": "of_cd73c06aa756668eb7e0089a155e3b5edcdf82cf2e0e9f74cb5a01092b87eff3",
+            "price": "95,00 USD",
+            "rank": "#1\nRango en el grupo",
+            "recommended": false
+          }
+        ],
+        "text": "Grupo compatible 2\nUSD · DEMO\n\nCriterio: Precio del vuelo\n\nResultado reciente de búsqueda · Itinerario completo · Grupo de 1 adulto · Impuestos: Incluido\n\nClasificación completa dentro del grupo.\n\nEl servidor no indica una recomendación para este grupo con los datos actuales.\n\n#1\nRango en el grupo\nOPO → MAD\n· 2b87eff3\n\nSolo ida · 12/02/2027\n\nPrecio de vuelo\n95,00 USD\nDuración de vuelo\n1 h 10 min\nConexiones\n0\nSolo una alternativa evaluable; no hay recomendación\nCondiciones que definen este grupo"
+      }
+    ],
+    "cleanup": {
+      "stages": [
+        {
+          "script": "verify-demo.mjs",
+          "exit": 0
+        },
+        {
+          "script": "verify-ui.mjs",
+          "exit": 0
+        },
+        "after-final"
+      ],
+      "owned_processes_stopped": true,
+      "pids": [
+        29580,
+        15276
+      ]
+    }
+  },
+  "priceRows": [
+    {
+      "title": "OPO → MAD\n· 577b08df",
+      "rank": "#1\nRango en el grupo",
+      "recommended": true,
+      "metrics": [
+        {
+          "name": "Precio de vuelo",
+          "value": "100,00 EUR"
+        },
+        {
+          "name": "Duración de vuelo",
+          "value": "2 h 20 min"
+        },
+        {
+          "name": "Conexiones",
+          "value": "0"
+        }
+      ],
+      "text": "#1\nRango en el grupo\nOPO → MAD\n· 577b08df\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0"
+    },
+    {
+      "title": "SCQ → MAD\n· b7b45378",
+      "rank": "#2\nRango en el grupo",
+      "recommended": false,
+      "metrics": [
+        {
+          "name": "Precio de vuelo",
+          "value": "110,00 EUR"
+        },
+        {
+          "name": "Duración de vuelo",
+          "value": "2 h 0 min"
+        },
+        {
+          "name": "Conexiones",
+          "value": "0"
+        }
+      ],
+      "text": "#2\nRango en el grupo\nSCQ → MAD\n· b7b45378\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0"
+    }
+  ],
+  "groundRows": [
+    {
+      "title": "SCQ → MAD\n· b7b45378",
+      "rank": "#1\nRango en el grupo",
+      "recommended": true,
+      "metrics": [
+        {
+          "name": "Subtotal de componentes seleccionados con estimaciones",
+          "value": "110,00 EUR"
+        },
+        {
+          "name": "Precio de vuelo",
+          "value": "110,00 EUR"
+        },
+        {
+          "name": "Duración de vuelo",
+          "value": "2 h 0 min"
+        },
+        {
+          "name": "Conexiones",
+          "value": "0"
+        }
+      ],
+      "text": "#1\nRango en el grupo\nSCQ → MAD\n· b7b45378\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nSubtotal de componentes seleccionados con estimaciones\n110,00 EUR\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n0,00 EUR\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes."
+    },
+    {
+      "title": "OPO → MAD\n· 577b08df",
+      "rank": "#2\nRango en el grupo",
+      "recommended": false,
+      "metrics": [
+        {
+          "name": "Subtotal de componentes seleccionados con estimaciones",
+          "value": "140,00 EUR"
+        },
+        {
+          "name": "Precio de vuelo",
+          "value": "100,00 EUR"
+        },
+        {
+          "name": "Duración de vuelo",
+          "value": "2 h 20 min"
+        },
+        {
+          "name": "Conexiones",
+          "value": "0"
+        }
+      ],
+      "text": "#2\nRango en el grupo\nOPO → MAD\n· 577b08df\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nSubtotal de componentes seleccionados con estimaciones\n140,00 EUR\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n40,00 EUR\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes."
+    }
+  ],
+  "missingRows": [
+    {
+      "title": "SCQ → MAD\n· b7b45378",
+      "rank": "—\nSin clasificar",
+      "recommended": false,
+      "metrics": [
+        {
+          "name": "Subtotal de componentes seleccionados con estimaciones",
+          "value": "Subtotal desconocido"
+        },
+        {
+          "name": "Precio de vuelo",
+          "value": "110,00 EUR"
+        },
+        {
+          "name": "Duración de vuelo",
+          "value": "2 h 0 min"
+        },
+        {
+          "name": "Conexiones",
+          "value": "0"
+        }
+      ],
+      "text": "—\nSin clasificar\nSCQ → MAD\n· b7b45378\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nSubtotal de componentes seleccionados con estimaciones\nSubtotal desconocido\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n0,00 EUR\nTraslado desde el aeropuerto de regreso\nEstimación desconocida\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes.\n\nDatos ausentes: Traslado desde el aeropuerto de regreso\n\nFalta una estimación terrestre requerida\n\nEl valor del criterio principal es desconocido."
+    },
+    {
+      "title": "OPO → MAD\n· 577b08df",
+      "rank": "—\nSin clasificar",
+      "recommended": false,
+      "metrics": [
+        {
+          "name": "Subtotal de componentes seleccionados con estimaciones",
+          "value": "Subtotal desconocido"
+        },
+        {
+          "name": "Precio de vuelo",
+          "value": "100,00 EUR"
+        },
+        {
+          "name": "Duración de vuelo",
+          "value": "2 h 20 min"
+        },
+        {
+          "name": "Conexiones",
+          "value": "0"
+        }
+      ],
+      "text": "—\nSin clasificar\nOPO → MAD\n· 577b08df\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nSubtotal de componentes seleccionados con estimaciones\nSubtotal desconocido\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n40,00 EUR\nTraslado desde el aeropuerto de regreso\nEstimación desconocida\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes.\n\nDatos ausentes: Traslado desde el aeropuerto de regreso\n\nFalta una estimación terrestre requerida\n\nEl valor del criterio principal es desconocido."
+    }
+  ],
+  "validation": {
+    "focus": "comparison-validation",
+    "valid": "false",
+    "invalid": "true",
+    "invalidDescribedBy": "estimate-hint comparison-validation",
+    "text": "Cada estimación debe ser un decimal con punto, sin comas ni exponentes, de 0 a 1.000.000 y con la precisión de la moneda."
+  },
+  "tieRows": [
+    {
+      "title": "OPO → MAD\n· 1dec27d3",
+      "rank": "#1\nRango en el grupo",
+      "recommended": true,
+      "metrics": [
+        {
+          "name": "Precio de vuelo",
+          "value": "100,00 EUR"
+        },
+        {
+          "name": "Duración de vuelo",
+          "value": "1 h 10 min"
+        },
+        {
+          "name": "Conexiones",
+          "value": "0"
+        }
+      ],
+      "text": "#1\nRango en el grupo\nOPO → MAD\n· 1dec27d3\n\nSolo ida · 12/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n1 h 10 min\nConexiones\n0\nEmpate"
+    },
+    {
+      "title": "OPO → MAD\n· d41e2e3d",
+      "rank": "#1\nRango en el grupo",
+      "recommended": true,
+      "metrics": [
+        {
+          "name": "Precio de vuelo",
+          "value": "100,00 EUR"
+        },
+        {
+          "name": "Duración de vuelo",
+          "value": "1 h 10 min"
+        },
+        {
+          "name": "Conexiones",
+          "value": "0"
+        }
+      ],
+      "text": "#1\nRango en el grupo\nOPO → MAD\n· d41e2e3d\n\nSolo ida · 12/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n1 h 10 min\nConexiones\n0\nEmpate"
+    }
+  ],
+  "currencyGroups": [
+    {
+      "title": "Grupo compatible 1",
+      "currency": "EUR · DEMO",
+      "rows": [
+        {
+          "id": "of_3d11c9f5f7dcfdca916eda06cf21cbf523407219725a38b35a5f7fba1dec27d3",
+          "price": "100,00 EUR",
+          "rank": "#1\nRango en el grupo",
+          "recommended": true
+        },
+        {
+          "id": "of_7aef063a5b78ae05b81db4b8e533dc28a99cd8e1aca4b684f0d277dbd41e2e3d",
+          "price": "100,00 EUR",
+          "rank": "#1\nRango en el grupo",
+          "recommended": true
+        }
+      ],
+      "text": "Grupo compatible 1\nEUR · DEMO\n\nCriterio: Precio del vuelo\n\nResultado reciente de búsqueda · Itinerario completo · Grupo de 1 adulto · Impuestos: Incluido\n\nClasificación completa dentro del grupo.\n\n#1\nRango en el grupo\nOPO → MAD\n· 1dec27d3\n\nSolo ida · 12/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n1 h 10 min\nConexiones\n0\nEmpate\n#1\nRango en el grupo\nOPO → MAD\n· d41e2e3d\n\nSolo ida · 12/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n1 h 10 min\nConexiones\n0\nEmpate\nCondiciones que definen este grupo"
+    },
+    {
+      "title": "Grupo compatible 2",
+      "currency": "USD · DEMO",
+      "rows": [
+        {
+          "id": "of_cd73c06aa756668eb7e0089a155e3b5edcdf82cf2e0e9f74cb5a01092b87eff3",
+          "price": "95,00 USD",
+          "rank": "#1\nRango en el grupo",
+          "recommended": false
+        }
+      ],
+      "text": "Grupo compatible 2\nUSD · DEMO\n\nCriterio: Precio del vuelo\n\nResultado reciente de búsqueda · Itinerario completo · Grupo de 1 adulto · Impuestos: Incluido\n\nClasificación completa dentro del grupo.\n\nEl servidor no indica una recomendación para este grupo con los datos actuales.\n\n#1\nRango en el grupo\nOPO → MAD\n· 2b87eff3\n\nSolo ida · 12/02/2027\n\nPrecio de vuelo\n95,00 USD\nDuración de vuelo\n1 h 10 min\nConexiones\n0\nSolo una alternativa evaluable; no hay recomendación\nCondiciones que definen este grupo"
+    }
+  ],
+  "loading": {
+    "browser": "NOT OBSERVED",
+    "unit": "PASS"
+  },
+  "limits": [
+    "one Chromium, reduced UA version; no screen-reader/cross-browser/WCAG certification",
+    "No provider calls, cold-cache bootstrap or production deployment",
+    "Screenshot metadata timestamps retain their actual dates"
+  ]
+}

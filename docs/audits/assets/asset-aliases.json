@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "task": "AIR-031",
+  "date": "2026-12-04",
+  "purpose": "Storage deduplication only. Every historical capture event, context, date, hash and outcome is preserved; identical bytes do not imply identical executions. originalPath resolves to canonicalPath.",
+  "aliases": [
+    {
+      "originalPath": "docs/audits/assets/air-029/before/home-375.png",
+      "canonicalPath": "docs/audits/assets/air-026/primary-375.png",
+      "sha256": "a55990d0e08615685bf11fc57a31fda456f954d9fbdc11f7e25dd2ca3e1df36a",
+      "bytes": 46852
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-comparison-1440.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-comparison-1440.png",
+      "sha256": "b1a63616cb12485c1db91bfd79b292098a82e64a0efbe5b9f4162b297e243934",
+      "bytes": 47255
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-comparison-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-comparison-375.png",
+      "sha256": "8e5fde53814524542ed9c0f1633a74b28a01d1fece86279883ecfb5fdc2522bc",
+      "bytes": 36451
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-details-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-details-375.png",
+      "sha256": "753fe07da98ace75d6835c65ceb291c01e94c5852e076a00c66a4a3a14c4911b",
+      "bytes": 36796
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-details-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-details-375.png",
+      "sha256": "753fe07da98ace75d6835c65ceb291c01e94c5852e076a00c66a4a3a14c4911b",
+      "bytes": 36796
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-empty-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-empty-375.png",
+      "sha256": "9942debcf3399babd50a49f348f27a7d88c547b94feae61c1743ec43cd433c44",
+      "bytes": 35001
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-filters-closed-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-filters-closed-375.png",
+      "sha256": "47cd4ffeb0206b5471e01a3d39443c6833dba41e18b746cda1b33da72429d7c1",
+      "bytes": 44919
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-filters-closed-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-filters-closed-375.png",
+      "sha256": "47cd4ffeb0206b5471e01a3d39443c6833dba41e18b746cda1b33da72429d7c1",
+      "bytes": 44919
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-filters-open-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-filters-open-375.png",
+      "sha256": "ce55be7eca136ef3cd05a528ec80a1b2ff7ce481ef52b4e6edc5f1cfae1b323f",
+      "bytes": 35979
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-filters-open-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-filters-open-375.png",
+      "sha256": "ce55be7eca136ef3cd05a528ec80a1b2ff7ce481ef52b4e6edc5f1cfae1b323f",
+      "bytes": 35979
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-home-1440.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-home-1440.png",
+      "sha256": "7fcf857c38c95e602c6908b2e01de3a8bb74e3292b178950262e7bff6c8e0599",
+      "bytes": 74615
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-home-1440.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-home-1440.png",
+      "sha256": "7fcf857c38c95e602c6908b2e01de3a8bb74e3292b178950262e7bff6c8e0599",
+      "bytes": 74615
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-home-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-home-375.png",
+      "sha256": "c28b01c374199840f1e5557c587d389ca0a18581627979034a1031f666a9d676",
+      "bytes": 46872
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-home-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-home-375.png",
+      "sha256": "c28b01c374199840f1e5557c587d389ca0a18581627979034a1031f666a9d676",
+      "bytes": 46872
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-oneway-1440.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-oneway-1440.png",
+      "sha256": "6946878685f588a2409e1936b261e428d228a2e47211216791a3b490101ee211",
+      "bytes": 100749
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-oneway-1440.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-oneway-1440.png",
+      "sha256": "6946878685f588a2409e1936b261e428d228a2e47211216791a3b490101ee211",
+      "bytes": 100749
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-partial-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-partial-375.png",
+      "sha256": "bc57b9cadac09b62156fa08977acb46707c8f03dc977f3ef6548cb08f1999222",
+      "bytes": 41816
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-partial-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-partial-375.png",
+      "sha256": "bc57b9cadac09b62156fa08977acb46707c8f03dc977f3ef6548cb08f1999222",
+      "bytes": 41816
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-results-1440.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-results-1440.png",
+      "sha256": "75e95dd48a10ac1b49b1e756e109337ec12e6b1607602af72a88b5053c2de097",
+      "bytes": 107660
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-results-1440.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-results-1440.png",
+      "sha256": "75e95dd48a10ac1b49b1e756e109337ec12e6b1607602af72a88b5053c2de097",
+      "bytes": 107660
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-results-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-results-375.png",
+      "sha256": "7b57bd0542f98ea4ad0f2555f466368b38d22af1510a457fd5d9e1fd81207ad7",
+      "bytes": 44040
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-results-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-results-375.png",
+      "sha256": "7b57bd0542f98ea4ad0f2555f466368b38d22af1510a457fd5d9e1fd81207ad7",
+      "bytes": 44040
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-results-768.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-results-768.png",
+      "sha256": "b3c87336e549ac77f39bc35d673b8bfa67658b38ab1553824aa31fcfeb158ad0",
+      "bytes": 55875
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-results-768.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-results-768.png",
+      "sha256": "b3c87336e549ac77f39bc35d673b8bfa67658b38ab1553824aa31fcfeb158ad0",
+      "bytes": 55875
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-roundtrip-selected-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-roundtrip-selected-375.png",
+      "sha256": "95a6e8fba38e9ef43f6e74c3790369407c18b5582d6b6bfb8d314bc589df4cdb",
+      "bytes": 45006
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-roundtrip-selected-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-roundtrip-selected-375.png",
+      "sha256": "95a6e8fba38e9ef43f6e74c3790369407c18b5582d6b6bfb8d314bc589df4cdb",
+      "bytes": 45006
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-unknown-price-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-unknown-price-375.png",
+      "sha256": "f89d7c55cb646a0cc694c07c959dde5a1373c6c75c7c24c9cb152ca047d73a99",
+      "bytes": 44555
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-unknown-price-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-unknown-price-375.png",
+      "sha256": "f89d7c55cb646a0cc694c07c959dde5a1373c6c75c7c24c9cb152ca047d73a99",
+      "bytes": 44555
+    },
+    {
+      "originalPath": "docs/audits/assets/air-028/after/after-zero-price-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-zero-price-375.png",
+      "sha256": "add2b05c62fbb38d9597904fc52215ff1c5d200931f69c19dd3b8ae6d294ad61",
+      "bytes": 42885
+    },
+    {
+      "originalPath": "docs/audits/assets/post-air-027/2026-11-30/after-zero-price-375.png",
+      "canonicalPath": "docs/audits/assets/air-027/verified/after-zero-price-375.png",
+      "sha256": "add2b05c62fbb38d9597904fc52215ff1c5d200931f69c19dd3b8ae6d294ad61",
+      "bytes": 42885
+    },
+    {
+      "originalPath": "docs/audits/assets/air-029/after-first/discovery-1440.png",
+      "canonicalPath": "docs/audits/assets/air-029/after-final/discovery-1440.png",
+      "sha256": "25b4ec8aa146ed568986f83659a837ce15d0f3d20814368c9a95d6644ea45d58",
+      "bytes": 74493
+    },
+    {
+      "originalPath": "docs/audits/assets/air-029/after-first/discovery-375.png",
+      "canonicalPath": "docs/audits/assets/air-029/after-final/discovery-375.png",
+      "sha256": "c5a96ad61f6cca8e1550b032b55b041b1192ca37ef9705ca6f461e86fd5b1118",
+      "bytes": 39866
+    },
+    {
+      "originalPath": "docs/audits/assets/air-029/after-first/first-result-375.png",
+      "canonicalPath": "docs/audits/assets/air-029/after-final/first-result-375.png",
+      "sha256": "2a8826ca3e3f8946abb1da0ca910e3bcdfed9773d992a64a5759fa5c7a4ad625",
+      "bytes": 42423
+    },
+    {
+      "originalPath": "docs/audits/assets/air-029/after-first/home-1440.png",
+      "canonicalPath": "docs/audits/assets/air-029/after-final/home-1440.png",
+      "sha256": "c82c4456c25732df8e48f2c6890a067a1ffc8965e01bcd9dd94cf682fcf84cff",
+      "bytes": 71331
+    },
+    {
+      "originalPath": "docs/audits/assets/air-029/after-first/home-375.png",
+      "canonicalPath": "docs/audits/assets/air-029/after-final/home-375.png",
+      "sha256": "c4bf5d585008bc6baa278663f3cafb6a8db1f0bc8b23a7576e07601114a893d0",
+      "bytes": 45943
+    },
+    {
+      "originalPath": "docs/audits/assets/air-029/after-first/prepared-form-375.png",
+      "canonicalPath": "docs/audits/assets/air-029/after-final/prepared-form-375.png",
+      "sha256": "fa3fb901a46c9875756f6180ef3974c5519b817648b7406648fe5acd5f01da7f",
+      "bytes": 34025
+    },
+    {
+      "originalPath": "docs/audits/assets/air-029/after-first/price-comparison-1440.png",
+      "canonicalPath": "docs/audits/assets/air-029/after-final/price-comparison-1440.png",
+      "sha256": "17d0f77e5c68423e9e14adb66d763dbae7686cde1ef87523e56ff1fc46283040",
+      "bytes": 54986
+    }
+  ]
+}

@@ -13,7 +13,7 @@ describe('concordancia de cantidades visibles', () => {
     const view = render(<SearchResults {...props} result={result} />)
     for (const [count, noun] of [[0, 'alternativas'], [1, 'alternativa'], [3, 'alternativas']] as const) {
       view.rerender(<SearchResults {...props} result={{ ...result, pagination: { ...result.pagination, filteredCount: count } }} />)
-      expect(screen.getByText((_text, element) => element?.tagName === 'P' && element.textContent === `${count} ${noun} de 9 en el conjunto base · Página 2`)).toBeInTheDocument()
+      expect(screen.getByText((_text, element) => element?.tagName === 'P' && element.textContent === `${count} ${noun} de 9 antes de aplicar filtros · Página 2`)).toBeInTheDocument()
       expect(screen.queryByRole('checkbox', { name: /^Seleccionar oferta/ })).not.toBeInTheDocument()
     }
   })

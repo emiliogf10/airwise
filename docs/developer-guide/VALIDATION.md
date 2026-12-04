@@ -1,5 +1,113 @@
 # Registro de validación de Airwise
 
+## AIR-031 — limpieza de archivos, 4/12/2026
+
+Limpieza expresamente autorizada: 37 copias PNG con SHA-256 idéntico eliminadas, preservando 94 imágenes únicas. [Alias de almacenamiento](../audits/assets/asset-aliases.json) conserva las rutas originales; tres manifiestos mantienen sus 49+27+21 eventos y todos sus datos históricos, cambiando únicamente destinos y procedencia de archivo. Los enlaces de informes afectados se actualizan sin modificar resultados ni cifras de las revisiones. Procedimiento en [REVIEW_PROTOCOL](REVIEW_PROTOCOL.md).
+
+Se retiraron también dos cachés npm locales, dos directorios de bytecode Python y frontend/dist. Total comprobado: 1419 archivos, 304076239 bytes de contenido (289,99 MiB, tamaño lógico; no medición física del volumen). Se mantienen frontend/node_modules, backend/target, .local/air011 y todos los archivos de AIR-023/AIR-024. No se eliminan fuentes, dependencias instaladas, configuración, informes o capturas únicas.
+
+Verificación nueva con py -3.14 .local/cleanup-20261204/verify.py: hashes de archivos protegidos y 9165 archivos de runtime/caché/evidencia requeridos; 84 enlaces de imagen Markdown y 97 eventos JSON válidos. Alias verificables y mismos valores históricos excepto almacenamiento; archivo de recuperación AIR024 y HEAD sin cambios. Cierre verificado: validador documental0 (656destinos/28tareas/6roles/5skills), git diff --check0 y revisión independiente PASS sin bloqueantes. 317archivos protegidos de la línea base y los9165archivos locales requeridos mantienen sus hashes. AIR-031 Hecha; el seguimiento activo se retira al completar la reverificación. No se ejecutan suites de backend/frontend, build o navegador: no cambia código de producto y regenerar dist contradiría esta limpieza. Los 113 tests de AIR-029 y demás resultados anteriores siguen siendo históricos. Sin red, instalaciones, servicios, commit o push.
+
+AIR-030 continúa Propuesta; AIR-022 aplazada y AIR-023/AIR-024 Bloqueadas. Los scripts privados de fases cerradas pueden contener los nombres/baselines de capturas originales; no se modifican para aparentar una nueva validación de esa fase. La resolución actual de un archivo deduplicado se consulta en el mapa de alias.
+
+## AIR-029 — descubrimiento de escenarios,2/12/2026
+
+Implementación autorizada daa8c299/IMP-012 y [plan](../../planning/AIR-029-PLAN.md). [Informe](../audits/AIR-029-DEMO-DISCOVERY.md), [inventario/mantenimiento](DEMO_SCENARIOS.md) y [manifest27PNG](../audits/assets/air-029/evidence.json) registran fuentes, comandos, estados y límites. Frontend/Backendreadonly/QA/Documentation reales, sin nuevos proveedores/contratos/dependencias.
+
+Checks finales frontend offline: typecheck0,lint0,113PASS/0fallos/1opt-inSKIPPED,build0;20regresiones nuevas (15presets/5App). Integración optativa ejecutada por separado1PASS/6HTTP; verify-demo12HTTP0 y nuevo verify-scenarios10HTTP0 para6presets+3comparaciones+catálogo. TrasúltimocambioregresiónbrowserF001PASS: cargarsimple→cambiarROUND_TRIP limpia confirmación/marca yenvíoinválidonosumaHTTP. Los scripts HTTP/UI anteriores ejercieron los flujos antes delajuste deuna línea, sin alteración decontrato; no se repiten ni se atribuye esa línea a suscapturas anteriores.
+
+Navegadorreal: before18CLI/2PNG; despuésfinal229CLI/15PNG,teclado23/1PNG,suplemento23/2PNG;275accionesposteriores0y18capturasaceptadas. Intentoprimero122CLI0/7PNGperoFAILworkflowporhelper0/0enestimaciones, conservado; correcciónhelperporofferIDyfinal40/0→140/110+SCQ. Total27PNG,5parejas5anchos;375inicioform436.64igual,radio734.47→799.66<844,coste65.19px.31estadosprincipales sin overflow;4pasadas157combinacionescontraste min5.138:1 sinfallos/noverificables,4axe0viol/1incomplete(noPASS),tecladoTab/Space/Enter/foco/errores. Sin lectorpantalla,otrosnavegadores,nativezoom,forcedcolorsmanual ocertificaciónWCAG. Carga transitoria no observada; testsestadospendientes separados. Todas sesiones/procesospropiosdetenidos.
+
+Backend280histórico **NOT RUN actual**, recomendado porBackend/QA conbytespreservadosyHTTP/UIactual. No bootstraplimpio/JAR/spring-boot:run acreditados; caché/clasesexistentes. F004resuelto conadenda; F001menoranunciocorregido/reverificado. F005/IMP013,bootstrapF007 eIMP014P3pendientes; AIR030/IMP015soloPropuesta. AIR022aplazada;AIR023/024Bloqueadas/recuperables. Verificaciones finales de documentos/preservación se registran al cierre, sin commit/push.
+
+Cierre AIR-029: `py -3.14 scripts/validate_repository.py`0 (653destinos/27tareas/6roles/5skills), `git -c core.fsmonitor=false diff --check --no-ext-diff --no-textconv`0 y guard0 (328baseline/315protegidos idénticos,117backend,27PNG y prefijo histórico34565bytes). HEAD intacto, puertos liberados y archivoAIR024 SHA conservado en comprobación local. Patrones limitados de credenciales/rutas sin nuevas incidencias; la sección histórica de VALIDATION con paths anteriores se conserva. DoD verificada, AIR-029/IMP-012 Hechas; sin commit/push.
+
+## AIR-028 — evolución del comparador, cierre2/12/2026
+
+Implementación autorizada54bdecda30nov, verificada1dic; [informe](../audits/AIR-028-COMPARISON.md) con evidencia AIR-028-EV-001–009, [metadatos49PNG](../audits/assets/air-028/evidence.json), adendaF001–003 y nuevos hallazgos. Frontend/Backendreadonly/QA/Documentation reales, Orchestrator integra. Dos fuentes productivas y dos archivos de pruebas afectados; no App productivo, cliente/tipos/fixtures/backend/deps/CI/Docker o APIs reales.
+
+Typecheck/lint/build0; suite completa93PASS/1integraciónopt-inSKIPPED,20.83s; integraciónHTTP12peticiones0 yUI1test/6HTTP0 aparte. Primera UI falló por nombre accesible sin espacio en spanoculto, corregido en fuente y getByRole exacto sin debilitar assertions; finalPASS. Before82CLI/5PNG; after615CLI/37PNG+suplemento91CLI/7PNG, todos0 y limpieza propia. Cinco anchos2/3/4,4criterios,100/110→140/110+SCQ,unknownreturn,validación1e2/corrección0,tie100/100 y2gruposEUR/USD/no ganador global. Suplemento acredita mini-selección2/4 e importes visibles en móvil/escritorio; filtros ampliados en suplemento segúnmetadata, no usado como par cuantitativo canónico.
+
+Principal51estados+5medidas:3110contrastes/32pares,min5.138:1,sinfallos/noverificables; suplemento7estados/424contrastes,min5.234:1. Cincoaxe0violaciones/1incomplete decorativo cadauno; teclado/foco/errores asociados, sin certificaciónWCAG/crossbrowser/lectorpantalla. Carga real no observada; testunitario pendingPASS. Backend280NOTRUNactual: histórico anterior, hashpreservado ycontratosverificadosporHTTP/UI actual. No bootstraplimpio o empaquetado acreditado.
+
+Alturasmayores:2resultados375978.03→1445.13px y1440642.83→849.63px;4resultados3751668.86→2361.73px y14401088.06→1370.63px, mismas consultas/IDs/filtros/criterio/zoom/expansión. Más contexto/jerarquía y paralelo, no compactación. AIR-028-F003/IMP-014 registra fricción móvilP3. Hallazgos previosF001–003 resueltos con evidencia; escenarios/demo/densidad resultados/bootstrap siguen pendientes. AIR-029/IMP-012 Propuesta, sin implementar. AIR-022 aplazada y AIR-023/AIR-024 Bloqueadas; histórico recuperable conservado.
+
+Cierre2/12/2026: validador0 (595destinos/26tareas), diff-check0 y guard0 (276baseline/264protegidos intactos; informe histórico prefijo exacto,49PNG/3hallazgos/9evidencias coherentes). QA independiente conforme; En curso → En revisión → Hecha. Seguimiento activo eliminado trasDoD y archivoAIR024preservado; sin commit/push.
+
+## Revisión post-AIR-027,30/11/2026
+
+Revisión y planificación entregadas, sin cambios de producción. [Informe](../audits/POST-AIR-027-REVIEW.md) con hallazgos/evidencias estables,21PNG actuales/condiciones,326CLI correctos y dictámenes reales Frontend/Backend/QA/Documentation.280testsbackend/0omitidas (incremental),80frontend/1opt-inomitida, typecheck/lint/build0,12HTTP y UI1test/6HTTP0. Tres axe0violaciones/1incomplete cada uno; carga transitoria no observada en navegador, unitario separado. Arranque Java con argsfile generado PowerShell comprobado200/demo-v1/4items, sin BD/Docker/APIkeys. Plugin help offline BLOCKED por caché, sin instalar o descargar; clon nuevo no acreditado. Misma tarjeta375709.1875px, sin cambio respecto AIR-027, sin afirmar mejora nueva. Sesión/procesos propios cerrados. Ver [arranque conjunto](DEMO_RUNTIME.md#arranque-conjunto-desde-powershell--revisión-post-air-027), [protocolo](REVIEW_PROTOCOL.md) y [AIR-028 Propuesta](../../planning/AIR-028-PLAN.md), implementación no aprobada. AIR-022 aplazada y AIR-023/AIR-024 Bloqueadas. Cierre de revisión: validador0 (558destinos/25tareas), diff-check0 y guard0 (251baseline/240protegidos intactos;21PNG con metadata,8hallazgos/10evidencias sin IDs duplicados, patrones sensibles de adiciones sin incidencias). Se preserva producto AIR-027 sin commit e históricos; seguimiento activo retirado al completar, archivo AIR-024 conservado.
+
+## AIR-027 — resultados, filtros y tarjetas,29/11/2026
+
+IMP-010 promovida e implementada dentro del alcance autorizado, tras formalizar criterios y guardar baseline antes de editar. Orchestrator coordinó Frontend, Security & QA independiente y Documentation, con archivos separados. Modificados App, SearchResults, SearchFilters, FlightCard, format y styles; diez pruebas nuevas en results-design y dos aserciones de texto actualizadas conservando los contadores/concordancia AIR-025. [DESIGN_SYSTEM](../architecture/DESIGN_SYSTEM.md) describe los patrones reales.
+
+Las tarjetas priorizan horas locales, IATA, nombres existentes del catálogo, fechas y duración contractual por dirección. El cambio de día compara fechas locales, nunca horas para calcular duración. Un único precio conserva importe decimal exacto, moneda, viajeros, cobertura, impuestos, evidencia y vigencia simulada. Detalles mantienen zonas/offsets, segmentos, condiciones, desconocidos e identificadores. Las observaciones siguen separadas y no seleccionables. No hay conversiones ni recomendaciones globales de página.
+
+Filtros plegables en compacto/intermedio y sidebar16rem desde65rem, con apertura inicial según ancho y posterior decisión del usuario. Resumen de criterios enviados/aplicados visible aun plegados, borrador diferenciado; ocho campos, aplicación/reset explícitos y consultas del servidor preservados. Container query45rem conservada, con precio lateral12rem cuando cabe. La lógica de selección/paginación/comparación mantiene IDs estables y límites existentes.
+
+### Mediciones comparables y evidencia real
+
+Misma oferta SCQ–MAD, sufijo b7b45378, consulta OPO+SCQ/MAD10–17feb2027, sin selección y detalles cerrados; altura de viewport844px. Baseline capturado antes de modificar fuentes. Misma anchura de viewport; en1440 la sidebar reduce el ancho de tarjeta de1216 a936px. No se fuerza altura fija ni se trunca información.
+
+| Viewport | Altura antes | Altura después | Variación |
+|---|---|---|---|
+| 320px | 856.63px | 777.06px | −9.29% |
+| 375px | 807.94px | 709.19px | −12.22% |
+| 768px | 705.72px | 656.63px | −6.96% |
+| 1024px | 396.16px | 415.63px | +4.91% |
+| 1440px | 396.16px | 415.63px | +4.91% |
+
+Mejora de densidad móvil/intermedia; escritorio aumenta19.47px al mostrar nombres, alcance, impuestos y estado de selección. La sidebar deja tarjetas legibles; se conserva también plegable. No se afirma una reducción uniforme ni se compara la altura de toda la sección como si fuera la tarjeta.
+
+Se conservan20PNG reales nuevos:3baseline y17finales; las11capturas del intento incompleto quedan solo en .local, sin sustituir evidencia histórica AIR-023/AIR-026.
+
+| Estado | Evidencia |
+|---|---|
+| Antes | [375](../audits/assets/air-027/baseline-results-375.png), [768](../audits/assets/air-027/baseline-results-768.png), [1440](../audits/assets/air-027/baseline-results-1440.png) |
+| Resultados después | [375](../audits/assets/air-027/verified/after-results-375.png), [768](../audits/assets/air-027/verified/after-results-768.png), [1440](../audits/assets/air-027/verified/after-results-1440.png) |
+| Filtros móvil | [Cerrados](../audits/assets/air-027/verified/after-filters-closed-375.png), [abiertos](../audits/assets/air-027/verified/after-filters-open-375.png) |
+| Selección y detalles | [Ida/vuelta seleccionada](../audits/assets/air-027/verified/after-roundtrip-selected-375.png), [detalles abiertos](../audits/assets/air-027/verified/after-details-375.png), [solo ida](../audits/assets/air-027/verified/after-oneway-1440.png) |
+| Incertidumbre | [Precio desconocido](../audits/assets/air-027/verified/after-unknown-price-375.png), [cero](../audits/assets/air-027/verified/after-zero-price-375.png) |
+| Estados | [Vacío](../audits/assets/air-027/verified/after-empty-375.png), [parcial](../audits/assets/air-027/verified/after-partial-375.png), [error](../audits/assets/air-027/verified/after-error-375.png) |
+| Portada preservada | [375](../audits/assets/air-027/verified/after-home-375.png), [1440](../audits/assets/air-027/verified/after-home-1440.png) |
+| Comparador preservado | [375](../audits/assets/air-027/verified/after-comparison-375.png), [1440](../audits/assets/air-027/verified/after-comparison-1440.png) |
+
+### Pruebas y cobertura
+
+| Comando en frontend salvo indicación | Resultado |
+|---|---|
+| `npm.cmd run typecheck` | 0, incluidas pruebas nuevas |
+| `npm.cmd run lint` | 0, sin instalación |
+| `npm.cmd test -- --reporter=dot` | 80 satisfactorias;1 integración opt-in omitida en suite ordinaria |
+| `npm.cmd run build` | 0 |
+| `node scripts/verify-demo.mjs` | 0;12HTTP reales,3endpoints,4criterios y estimaciones |
+| `node scripts/verify-ui.mjs` | 0;1test UI/jsdom contra HTTP real, ejecutado aparte |
+| `py -3.14 .local/air027/live_checks.py before` (raíz) | 0;baseline,5anchos,limpieza propia |
+| `py -3.14 .local/air027/live_checks.py after-final` (raíz) | 0;integraciones y224comandos CLI finales satisfactorios, limpieza propia |
+
+Pruebas sintéticas: ida/vuelta, días locales positivos/negativos/límite de mes/fecha inválida, duración acreditada distinta de horas locales, horarios desconocidos, null frente a cero, USD y alcance parcial, impuestos/caducidad/equipaje desconocidos, selección por ID/límite/teclado, observaciones, ocho criterios pendientes/aplicados, reset, error de precio sin moneda y details compacto. La suite previa cubre carga, errores sanitizados, vacío/parcial, múltiples orígenes, monedas/grupos incompatibles, selección oculta y persistente, máximo4, nueva consulta/dataset y comparación tardía cancelada.
+
+HTTP real: catálogo/búsqueda/comparación, cuatro criterios y subtotal con estimaciones, ocho ofertas de ida en dos páginas, desconocido/cero, vacío14feb, parcial11/18feb y errores409/503. UI/jsdom es integración funcional, no evidencia visual.
+
+Navegador real: ejemplo ida/vuelta multi-origen, filtro SCQ/aplicar/reset, edición sin solicitud adicional (contador1→1), selección nativa por Space, detalles por Enter, comparación2ofertas, ida12feb con ocho ofertas EUR/USD y null/cero, máximo4/liberación, selección persistente en página2 y reinicio al cambiar contexto; vacío/error/parcial existentes, sin mocks ni mutación DOM. Cinco medidas finales de resultados más18estados runtime, incluido comparador en320/375/768/1024/1440: sin overflow observado ni controles sin etiqueta; ninguna observación seleccionable. Security & QA revisó JSON y17PNG finales, sin bloqueadores o regresiones demostradas.
+
+### Accesibilidad y límites
+
+Foco real en summary/checkbox3px y separación4px; Enter/Space y apertura nativa comprobados. Etiquetas, orden DOM, anuncios de resultados y estados de selección conservados. Contraste sRGB de texto sobre fondos efectivos:970evaluaciones,34pares color/umbral distintos,0fallos y0no verificables; mínimo5.080:1 en la muestra. Cribado de targets pequeños D1/D2 revisado con espaciado: círculos24px sin intersección, distancia mínima26.55px a otra acción. No se exige que el checkbox gráfico aislado mida24px si su área asociada/espaciado acredita la excepción.
+
+Axe4.12.1 en comparación ida/vuelta y página de ida:0violaciones y1comprobación incompleta en cada estado, sobre caracteres decorativos●/→. Se detectó y eliminó una etiqueta aria-label no permitida en div genérico; no se ignora como PASS. No se acredita conformidad WCAG completa, lector de pantalla, tabulación exhaustiva, otros navegadores/dispositivos o escenarios no ejecutados.
+
+El primer recorrido se detuvo al intentar introducir una fecha con CLI fill: el valor DOM transitorio no se conservó en React y el envío volvió al10feb. Se guardó snapshot y limpieza; no se atribuyó a producto. El guion final usa teclado nativo sobre el segmento Día y verifica fechas antes/después de enviar. Fallos de pruebas nuevas corregidos: selector de evidencia duplicada delimitado al párrafo y tipo Element precisado como HTMLElement; sin debilitar assertions o modificar fixtures. La advertencia preexistente jsdom/React sobre search se conserva; el navegador real sí usa su semántica nativa.
+
+### Preservación y cierre
+
+Las ejecuciones locales usan Java ya compilado con perfil demo, DevTools restart desactivado y CORS temporal exacto127.0.0.1:5173; frontend y backend ligados a loopback. Sin cambios de backend/configuración/dependencias, recursos remotos, llamadas de proveedores o instalaciones. Agent-browser0.39.1 con sesión/namespace propios y allowlist loopback; salida CLI a archivos evita pipes heredados en Windows. Summary final confirma Browser closed y procesos8244/4100 detenidos; las ejecuciones anteriores también registran limpieza propia.
+
+Skills aplicadas: task-planning, testing-and-review, documentation-sync y agent-browser con core oficial leído. Catálogos global/local/sistema descubiertos; modern-web-guidance permanece sin caché utilizable, ENOTCACHED histórico, sin nueva información: no reintentado ni aplicado. Sin security-audit integral. Agentes realmente utilizados: Frontend, Security & QA y Documentation; Orchestrator integró evidencia y verificaciones.
+
+Cierre29/11/2026: `py -3.14 scripts/validate_repository.py` exit0,501destinos locales/24tareas/6roles/5skills; `git diff --check` exit0. Guard `.local/air027/verify_delivery.py` exit0:230archivos baseline,216protegidos intactos,20PNG nuevos y ningún patrón de credencial detectado en las rutas cambiadas; no es un escáner exhaustivo. Backend/REST/client/types/fixtures/deps/CI, informe y14PNG históricos AIR-023/AIR-026 preservados. QA independiente final conforme; transición En curso → En revisión → Hecha tras verificaciones/DoD. Seguimiento activo eliminado al concluir; archivo AIR-024 preservado. AIR-023/AIR-024 permanecen Bloqueadas y archivo recuperable AIR-024 conservado; AIR-022 aplazada. IMP-011 sigue propuesta independiente, sin iniciar. Sin commit/push o fase posterior.
+
 ## AIR-026 — sistema visual y página principal,28/11/2026
 
 Implementación acotada en styles.css/App/SearchForm y dos tests de homepage; [DESIGN_SYSTEM](../architecture/DESIGN_SYSTEM.md) registra tokens, aliases, tipografía local, escalas, radios, foco, anchos/breakpoints y componentes reales. Marca/logotipo/eslogan conservados. Cabecera móvil compacta con tres enlaces y demo visible, hero de una columna, advertencia sin redundancias y formulario protagonista con modalidad al principio. Se mantienen controles nativos, orígenes alternativos, límites, fechas y payloads. No se añadieron selectores ficticios de moneda/viajeros ni recursos remotos.

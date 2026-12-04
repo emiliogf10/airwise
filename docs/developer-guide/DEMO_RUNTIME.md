@@ -64,3 +64,53 @@ Sin demo no se filtran estos beans/exclusiones. El test original sigue con su ex
 ## Verificación de DevTools y classloaders
 
 El primer arranque independiente posterior a180 tests verdes todavía tardó8,09s: DevTools separó el ThreadLocal en dos loaders. Se confirmó con traza de carga de clases. El arranque temprano con la opción JVM indicada rechazó goteo en5,01s, conservando DevTools en classpath. Un segundo arranque con restart habilitado fue rechazado por la guarda antes de abrir el puerto. RestartLauncher devolvió código0 pese a `Application run failed`; en ese modo el código de proceso no basta para declarar arranque correcto. La receta válida desactiva restart antes del main, y las pruebas verifican respuesta HTTP real. Evidencia en VALIDATION.
+
+## Arranque conjunto desde PowerShell — revisión post-AIR-027
+
+Verificado el30/11/2026 en el workspace existente: Java21.0.12+8, WrapperMaven3.10.0, Node24.21.0/npm11.19.0, clases y dependencias locales ya disponibles. La generación de argsfile se ejecutó en PowerShell y Java lo ejecutó con catálogo200/demo-v1/cuatroitems; el mismo perfil/puertos/origen fue probado con Vite, HTTP/UI y navegador. No se comprobó VS Code como interfaz gráfica ni un clon sin caché; las terminales PowerShell no necesitan extensiones especiales.
+
+Requisitos: distribución y repositorio Maven existentes en `.local/air011`, `frontend/node_modules` presente y puertos8080/5173 libres. Sin PostgreSQL, Docker, claves o servicios pagos. Desde sesión dedicada en la raíz airwise, sin opciones externas Java/Maven/Spring que alteren el perfil; no imprima valores sensibles. La guarda demo rechaza DataSource o perfiles combinados. Las variables de la receta son de la sesión, no configuración global. No ejecutar instalaciones/descargas como parte de esta revisión.
+
+Terminal1 (raíz):
+
+```powershell
+$airwiseRoot = (Get-Location).Path
+$airwiseCache = Join-Path $airwiseRoot '.local/air011'
+$env:MAVEN_USER_HOME = Join-Path $airwiseCache 'maven-home'
+Push-Location backend
+try {
+    .\mvnw.cmd -o -B -ntp "-Dmaven.repo.local=$airwiseCache/repository" test
+    if ($LASTEXITCODE -ne 0) { throw 'No continúes: Maven ha fallado' }
+} finally { Pop-Location }
+
+$airwiseReport = Get-ChildItem backend/target/surefire-reports/TEST-*.xml | Select-Object -First 1
+[xml]$airwiseXml = Get-Content -Raw -LiteralPath $airwiseReport.FullName
+$airwiseClasspath = ($airwiseXml.testsuite.properties.property | Where-Object name -eq 'java.class.path').value
+if (-not $airwiseClasspath) { throw 'Falta classpath Surefire; comprueba el test' }
+$airwiseClasspath = (($airwiseClasspath -split ';' | Where-Object { $_ -notlike '*test-classes*' }) -join ';').Replace('\', '/')
+New-Item -ItemType Directory -Force .local/demo | Out-Null
+$airwiseArguments = @(
+    '-Dspring.devtools.restart.enabled=false',
+    '-cp', ('"' + $airwiseClasspath + '"'),
+    'com.airwise.backend.BackendApplication',
+    '--spring.profiles.active=demo',
+    '--server.port=8080',
+    '--server.address=127.0.0.1',
+    '--airwise.demo.cors.allowed-origins=http://127.0.0.1:5173'
+)
+[IO.File]::WriteAllLines((Join-Path $airwiseRoot '.local/demo/java.args'), $airwiseArguments, [Text.UTF8Encoding]::new($false))
+java '@.local/demo/java.args'
+```
+
+Terminal2 nueva, desde raíz:
+
+```powershell
+Set-Location frontend
+npm.cmd run dev
+```
+
+Abrir http://127.0.0.1:5173 y pulsar Cargar ejemplo demo → Buscar vuelos. Usar127.0.0.1, no sustituir por localhost: la allowlist y el proxy son exactos. El frontend requiere8080 mientras que la receta histórica anterior con port0 era una verificación aislada. `npm run preview` no incorpora el proxy de desarrollo, por lo que no sustituye este procedimiento. Detener ambos procesos con Ctrl+C en sus terminales.
+
+Escenarios demo-v1 (calendario2027, no el día real): OPO+SCQ→MAD ida/vuelta10–17feb ofrece2ofertas+observación; OPO→MAD soloida12feb ofrece8incluido0/null/USD;14febvacío completo;13febfallo503;11–18feb con dos orígenes parcial. No se espera cobertura de todas las fechas válidas.
+
+El Wrapper offline `test` volvió a ejecutar280pruebas satisfactoriamente, pero las clases estaban actualizadas: no es compilación limpia. `spring-boot:help` offline falló por cinco dependencias del plugin ausentes en caché; no se ejecutó run/package ni se descargó nada. La receta Java es un classpath de verificación con bibliotecas de tests, no una distribución de producción. Resultados, bloqueos y propuesta siguiente en la [revisión post-AIR-027](../audits/POST-AIR-027-REVIEW.md).

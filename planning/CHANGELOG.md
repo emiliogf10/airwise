@@ -2,6 +2,43 @@
 
 ## Unreleased
 
+### 2026-12-04 — AIR-031: limpieza de archivos prescindibles
+
+- Eliminadas 37 copias PNG idénticas por SHA-256; 94 imágenes únicas conservadas. Enlaces y tres manifiestos apuntan a archivos canónicos, con alias de procedencia y los 97 eventos originales intactos. Las cifras históricas de capturas no se reescriben.
+- Retiradas dos cachés npm locales, dos directorios de bytecode Python y frontend/dist: 1419 archivos y 304076239 bytes de contenido retirado en total (289,99 MiB, tamaño lógico). Se mantienen dependencias instaladas, caché Maven, clases backend y evidencias de tareas bloqueadas.
+- Sin cambios de producto, dependencias, configuración o proveedores; verificaciones de referencias/hashes/documentación y diff-check, sin repetir pruebas funcionales históricas ni hacer commit/push.
+
+### 2026-12-02 — AIR-029: exploración de escenarios demo
+
+- Promovida IMP-012: tres búsquedas principales y tres estados diferenciados, definición central ligada al corpus, carga compartida con ejemplo sin HTTP y contexto anterior explícito.
+-20regresiones nuevas;113PASS/1opt-inomitida, typecheck/lint/build0; integraciónUI separada1PASS/6HTTP,12HTTP generales y10HTTP de presets/comparaciones correctos. Anuncio obsoleto al cambiar modalidad corregido y reverificado.
+-27PNG reales con metadatos:2antes,18después aceptadas y7parciales de intento fallido de harness conservado.275acciones posteriores correctas; cinco anchos, teclado, contraste/axe parcial y guía de estimaciones ilustrativas. No certificaciónWCAG ni bootstrap limpio.
+- F004 enlazado a resolución, documentación sincronizada; AIR-030/IMP-015 soloPropuesta de reproducibilidad. Backend/REST/fixtures/deps/CI/Docker/proveedores intactos, sin commit/push. AIR-023/AIR-024 permanecen Bloqueadas.
+
+### 2026-12-02 — AIR-028: comparador inteligente
+
+- Promovida IMP-011: selección con contexto, criterio respondido visible, métricas paralelas y modo/desglose de estimaciones accesible, conservando recomendaciones del servidor y grupos/monedas/unknown.
+- Doce regresiones nuevas y un caso503/reintento;93tests/1opt-inomitida, typecheck/lint/build e integraciónHTTP/UI correctos. Regresión de nombre accesible corregida en fuente sin debilitar tests, errores asociados al control correspondiente.
+-49PNG reales con metadata y comparación de altura honesta (aumenta);706acciones posteriores correctas,2/3/4,empates/EURUSD/40+0/missing. Sin certificaciónWCAG; pulido móvil queda PropuestaP3.
+- Documentación/trazabilidad actualizadas; AIR-029/IMP-012 soloPropuesta. Sin backend/REST/fixtures/deps/CI/Docker/proveedores, commit o push; AIR-023/AIR-024 siguen Bloqueadas.
+
+
+### 2026-11-30 — revisión post-AIR-027 y preparación de propuesta
+
+- Revisados producto/contratos/UX y ejecución local:280testsbackend,80frontend/1opt-inomitida, HTTP/UI y326acciones CLI con21capturas actuales; límites separados de la evidencia histórica.
+- Registrados hallazgos estables y evidencias con metadatos/condiciones; protocolo permanente enlazado desde acuerdos y flujo de trabajo, sin duplicar DoD ni tocar skills.
+- Consolidado arranque conjunto PowerShell con caché existente y corregido inventario documental de pruebas; sin cambios de código de producción.
+- Preparado AIR-028 solo como Propuesta para IMP-011; IMP-012/013 independientes. AIR-022 aplazada y AIR-023/AIR-024 Bloqueadas. Sin implementación del comparador, proveedores, instalaciones, Docker, commit o push.
+
+
+### 2026-11-29 — AIR-027: resultados, filtros y tarjetas
+
+- Promovida IMP-010: horarios/IATA/fechas por trayecto, precio único con alcance/evidencia/vigencia, selección nativa y detalles completos; observaciones diferenciadas.
+- Filtros plegables y sidebar desde65rem; ocho campos, borrador/aplicados, orden y página explícitos, sin consultas automáticas ni cambiar reglas/REST.
+- Diez regresiones nuevas;80tests/1opt-inomitida, typecheck/lint/build e integracionesHTTP/UI correctos.20PNG reales y medición comparable: tarjeta375 reduce12.22%; escritorio aumenta4.91%, documentado.
+- QA independiente y revisiones responsive/contraste/teclado/axe acotadas; etiqueta ARIA redundante corregida. Sin certificar WCAG completa; cierre verificado501destinos/24tareas,216archivos protegidos intactos y diff-check0. Sin backend/fixtures/deps/CI/Docker/proveedores, commit o push.
+
+
 ### 2026-11-28 — AIR-026: sistema de diseño y página principal
 
 - Cierre verificado:470 enlaces/23 tareas, diff-check0 y211 archivos protegidos intactos; nueve capturas reales. AIR-023/AIR-024 siguen Bloqueadas.

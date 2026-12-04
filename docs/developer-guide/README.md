@@ -6,6 +6,8 @@ AIR-015 añade el módulo flightcomparison, reconstrucción completa mediante Se
 
 ## Empezar una tarea
 
+Las revisiones usan el [protocolo de hallazgos/evidencias](REVIEW_PROTOCOL.md), complementario a pruebas y DoD. La [revisión post-AIR-027](../audits/POST-AIR-027-REVIEW.md) y [plan AIR-028](../../planning/AIR-028-PLAN.md) distinguen resultados actuales de propuestas no autorizadas.
+
 Use [CONTRIBUTING.md](../../CONTRIBUTING.md), seleccione una tarea del [backlog](../../planning/BACKLOG.md) y lea el ADR afectado. AIR-011 autoriza ejecutar Maven, diagnosticar y documentar. Las correcciones de código o configuración requieren autorización específica.
 
 El [roadmap](../../planning/ROADMAP.md) ordena dependencias. `IMPROVEMENTS.md` conserva ideas no aprobadas. Un plan no es autorización para tocar la base del backend o ejecutar proveedores.
