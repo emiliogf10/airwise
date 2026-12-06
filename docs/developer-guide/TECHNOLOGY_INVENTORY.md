@@ -1,5 +1,12 @@
 # Inventario tecnológico observado
 
+## Actualización AIR-030 — ejecución4/12 y cierre revisado6/12/2026
+
+Desde exportación limpia de HEAD+checksum mínimo autorizado, caches Wrapper/Maven/npm inicialmente vacías: Java21.0.12+8, Maven3.10.0, Node24.21.0/npm11.7.0 y Windows PowerShell5.1 comprobados. POM/15dependencias/versiones sin cambios. Se compilaron79fuentes main y29test; tres ejecuciones separadas de280pruebas satisfactorias y JAR ejecutable60299811bytes/87bibliotecas, sin DevTools o clases de pruebas. npm ci desde lockfile sin cambios, typecheck/lint/113tests+1opt-inomitida/build correctos; UI optativa ejecutada por separado yHTTP/runtime verificados. Las cifras antiguas siguientes conservan su fecha y alcance.
+
+La [receta actual](DEMO_RUNTIME.md) usa Wrapper+JAR y npm ci/run dev, sin Surefireclasspath o estado histórico de .local. Solo se añade distributionSha256Sum verificado para la misma distribución; origen y prueba positiva/negativa en [informe](../audits/AIR-030-BOOTSTRAP.md). Windows ejecutado; Linux/macOS no. Primera instalación requiere red, offline posterior con caches propias pobladas no equivale a aislamiento de red del SO. El target original presenta234entradas regeneradas/diferentes (6auxiliares ausentes); se conserva por decisión expresa, sin afirmar inmutabilidad completa o autoría forense. Fuentes/dep/config fuera del checksum autorizado permanecen preservadas.
+
+
 Inventario inicial del **11/11/2026**, con histórico AIR-011/013 preservado y actualización AIR-014 del **16/11/2026**: perfil demo, catálogo/búsqueda REST, DTO explícitos, Security/JSON/admisión y 181 pruebas satisfactorias. No se han modificado POM, Wrapper, aplicación principal, configuración común ni test original en AIR-014. Se conservan las 15 dependencias y las versiones siguientes. Empaquetado offline no disponible por ausencia de maven-jar-plugin 3.5.1; no hay JAR generado. Plazo absoluto de lectura verificado en HTTP/1.1 NIO demo; tarea Hecha. TLS/HTTP2 se rechazan hasta validación posterior.
 
 **Actualización AIR-015 del17/11/2026:** módulo flightcomparison y endpoint demo implementados, reutilizando Search para reconstrucción completa. Versiones y15 dependencias sin cambios; no se añadió tecnología de persistencia, frontend o transporte externo. Wrapper offline clean test compila74 fuentes principales y25 de tests:238 pruebas satisfactorias en24 clases JUnit. El histórico181 anterior se conserva como tal; resultados actuales en [VALIDATION](VALIDATION.md).

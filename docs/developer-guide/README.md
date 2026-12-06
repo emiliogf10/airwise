@@ -1,12 +1,12 @@
-# Guía de desarrollo inicial
+# Guía de desarrollo
 
-La raíz contiene instrucciones, planificación, agentes y documentación. `backend/` contiene el proveedor Java AIR-013 y catálogo/búsqueda REST AIR-014 completada. Perfil demo y [arranque](DEMO_RUNTIME.md) comprobados; consulte el [inventario](TECHNOLOGY_INVENTORY.md) y los [ejemplos HTTP](../api/DEMO_USAGE.md). El cliente React/TypeScript/Vite de AIR-018 está implementado y verificado en `frontend/`; su uso y comandos constan en la [guía frontend](FRONTEND.md), con [revisión asistida de navegador](BROWSER_REVIEW.md) y límites explícitos.
+Para construir y abrir la demo, siga el [arranque recomendado](DEMO_RUNTIME.md#arranque-recomendado-desde-powershell): Maven Wrapper → JAR con perfil `demo`, y npm ci → Vite, en dos terminales. AIR-030 comprueba una copia limpia controlada con cachés inicialmente vacías en Windows PowerShell; no necesita `.local/` histórico, classpath Surefire, PostgreSQL, Docker, credenciales o Codex. Los requisitos y límites están en esa receta y los resultados actuales en [VALIDATION](VALIDATION.md).
 
-AIR-015 añade el módulo flightcomparison, reconstrucción completa mediante Search y POST /api/v1/demo/comparisons, verificados el17/11/2026. Wrapper clean test pasa238 pruebas; Java independiente/curl confirma24 comprobaciones, incluidos ambos JSON publicados, sin APIs externas. Entradas y resultados en [DEMO_USAGE](../api/DEMO_USAGE.md) y [VALIDATION](VALIDATION.md); los181 tests de AIR-014 se conservan como histórico.
+El backend expone catálogo, búsqueda y comparación demo; el cliente incorpora escenarios, filtros, selección y estimaciones. El [inventario tecnológico](TECHNOLOGY_INVENTORY.md), los [contratos y ejemplos](../api/DEMO_USAGE.md), la [guía frontend](FRONTEND.md) y el [manual](../user-manual/README.md) concentran sus detalles. Los resultados de AIR-011/013/014/015/018/021 que se conservan abajo son históricos y no se presentan como ejecuciones actuales.
 
 ## Empezar una tarea
 
-Las revisiones usan el [protocolo de hallazgos/evidencias](REVIEW_PROTOCOL.md), complementario a pruebas y DoD. La [revisión post-AIR-027](../audits/POST-AIR-027-REVIEW.md) y [plan AIR-028](../../planning/AIR-028-PLAN.md) distinguen resultados actuales de propuestas no autorizadas.
+Las revisiones usan el [protocolo de hallazgos/evidencias](REVIEW_PROTOCOL.md), complementario a pruebas y DoD. La [revisión post-AIR-027](../audits/POST-AIR-027-REVIEW.md) conserva el origen de hallazgos posteriores; los estados vigentes de AIR-028–031 se consultan en el backlog, no se deducen de propuestas históricas.
 
 Use [CONTRIBUTING.md](../../CONTRIBUTING.md), seleccione una tarea del [backlog](../../planning/BACKLOG.md) y lea el ADR afectado. AIR-011 autoriza ejecutar Maven, diagnosticar y documentar. Las correcciones de código o configuración requieren autorización específica.
 
@@ -25,15 +25,16 @@ Descubra las skills del catálogo actual y las instaladas globalmente y en `.age
 Desde PowerShell en la raíz:
 
 ```powershell
-java -version
-mvn -version
+java --version
+node --version
+npm.cmd --version
 py -3.14 scripts/validate_repository.py
 git status --short
 ```
 
 Python 3.11+ permite analizar TOML con biblioteca estándar. El script verifica documentación, metadatos, enlaces, backlog, POM, presencia de archivos esenciales y secretos en fuentes. Excluye exactamente `backend/target/` y conserva como información el contraste con la instantánea histórica si existe. Una carpeta llamada target dentro de fuentes sigue analizándose.
 
-## Ejecución local comprobada en AIR-011
+## Histórico: ejecución local comprobada en AIR-011
 
 El 12/11/2026, el Wrapper ejecutó Maven 3.10.0 con Temurin 21.0.12. `clean compile` terminó con código 0. El primer test falló por DataSource. Tras autorizar y aplicar la exclusión local al test, `test` terminó con código 0, un test ejecutado, cero errores y cero omitidos. El POM efectivo y el árbol resuelto se exportaron correctamente. El registro de validación conserva las dos etapas.
 

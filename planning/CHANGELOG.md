@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### 2026-12-06 — AIR-030: bootstrap limpio verificado
+
+- Comprobada exportación limpia del código con caches Wrapper/Maven/npm inicialmente vacías y aisladas; sin clon remoto, artefactos históricos o configuración privada necesaria.
+- Checksum mínimo del Wrapper derivado del ZIP contrastado con SHA512 oficial Apache; pruebas positiva/negativa reales, sin cambiar versión/POM/dependencias.
+- Ejecuciones4/12: clean verify online/offline/literal con280tests cadauno, JAR ejecutable; npm ci/type/lint/113PASS+1omitida/build, UI/HTTP/browser y arranque posterior offline correctos. Fallo inicial de lint por frontera Git de la exportación resuelto sin cambiar reglas o producto.
+- Quick start JAR/Vite en dos terminales y documentación sincronizada; sin scripts de producto innecesarios. Salvedad de234entradas del target original recompiladas/diferentes(6auxiliaresausentes), aceptada por el usuario: se conserva el estado actual sin restauración y no se afirma inmutabilidad completa.
+- AIR-023/AIR-024 siguen Bloqueadas, AIR-022 aplazada; sin commit/push o publicación. Cierre verificado: guard314fuentes y8931runtimeintactos+234excepciones aceptadas, validador documental/diff correctos y limpieza solo de recursos propios. AIR-032/IMP-016 Propuesta, sin iniciar.
+
 ### 2026-12-04 — AIR-031: limpieza de archivos prescindibles
 
 - Eliminadas 37 copias PNG idénticas por SHA-256; 94 imágenes únicas conservadas. Enlaces y tres manifiestos apuntan a archivos canónicos, con alias de procedencia y los 97 eventos originales intactos. Las cifras históricas de capturas no se reescriben.

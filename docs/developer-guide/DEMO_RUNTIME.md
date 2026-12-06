@@ -1,4 +1,101 @@
-# Ejecución demo sin persistencia — AIR-014/015
+# Ejecución demo reproducible — AIR-030
+
+## Arranque recomendado desde PowerShell
+
+Requisitos: **JDK 21**, **Node.js y npm** compatibles con `frontend/package.json`, Git para obtener el código y un navegador. Se comprobaron Temurin 21.0.12+8, Node 24.21.0, npm 11.7.0 y Windows PowerShell 5.1. El Wrapper obtiene Maven 3.10.0; no hace falta instalar Maven globalmente. La primera resolución requiere Internet. Docker, PostgreSQL, claves de proveedores y Codex no son requisitos de la demo.
+
+Clona este repositorio con su URL de GitHub y abre `airwise/`. Las dos terminales siguientes comienzan en esa raíz.
+
+Terminal 1: construir y arrancar backend.
+
+```powershell
+Set-Location backend
+.\mvnw.cmd --batch-mode --no-transfer-progress "-Dlogging.level.org.springframework.boot.security.autoconfigure.UserDetailsServiceAutoConfiguration=ERROR" clean verify
+if ($LASTEXITCODE -ne 0) { throw 'La construcción del backend ha fallado.' }
+Set-Location ..
+java -jar backend/target/backend-0.0.1-SNAPSHOT.jar --spring.profiles.active=demo --server.address=127.0.0.1 --server.port=8080 --airwise.demo.cors.allowed-origins=http://127.0.0.1:5173
+```
+
+Terminal 2: instalar desde el lockfile y arrancar frontend.
+
+```powershell
+Set-Location frontend
+npm.cmd ci --no-audit --no-fund
+if ($LASTEXITCODE -ne 0) { throw 'La instalación del frontend ha fallado.' }
+npm.cmd run dev
+```
+
+Abre **http://127.0.0.1:5173**. En **Explora Airwise**, carga un escenario, revisa los campos y pulsa **Buscar vuelos**. Selecciona de dos a cuatro alternativas para comparar. **Ctrl+C** en cada terminal detiene su servicio.
+
+La receta se verificó en AIR-030 con una copia limpia controlada de HEAD y el cambio de integridad del Wrapper, con cachés inicialmente vacías. No se afirma un clon remoto real ni una nueva ejecución en Linux/macOS. Los apartados siguientes amplían los requisitos, pruebas, uso posterior offline y problemas habituales; [VALIDATION](VALIDATION.md) registra resultados y límites.
+
+## Requisitos y alcance de la comprobación
+
+| Requisito | Uso y versión comprobada |
+|---|---|
+| JDK 21 | Compilar, probar y ejecutar backend. Temurin 21.0.12+8 comprobado. |
+| Maven Wrapper | Distribución 3.10.0 fijada por el proyecto; Maven global opcional. |
+| Node.js/npm | Instalar y desarrollar frontend. Node 24.21.0/npm 11.7.0 comprobados; otros rangos declarados no equivalen a una matriz ejecutada. |
+| Git | Obtener el repositorio. La validación usó una exportación controlada de HEAD y un overlay mínimo de AIR-030, no un clon remoto. |
+| Navegador | Utilizar la demo y comprobar el flujo renderizado. |
+| Red | Necesaria inicialmente para distribución Wrapper, plugins/dependencias Maven y paquetes npm del lockfile. No para consultar proveedores de vuelos. |
+| Puertos | Loopback 8080 para backend y 5173 para Vite; deben estar libres. |
+| Python 3.11+ | Solo validación de documentación, no runtime. |
+| Docker/PostgreSQL/credenciales/Codex | No requeridos por el perfil demo. |
+
+Windows y PowerShell 5.1 se comprobaron directamente. No se ejecutó una nueva validación de Linux/macOS ni un workflow remoto en AIR-030. La información histórica de CI no sustituye esa comprobación.
+
+En una shell Bash, la equivalencia prevista usa `bash ./mvnw` desde `backend/` y `npm` en lugar de `npm.cmd`; CI ya invoca el Wrapper de ese modo porque su archivo no tiene permiso ejecutable versionado. Estas equivalencias no se ejecutaron en Linux/macOS durante AIR-030 y no acreditan compatibilidad multiplataforma completa.
+
+`clean verify` compila fuentes, ejecuta las pruebas y genera `backend/target/backend-0.0.1-SNAPSHOT.jar`. El artefacto reempaquetado permite arrancar sin clases de tests, argumentos preparados por otra tarea o el classpath histórico de Surefire. La propiedad de logging del comando evita imprimir la contraseña efímera del test de contexto original; no omite pruebas ni desactiva controles del perfil demo. El JAR comprobado excluye DevTools, por lo que su arranque no necesita la propiedad JVM temprana usada por el classpath histórico.
+
+La conexión es exacta: el navegador usa 127.0.0.1:5173, Vite envía `/api` a 127.0.0.1:8080 y el backend permite ese origen concreto. No sustituya 127.0.0.1 por localhost, amplíe CORS o abra el firewall. `npm run preview` sirve en 4173 sin el proxy API y no sustituye esta receta.
+
+## Construcción, pruebas y uso posterior offline
+
+Desde `frontend/`, con la instalación completada:
+
+```powershell
+npm.cmd run typecheck
+npm.cmd run lint
+npm.cmd test
+npm.cmd run build
+```
+
+Con backend y Vite activos, desde `frontend/`:
+
+```powershell
+npm.cmd run test:integration
+npm.cmd run test:integration:ui
+node scripts/verify-scenarios.mjs
+```
+
+Las dos primeras verifican cliente HTTP y UI/jsdom con HTTP local real; no observan un navegador. El tercer comando contrasta las consultas publicadas del [dataset](DEMO_SCENARIOS.md). La prueba de navegador de AIR-030 es un recorrido mínimo del producto recién construido, separado de las auditorías visuales anteriores. Cantidades y resultados actuales en [VALIDATION](VALIDATION.md).
+
+Después de resolver distribución, plugins y dependencias, puede repetirse el comando Maven agregando `--offline`. La construcción frontend se repite con dependencias instaladas y modo offline de npm. El JAR y Vite arrancan con recursos locales ya preparados. Las comprobaciones posteriores de AIR-030 usaron sus propias cachés pobladas: el modo offline del gestor no es un firewall ni demuestra que el primer `npm ci` funcione sin Internet.
+
+## Integridad y resolución de problemas
+
+La [configuración del Wrapper](../../backend/.mvn/wrapper/maven-wrapper.properties) conserva versión y URL HTTPS y fija `distributionSha256Sum`. El ZIP exacto se contrastó con el [SHA-512 publicado por Apache](https://archive.apache.org/dist/maven/maven-3/3.10.0/binaries/apache-maven-3.10.0-bin.zip.sha512); de ese archivo acreditado se obtuvo SHA-256. Se probó aceptación con caché vacía y rechazo de un digest deliberadamente incorrecto en una copia separada. No se afirma verificación de firma PGP ni cierre de AIR-023.
+
+| Problema | Comprobación y actuación |
+|---|---|
+| Puerto 8080/5173 ocupado | Identifique el proceso; no detenga uno ajeno. La receta usa esos puertos y Vite exige 5173. |
+| El navegador no comunica con backend | Arranque ambos procesos y use127.0.0.1:5173; compruebe perfil `demo`, puerto 8080 y origen CORS exacto. |
+| No existe el JAR | Ejecute `clean verify` y compruebe su código de salida; no recupere un JAR o classpath de otra tarea. |
+| Maven offline no encuentra un plugin/dependencia | Complete primero la resolución online permitida. Una caché incompleta no demuestra un defecto del proyecto. |
+| Fallo de red/TLS o integridad | Conserve el error y compruebe acceso al repositorio oficial; no desactive TLS o checksum ni introduzca credenciales/mirrors privados como requisito. |
+| Java/Node incompatibles | Compruebe `java --version`, `node --version` y `npm.cmd --version` frente a los requisitos. |
+| Vite preview muestra UI sin API | Use `npm.cmd run dev`; preview no incluye el proxy de esta integración. |
+
+La verificación de AIR-030 separó home/configuración, distribución Wrapper, repositorio Maven, caché npm y temporales inicialmente vacíos, sin reutilizar los del workspace habitual. Sus directorios eran instrumentación propia de validación: un desarrollador no necesita copiarlos ni conocer su ubicación para seguir el quick start. No se modifican archivos de configuración global ni se necesitan secretos.
+
+La copia exportada se encontraba dentro de un directorio ignorado del workspace habitual. Oxlint heredó inicialmente esa exclusión; la verificación estableció una frontera Git vacía propia para la copia, sin commits, índice de usuario o remoto. No se cambió la configuración del linter ni se convirtió el intento inicial en satisfactorio. Un clon ordinario ya tiene su propia frontera de repositorio; ese ajuste pertenece al método de verificación, no a la receta del usuario.
+
+## Recetas históricas y auxiliares
+
+Lo que sigue conserva las comprobaciones de AIR-014/AIR-015 y post-AIR-027 con sus fechas, resultados y limitaciones originales. Las referencias a `.local/`, Surefire y propiedades de DevTools pertenecen a esas ejecuciones; no son requisitos del arranque recomendado anterior. No se transforman retrospectivamente sus fallos offline o clases ya compiladas en un bootstrap limpio.
+
 
 **Actualizada el17/11/2026 con AIR-015.** Perfil explícito, catálogo/búsqueda/comparación, proveedor DEMO único y controles HTTP verificados. La suite integral pasa238 pruebas; resultados en [VALIDATION](VALIDATION.md), política en [BASELINE](../security/BASELINE.md), uso en [DEMO_USAGE](../api/DEMO_USAGE.md) y decisión de transporte en [ADR-0005](../decisions/0005-demo-body-read-deadline.md).
 

@@ -214,3 +214,7 @@ F004/F005/F007 siguen pendientes: escenarios demo, densidad de resultados y boot
 ## Resolución de F004 mediante AIR-029 — 2/12/2026
 
 La petición posterior daa8c299 autorizó IMP-012/AIR-029. REV-POST-AIR027-20261130-F004 pasa a Resuelto al cierre: tres consultas principales y tres estados explícitos, carga sin HTTP/contexto anterior identificado, fuente central ligada al corpus, pruebas e integraciones reales y navegador. Evidencias AIR-029-EV-001–008, resultados y límites en [AIR-029-DEMO-DISCOVERY](AIR-029-DEMO-DISCOVERY.md). No se altera el informe histórico ni su propuesta original. F005 y F007 siguen pendientes; AIR-030/IMP-015 propone resolver bootstrap sin iniciarlo. AIR-023/AIR-024 permanecen Bloqueadas.
+
+## Resolución de F007 mediante AIR-030 — 6/12/2026
+
+La autorización a1b03266 permitió resolver dependencias declaradas desde sus repositorios oficiales con caches vacías propias. El4/12 clean verify, JAR y runtime demo sin classpath Surefire fueron satisfactorios, también en comprobaciones posteriores offline. REV-POST-AIR027-20261130-F007 queda resuelto para este procedimiento; su fallo offline histórico no se reescribe. Evidencia, límites y reserva del target original aceptada por el usuario en [AIR-030-BOOTSTRAP](AIR-030-BOOTSTRAP.md). No clon remoto o ejecución nuevaLinux/CI; AIR-023/AIR-024 siguen Bloqueadas.

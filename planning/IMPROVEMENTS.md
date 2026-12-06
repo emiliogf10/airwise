@@ -23,6 +23,8 @@ Ideas no aprobadas para desarrollo. No son requisitos obligatorios del MVP ni au
 
 IMP-008 está promovida a AIR-021, IMP-009 a AIR-025, IMP-010 a AIR-027 e IMP-011 a AIR-028 por peticiones expresas; IMP-012 está autorizada como AIR-029; las restantes siguen propuestas. Las descartadas conservarán motivo; no se borrará el historial para aparentar que siempre fueron parte del plan.
 
-| IMP-015 | Bootstrap reproducible desde checkout sin cachés | REV-POST-AIR027-20261130-F007; autorización propia de entorno/descargas oficiales y criterios de arranque desde fuentes, sin artefactos anteriores | Propuesta P1/M, [AIR-030](BACKLOG.md#air-030--propuesta-de-bootstrap-reproducible-de-la-demo), sin implementar |
+| IMP-015 | Bootstrap reproducible desde checkout sin cachés | REV-POST-AIR027-20261130-F007; autorización propia de entorno/descargas oficiales y criterios de arranque desde fuentes, sin artefactos anteriores | Promovida a [AIR-030](AIR-030-PLAN.md), Hecha6/12/2026, con salvedad de target aceptada y DoD verificada |
 
 Metadatos de escenarios publicados por backend: posible evolución arquitectónica explicada en [guía demo](../docs/developer-guide/DEMO_SCENARIOS.md#mantener-la-relación-entre-interfaz-y-corpus). No se promueve como obligación ni tarea de implementación: la colección pequeña y los tests actuales bastan para AIR-029.
+
+| IMP-016 | Presentación profesional del portfolio y preparación de una futura demo pública | Consolidar valor/recorrido/evidencias y puertas de seguridad tras AIR-030; necesita autorización propia, sin despliegue ni más funcionalidad implícita | Propuesta P2/S, [AIR-032](BACKLOG.md#air-032--propuesta-de-presentación-profesional-y-preparación-de-demo-pública) |

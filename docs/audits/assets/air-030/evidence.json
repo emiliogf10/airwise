@@ -1,0 +1,1582 @@
+{
+  "task": "AIR-030",
+  "date": "2026-12-04",
+  "status": "Hecha",
+  "baselineHead": "fc67ac6a89b3c85c981005bcf68de840dac188a4",
+  "initialGitClean": true,
+  "copyMethod": "Git archive HEAD + explicitly authorized SHA256 wrapper property overlay; no remote clone claim",
+  "copyFiles": 327,
+  "sourceFilesSHA256": {
+    ".gitignore": "62c8f7d4af588ab9fa716a3d5de0d07d43fe6088eac561bee89f7566bd1773f9",
+    "AGENTS.md": "3ef62e4fffa33222e0b934500184ee030d90a122c4643e9678399b16ce6a23ec",
+    "CONTRIBUTING.md": "786d61193767265f79623d749de65b2bbf920ccdb518a2985d6afaa9c9d8f337",
+    "README.md": "1163dc876e1e6cd6eb0e497d9a1264f1bd29a265b1956e480c3e5e93de02bde9",
+    "SECURITY.md": "aaf7e95f6efd95d63ee4d3e1a4fdc30f5040e61229a58b6f5cce581a9aac8c94",
+    ".codex/config.toml": "141753108f717a2351736a1254718ae4bcc658579b86af96578c46d103f2db83",
+    ".github/pull_request_template.md": "7e5d0fb5b0e2b4892fa9cce6fe3e9f423e644b548477b908a2328f33342d2b7c",
+    "backend/.gitattributes": "18be76f9008af08719be1d98d291e1286907ad6df86e7bd4e2dbed4ce0903fe8",
+    "backend/.gitignore": "9a9e0230c9cb7f94a54a5033d6b204d66287d0c97081ebe4083997670d89398a",
+    "backend/mvnw": "cae96cef89ebea3531221f4ae17c23cf8edf67d00eae8306d4186ae1bbed4d02",
+    "backend/mvnw.cmd": "46eedb8419bd14fe70d5bb2916d7b6f51806e51b39d5b76a42610384ca929c1c",
+    "backend/pom.xml": "867fff528b026da21cd6423b1fcc599fdcaee022a1801deb549e00d00f7ff5bc",
+    "frontend/.gitignore": "d50ab07e11fa4bf3b1c7c3312e1d7baeab56cca756832ccf40476823ad2a38b7",
+    "frontend/.oxlintrc.json": "3f46d4038fd69c0011da897b887d747e3d66f0bbda8b523a54891fbd473d67ef",
+    "frontend/index.html": "3d09e7367ed373c7da038ee5a71eba1355d2067b6d163a363bdade8411a6ff39",
+    "frontend/package-lock.json": "b6b50f329d3038e580566e8a63ae23036f2372da160a5167b16f438db7c4c03e",
+    "frontend/package.json": "ff135b778b0a457da5a3704bd79943dc60abc139807711b66df808ec11d48616",
+    "frontend/README.md": "3276510faf57d1529531bf521b506af9b902ae7eed25295e00f5d2ee4b60add4",
+    "frontend/tsconfig.app.json": "359610bbe362b75b5a3646752e68b0845d8f0b66dfe315e5801fa2775384eccd",
+    "frontend/tsconfig.json": "ad28d132ee48d6e23917cf5827cace785d0fc01a44ca68b0dda51cc8c3fd3f52",
+    "frontend/tsconfig.node.json": "a9e6c7f6fd3ec455a6fe1d4fbb83091e774b62fe116008ab6d8c5e1e88af4629",
+    "frontend/vite.config.ts": "ebf273c81518a4e14eaffa688cb0a5dee9d5b99962d3ef228a116cb01b01d317",
+    "planning/AIR-028-PLAN.md": "f9537c4f4ced48e4cfbbb37c40c573e9793c95bba6d01026ca9054d794e7771e",
+    "planning/AIR-029-PLAN.md": "34e1cb54ee4455bc3aced1eb4c9fac35d87205d41a28ea4cc5f9ee63f30a8757",
+    "planning/BACKLOG.md": "89760f76989a603e51334de8cb69c7a289ac84aa08e38bbde9659741782187ba",
+    "planning/CHANGELOG.md": "ee71a962ac35e1638c2a98d9a4c397d229f1ae2b8acd4b9a9941ecedb141ecda",
+    "planning/IMPROVEMENTS.md": "ecf32012d1996de1c924ac5103aa17020e910a09b9dc3734cb5319fe0dad792c",
+    "planning/ROADMAP.md": "d19bb01e5510d2a3a9aed1d51c50a406fe879c67790649d938381e09c3686b18",
+    "scripts/validate_repository.py": "04cafc8110ba5f653acc061080e64d27360912568f9854ce0cbf21a57a64e0f6",
+    "frontend/scripts/verify-demo.mjs": "40eeb9821c4fc2a5a84399d83c7e3c0e5529e292f7aa5f2aa0582b9cb37c6d07",
+    "frontend/scripts/verify-scenarios.mjs": "c9791ad5ef76011c65a62342408b2db5f83c63e2183d1eaab93795fb60cf640c",
+    "frontend/scripts/verify-ui.mjs": "3ef561b02b0a360bcea4ed56eaa82e67729a9370d5ccbbe08a19354ed2ded1f9",
+    "frontend/src/App.tsx": "5d7d4e2c89cc84d879bf0be39831dc8df3291e06443a61dae4fbd6cd02132e82",
+    "frontend/src/main.tsx": "56e701803072060c494c337bcc43518fb0e1f8207340a1b11ac69fd444d29315",
+    "frontend/src/styles.css": "9637789f77b659fd888c58fc4941df592d6acaa40e8e04e7d627f6fcb1a7ad54",
+    "frontend/src/api/client.ts": "d005a560f78720ff06f75a5faa7fdde75b6a473768dc28b1d18c623d7f3d10f6",
+    "frontend/src/api/types.ts": "501595b8c9c78ae0881a0446cb95dd26b172b4476f704073c2bad7950bb10fe8",
+    "frontend/src/components/ComparisonPanel.tsx": "f21521766c3844f1fcccf7c83ebd5f261f18c446ebaed0726d7f9178389ec037",
+    "frontend/src/components/DemoScenarios.tsx": "64144dea79f1532ed423f09a556ef17b418703280c188a287447a5e344af3f51",
+    "frontend/src/components/FlightCard.tsx": "9e301fcd99e7543d9c9e006bf38577d6dc73f32f81737b08ac2d7a041f10fd30",
+    "frontend/src/components/SearchFilters.tsx": "d9297cb3d20da32717a647483015ef741101fbeb72c28f8dda68c2afaa4ed7db",
+    "frontend/src/components/SearchForm.tsx": "7ceeea354c0c223b76e6a93d226d2602d94ae898e56b485eeaf456c6b43ea2e9",
+    "frontend/src/components/SearchResults.tsx": "8e66aad5c9e387d222859aa74d47c0506df069210a28e6e9e0cbd2be49ec1d24",
+    "frontend/src/components/StatusPanel.tsx": "4575cd300a6d06ff6126bee07c0d5f08b7b4f2f36d5e1f0c0337067605565c3b",
+    "frontend/src/lib/demoScenarios.ts": "0e49bca9ddbd97b50a62bce4cb3cd1b8cb02fa0975f824a524b0aafc23d29fc6",
+    "frontend/src/lib/format.ts": "14a2511887c40d8c1d52fe3e2f7696fc1c512e3a6157e75c3a289de5c2d5b251",
+    "frontend/src/lib/search.ts": "70830ce0d866744c916776ff0c58a8ca2d0602f31da9edc26e835da070d81353",
+    "frontend/src/test/app.test.tsx": "7124539f6c903ba57a283f39c1ce218b1f25ff0fc9209dca84bfede8e3781af4",
+    "frontend/src/test/client.test.ts": "0759f8dfefd1f24aeb2e86e92c294027ec09c6de754f314f93a15fd235b590b2",
+    "frontend/src/test/comparison-design.test.tsx": "8eba52027e5a30e7667e807b64725b7bd80b8f5df3e80d6c6c3a0b5ecc4f8ca0",
+    "frontend/src/test/comparison.test.tsx": "0a9fde1b78d7ee3c025cb34db0fe17346fbec5cba62b1e577e9b5282931b644c",
+    "frontend/src/test/demo-scenarios.test.tsx": "ae8a70cb0a590db948b57d1b2b8b1a5c904cb03b8b443b766717c86600850e17",
+    "frontend/src/test/dynamic-text.test.tsx": "e68a1c976fb2993e31c003e3bc0f844672537e36f695e191a1fddaf55774152d",
+    "frontend/src/test/fixtures.ts": "60448120e9eab9717edcb3c804ba197d342d13bc4fbb82bdf89304d5437d08f3",
+    "frontend/src/test/homepage.test.tsx": "2fdc044628654c8d833f92030a1cd6d234f2f322a03a3da99dadf08d48756f11",
+    "frontend/src/test/local.integration.test.tsx": "8b6eb75fe6d95a74e220128dcdc521396c7219b619e5fce10b1844effaf8d588",
+    "frontend/src/test/results-design.test.tsx": "cf5b82cdcf40de69a498601da16c4c2912027010d5e28679b39672012db209f8",
+    "frontend/src/test/setup.ts": "c8f24025247fe635cef04c8ef32e2f49966836dcc7294bdba8bb687e0e9d3b88",
+    "docs/api/API_DESIGN.md": "c29471fdc7dec5f00e40ee80365abd7c032e517c37111c8494a1610599b64d10",
+    "docs/api/demo-comparison.json": "9b467440131ba2d43806c1926e1155498e7c4172d5f5e8e641958c2e0b87f36b",
+    "docs/api/demo-search.json": "cc3a3b884a2f6f542f2fde8f53caaa3efe22f1aefc5a61d90aaa7e6bde91cd8c",
+    "docs/api/demo-subtotal-comparison.json": "13bcdbd615cfc553f953a32af63bfd468bb2278a2313cd93d9155b6334fc5208",
+    "docs/api/DEMO_USAGE.md": "0210cfe3e6573cdd6152ff05e20f9c5e010cc86bdc77bc7c1c0306310792c29d",
+    "docs/api/EXAMPLES.md": "e9c8cfb9b37840770faf24109b201d4922d7960d5f13fdb4b1fad2a48f631aa9",
+    "docs/api/PROVIDER_ASSESSMENT.md": "bd77d4ed0accdba45efc8ee51f232e797880fc0f74998193f84e3505b318dd26",
+    "docs/api/PROVIDER_POLICY.md": "78451a11cd4f2dfee0f5d39bc192fa407aede857208486c72bf37b9a009aaa3e",
+    "docs/architecture/DESIGN_SYSTEM.md": "edc3545779cff0e3fe41b9fcf7ab6cc60a74632b6fcaf168ee93792258e72a3b",
+    "docs/architecture/DOMAIN_MODEL.md": "1f1638996f8f69dc07479a5cf2277008eaebde5d5796cc1d056d38d7908b5da0",
+    "docs/architecture/MODULES.md": "9dcf12e34911821c357d17fe48d5557c8cc755a59b8ef9c96cbb53d5778eeb25",
+    "docs/architecture/NORMALIZED_CONTRACTS.md": "18d3105234672d9a430440480bf049320440938b570169bfbb78abd0b6c4f5c7",
+    "docs/architecture/OVERVIEW.md": "d92f50161ef232d850ba4df9b23451e03ec3014bdad811d0270f2b348dbe5265",
+    "docs/architecture/PERSISTENCE_STRATEGY.md": "c6b08b7311dcebbfe0555681f49493bb6e8009d65c4404cd5f52c0534a14b358",
+    "docs/architecture/PROVIDERS.md": "370fbf7ea1f29eb09b40c77c7222030b53b810efae66f54639d9e2ed4d888bc2",
+    "docs/architecture/PROVIDER_ADMISSION.md": "fffd5202613fd954c9509d6f53f396394390182e8d9adcb3a69e9420607679cf",
+    "docs/architecture/PROVIDER_EVIDENCE.md": "cb8896ca0a66cae71002bcc886e41412f88b66d2e4cc7cd0d947b90efda8a3a0",
+    "docs/architecture/TRAVEL_COST_ENGINE.md": "8b353835bff87f550f2cb0661cc8469fcb13fb3ed1a4171e20cbe5d257159d2a",
+    "docs/audits/AIR-023-PRODUCT-AUDIT.md": "a100fb4f96fb1fada46c19c3a874551ae76bd0612bc43f67e0e267f02aecef85",
+    "docs/audits/AIR-028-COMPARISON.md": "68efb5f78e583e10919f16f5c2144cd96e54e4b3e56537e4c32ff004bf200d31",
+    "docs/audits/AIR-029-DEMO-DISCOVERY.md": "5bf2e31aded08ee06ecd82cf1ea36cde30253e33cc16c179830c17a51512f050",
+    "docs/audits/POST-AIR-027-REVIEW.md": "dec28a95cc6c4d4da6789c2a7277fa54c712215a2854e789b3722ce4534f80b4",
+    "docs/decisions/0001-preserve-generated-backend.md": "5d96a75b13f668ca9b57756f3a93aa571a5c4390572bf547a0c9642d4a22c87f",
+    "docs/decisions/0002-modular-monolith.md": "7b9fe7b761bf15c7cd024270e6dc2168d5e404a3f1c31416c7a6e05620d60f44",
+    "docs/decisions/0003-provider-boundaries.md": "fda1d75aae1a80aca9e1594a82ead78d6019cd0b876a4aebd4319e4adf9da33b",
+    "docs/decisions/0004-demo-mvp-and-persistence.md": "304d74bae6bbd6348eff474c1f1ab78231a0414c41462542599a89112f4598ec",
+    "docs/decisions/0005-demo-body-read-deadline.md": "a9b8f724c39c331803b7446cf50a5db26a0dddd53e62a2fdd4896608c05038aa",
+    "docs/decisions/0006-demo-frontend.md": "e33941afb50e8fdae339a84b168c858f6a13f647f56ab330caa900ffeb2c45f7",
+    "docs/decisions/0007-real-provider-admission.md": "3a4fca1eb70f248ab54f02f6edac511fb775fefb51e463c454b04805c94eb50d",
+    "docs/decisions/0008-synthetic-admission-ledger.md": "06539d6fd48ca8b405c4e5489aef93615fae6744180397e14633d85a480b8fd0",
+    "docs/decisions/0009-progressive-persistence.md": "b25b34d0804822977cdc4d37561e56fdabc78f836f74fea01d2e660b39bc59e1",
+    "docs/decisions/README.md": "5efd61e4d41be1bbed98156e6ecd96d8156f2c10585981780a52ff0e06bac5c4",
+    "docs/developer-guide/BROWSER_REVIEW.md": "9204310f61b8be54c6883cc439d08b99e316dbdcbe5076c9f329b6b0af13696e",
+    "docs/developer-guide/CI.md": "f1a0f6ad2a8287040d6b427ca97157934ba8177d5e96ba3ab6001b7e6c0a88dc",
+    "docs/developer-guide/CODEX_SETUP.md": "e6abc1de47971f38a5df9e745fc7a3e6fb626cdc0d4aedef5e3a137ec167b157",
+    "docs/developer-guide/DEMO_RUNTIME.md": "9feb5dbdf2393ed1d8c60cf7fd298379dfb459aed4fa84a7cc588f3d171d8125",
+    "docs/developer-guide/DEMO_SCENARIOS.md": "034919e7e67c469019ccf351631e03ae6e7bc82f7b470f667df9d14f22676522",
+    "docs/developer-guide/FRONTEND.md": "9594a3ed94749b434d2a1a2943c22fa4f442a65af652c6cdeedd9a9155be7457",
+    "docs/developer-guide/README.md": "aa70430a791f13732994e6d02265bde62b662cbabfbbc6a89fc766a72a213dd3",
+    "docs/developer-guide/REVIEW_PROTOCOL.md": "97ed089395f8f5226ccc6429d5bdadf3c70eef6fb872fb108f25210116f41c4d",
+    "docs/developer-guide/TECHNOLOGY_INVENTORY.md": "75e89b648747e25661f7031861dd5182a4d585f01f17895b2173a64a18a8e666",
+    "docs/developer-guide/TESTING_STRATEGY.md": "539a95e68ba4c99992957849f9d4a791bfe3ac111c81216a33da6823a5a984af",
+    "docs/developer-guide/VALIDATION.md": "24f779a7055381782dd1684dcf5b5582990258088b71dfa5442c9258d9cffafe",
+    "docs/security/BASELINE.md": "a4482b04b0726d0b71a8a81a19012c7877c4a5835dee26b1dc36e95a228380a6",
+    "docs/user-manual/README.md": "58f815901f5f2d1cbc20dac485fe91a8b5ec3bd9be76b04798fd3aafb22267f4",
+    "docs/audits/assets/asset-aliases.json": "3077597670e38313dca1737863b44aeec7908fad33c8358a5768abf4481e738e",
+    "docs/audits/assets/air-023/comparison-1440.png": "ccafd81e9419b7f7aaec7b1b9f2622ce76f390fd8aa4358f5f011758b02fd04e",
+    "docs/audits/assets/air-023/comparison-375.png": "ec1fa9ba2116e8a25bb75012420b00d6c0fdd9398364a012e36545ef2034f46f",
+    "docs/audits/assets/air-023/failure-detail-2026-11-24.png": "3a9b2d613c77a92082fa32d79a3f9d99b872ad0efc0545e12a989fecbcb3899b",
+    "docs/audits/assets/air-023/home-375.png": "4ae366db7e17b4c928ae5a8dbec5195ef19d499de23b32128f3cd08e49362c9b",
+    "docs/audits/assets/air-023/results-768.png": "0bec44627af7140ff889fd4f99e9d44e1c6aa516630d8d8f30315e8d2168decf",
+    "docs/audits/assets/air-026/comparison-1440.png": "332b7a121bf65f60fa679901c6dc105249e07943210fe9d2f2aa4e2a54dd036d",
+    "docs/audits/assets/air-026/comparison-375.png": "ca804f8e36b3b6dd60a19df271430d4f3373e4f82694d5752eeb7eae1509df8b",
+    "docs/audits/assets/air-026/form-top-1440.png": "e790da60637a9f1763a84e01d9fef225072f47c3de80133c3db022d99f351f8f",
+    "docs/audits/assets/air-026/form-top-375.png": "261ba5a7ed20aac3c7171f3934861de874a08b73ca728fbc8ebeadbf27f12b04",
+    "docs/audits/assets/air-026/keyboard-focus.png": "9733514655825b9d03fcaecc381875b9649d12a4f812022bf623b961baed0dc2",
+    "docs/audits/assets/air-026/primary-1440.png": "0ef4fae61b90daef86309de853a780f7b976d86b309aa5a137a87e71e717862a",
+    "docs/audits/assets/air-026/primary-375.png": "a55990d0e08615685bf11fc57a31fda456f954d9fbdc11f7e25dd2ca3e1df36a",
+    "docs/audits/assets/air-026/results-1440.png": "5a8ade3838405300e4045bdce325e85777b53d3c8a5326a14abebd6054abd15d",
+    "docs/audits/assets/air-026/results-375.png": "ded8071ae3ff6a496f00d9b1cf13873de84af5571a8169e43c224da9a6689f04",
+    "docs/audits/assets/air-027/baseline-results-1440.png": "8815e8b09f4edd9ff293f37e5db8423b31d367a5e3e82718ca8301d9be8a298b",
+    "docs/audits/assets/air-027/baseline-results-375.png": "3ed3db1eaefde3d03f18418e6e1baa316ed557ff42a8b90af36401cda3c19354",
+    "docs/audits/assets/air-027/baseline-results-768.png": "fb9adb68809952447f350df79abcd0d89556d264132680b76b0f81b11df827bc",
+    "docs/audits/assets/air-028/evidence.json": "e986d2dd434a7ff6df2acc0c03bc34e0ba4eb930931e598578f125aa21868301",
+    "docs/audits/assets/air-029/evidence.json": "70474ada063460f628fd7e213d71a75c780f8ef2374f9f61c38556ea676d68d4",
+    "docs/audits/assets/post-air-027/2026-11-30/after-error-375.png": "92ddb993ef4ee2945cddf04d81a1057004733ab163e4b985d6825947e9582bc3",
+    "docs/audits/assets/post-air-027/2026-11-30/comparison-ground-1440.png": "6fb4ba624cb98104a9e627e660a2bdf74c8d592d895724aa78b91a8d7997291a",
+    "docs/audits/assets/post-air-027/2026-11-30/comparison-ground-375.png": "b6a7e80c64816d3ebeedef22b560c34e1a85b7b2f6fc61037fe8089e21a8eb86",
+    "docs/audits/assets/post-air-027/2026-11-30/comparison-ground-form-375.png": "172fe40d60b107ec6cbc158cea49662adfaa3f45f8dd691cf767bd66cb860597",
+    "docs/audits/assets/post-air-027/2026-11-30/comparison-ground-missing-375.png": "a7b0f033399ecf4333e883730c83a061563ee0cf6f53922eebfd6f3e5b963022",
+    "docs/audits/assets/post-air-027/2026-11-30/evidence.json": "b4a15b51caa78d24864596c9f8c2fc34e24be141b5a373001de2104f90c51b01",
+    "docs/audits/assets/air-029/after-final/discovery-1440.png": "25b4ec8aa146ed568986f83659a837ce15d0f3d20814368c9a95d6644ea45d58",
+    "docs/audits/assets/air-029/after-final/discovery-375.png": "c5a96ad61f6cca8e1550b032b55b041b1192ca37ef9705ca6f461e86fd5b1118",
+    "docs/audits/assets/air-029/after-final/empty-results-375.png": "117a7741c81b1ea5bba622c7567de919764a047b401bdb14ac522692b31d31f3",
+    "docs/audits/assets/air-029/after-final/failure-results-375.png": "c31c9d17088c21b0258d30869d4106e2f735b20e364bb3061ca120016c3a962c",
+    "docs/audits/assets/air-029/after-final/first-result-375.png": "2a8826ca3e3f8946abb1da0ca910e3bcdfed9773d992a64a5759fa5c7a4ad625",
+    "docs/audits/assets/air-029/after-final/ground-comparison-1440.png": "8fc12602d5a1874fc5e1da20d94c8e4b15f596d84195705eef90955280144ea3",
+    "docs/audits/assets/air-029/after-final/home-1440.png": "c82c4456c25732df8e48f2c6890a067a1ffc8965e01bcd9dd94cf682fcf84cff",
+    "docs/audits/assets/air-029/after-final/home-375.png": "c4bf5d585008bc6baa278663f3cafb6a8db1f0bc8b23a7576e07601114a893d0",
+    "docs/audits/assets/air-029/after-final/invalid-form-375.png": "385cd4dc34eaaed2250ea67685051206ab3f4bffb4b1ebd81d0f6dc10654b5e3",
+    "docs/audits/assets/air-029/after-final/keyboard-discovery-375.png": "6bf8c6a8a8db77cedb966872467c403f599cad8ad3d778f746ddc180199cc3e7",
+    "docs/audits/assets/air-029/after-final/partial-results-375.png": "517e02b0e42e2238438123fb2bc596b30de1e44fec40d3e5439ecc49c0c81048",
+    "docs/audits/assets/air-029/after-final/prepared-form-375.png": "fa3fb901a46c9875756f6180ef3974c5519b817648b7406648fe5acd5f01da7f",
+    "docs/audits/assets/air-029/after-final/price-comparison-1440.png": "17d0f77e5c68423e9e14adb66d763dbae7686cde1ef87523e56ff1fc46283040",
+    "docs/audits/assets/air-029/after-final/variety-results-1440.png": "e1388b12de665fa75a12d7844fa827824a4ff3c4463e173753fdf4dc50655f51",
+    "docs/audits/assets/air-029/after-final/variety-results-375.png": "caf66e7ea3575bb43cdb0d46340143759f97a290044bca5317b29aa3fec45ff4",
+    "docs/audits/assets/air-029/before/home-1440.png": "a693d309be133e97e527ce351ee04466e90d9ceceb32af60e9c9f7658d828f64",
+    "docs/audits/assets/air-029/followup/invalid-return-375.png": "9212d806940fa0ecd02dfb9311b3834242eef30f5a0c2989f2e7f942a9705242",
+    "docs/audits/assets/air-029/followup/variety-card-375.png": "ef13338109a4abcfb060c9cdb30892020a2cd175d00c794f6181317cdf72a569",
+    "docs/audits/assets/air-029/keyboard/keyboard-loaded-375.png": "908b68a827286a3a80822968b05cb4ea288f7cf8dd17e33d97fd055c86abc14a",
+    "docs/audits/assets/air-028/after/after-comparison-1440.png": "fe0b80556c08f4166bf6688a3e992ce3baa0290eebb59876b3766b4a683b8036",
+    "docs/audits/assets/air-028/after/after-comparison-375.png": "5845039f69236887bc246488fb4113fbd814f3a2151ade903b4727ce0dd8df43",
+    "docs/audits/assets/air-028/after/after-empty-375.png": "b2ffb9e1ed37621df1358bf9a7ac2b2979a77d26b74d8c04118c977f98f318a7",
+    "docs/audits/assets/air-028/after/after-error-375.png": "777aa02cfbacab72ea8808d4b74f4519d6fc337a467fd7bdac58f9a3057b5e34",
+    "docs/audits/assets/air-028/after/comparison-2-1440.png": "c326e98fd3038ca6ad735f11c521fc91823ca0cc46a78f21f70ba5072c50e545",
+    "docs/audits/assets/air-028/after/comparison-2-375.png": "d67b73738144e6e128fa7e2f4cd258f6eee54fb71853431b7c3a6d4f88ac889b",
+    "docs/audits/assets/air-028/after/comparison-2-768.png": "b8c6221a73caa3f0e599a7788b80e4308974e46a33e0f9eae60142d399b2cea3",
+    "docs/audits/assets/air-028/after/comparison-3-1440.png": "6e7f7359bdd209976625646b33c68f53c7cae6264fe493940e22c12006c97702",
+    "docs/audits/assets/air-028/after/comparison-3-375.png": "995f04b273fde0dd000d78f9c2c10b3b884ec866b3203e7328a58e2ca598bd04",
+    "docs/audits/assets/air-028/after/comparison-4-1440.png": "5d1af46fd62f30b948992537a239f41d447431f27634368a079bd62062d0cb32",
+    "docs/audits/assets/air-028/after/comparison-4-375.png": "f1cc3c4244ba559e43b3bb8d55b08ee25edf4906ce459eae98110aaf1949e296",
+    "docs/audits/assets/air-028/after/comparison-connections-375.png": "54378236e3911926ac993602e32592f7d89024523d59a985fca8bcde8c36f838",
+    "docs/audits/assets/air-028/after/comparison-flight_duration-1440.png": "85557d8246a85a712c1ff06161b7dc34ad63af5c2db50950db49a71da142ccef",
+    "docs/audits/assets/air-028/after/comparison-ground-1440.png": "dc79b67d778cf26a37e40854444525c640b39f75a4422ca84cae51ef6baecff2",
+    "docs/audits/assets/air-028/after/comparison-ground-375.png": "bf91a6a69294f789ccf0261741f85ba59a5806cef1cc52546b38860a354c031e",
+    "docs/audits/assets/air-028/after/comparison-ground-form-375.png": "ff5e96b05b23cb415e7d8d2b84f9c69b6560fd467e900b0828f056847851b6d8",
+    "docs/audits/assets/air-028/after/comparison-ground-missing-375.png": "06ceac70f1670bed422b13ad4638f467dbd380fa870c36a6cbff58583bf47611",
+    "docs/audits/assets/air-028/after/comparison-incompatible-1440.png": "4af0db01b9cfee54a936f05f2c70d3fcfc9e34b4a5f81c7e3581a644fbb3820e",
+    "docs/audits/assets/air-028/after/comparison-incompatible-375.png": "824146f07bd720d1f7a8ea13c3cf99c11405ff743f40d53a5a77a4d974c6517b",
+    "docs/audits/assets/air-028/after/comparison-incompatible-second-1440.png": "289d6e21f0e49206c4ee7c2443df34e7bc996c42ef2df82693f2182556c1f74e",
+    "docs/audits/assets/air-028/after/comparison-incompatible-second-375.png": "9a3b86aec22950a07afcb482e7452a8fc40048fca0a351242f694c0ad9286df2",
+    "docs/audits/assets/air-028/after/comparison-tie-375.png": "14d81ce7c148fa223bf3b66d3621f0464e89ca5077f0a70faba18de67c31b782",
+    "docs/audits/assets/air-028/after/comparison-validation-375.png": "6485020cc835b93dfb8fb9d39bab38aa8dad4fb9388ff2c90409d60d5035aa95",
+    "docs/audits/assets/air-028/after/comparison-validation-fixed-375.png": "cb2012b48e9344fd5c94630fc2f8adb4a3dfa78156f1de192f6630d7cdf0ce20",
+    "docs/audits/assets/air-028/before/comparison-2-1440.png": "a59f237fb033426a2a2d84ac1fdc8e418a8b925d2b10453d3bd1c665694699ab",
+    "docs/audits/assets/air-028/before/comparison-2-375.png": "9123b2969b557ea6a72e8cb31291dec941b5c487ddadf4ecdd5987f314107235",
+    "docs/audits/assets/air-028/before/comparison-2-768.png": "d0662888a240b096276270e831ffd25f8013c3ce5d59dee24e5bab5bc650f4da",
+    "docs/audits/assets/air-028/before/comparison-4-1440.png": "b95792f4dbb291103a55437d59bfadd8f9627d3415781bba6fdaf3626e90479b",
+    "docs/audits/assets/air-028/before/comparison-4-375.png": "2eaab2742170a268e269e87801a0ad7c9cad3e329aeef62b8a1f686e0ee8b7df",
+    "docs/audits/assets/air-028/supplement/comparison-ground-values-1440.png": "389d55528f301b18712bfc8d3d82edb8631e6d52c41334402afcd8c54621c114",
+    "docs/audits/assets/air-028/supplement/comparison-ground-values-375.png": "781a09b6947db85257e03a34d4a53ad5c3096e78a0609d80a9eb356efbf96146",
+    "docs/audits/assets/air-028/supplement/selection-2-1440.png": "1643e10ca346e950eafcf389b076e3914f6066fee85b64c7ba612177ca9b33ac",
+    "docs/audits/assets/air-028/supplement/selection-2-375.png": "05ccf1a0b5cdb02ec7490a186314012bbb5d4a639b20a58ab5c6d188f70d19c0",
+    "docs/audits/assets/air-028/supplement/selection-4-1440.png": "ee4d1ed760b5f1ffa6006da8e7bffdaf53abe2b9e2ecb5b93a90ff50d5774900",
+    "docs/audits/assets/air-028/supplement/selection-4-375.png": "1a40069084296491f7edb1181c34a506e33d936262333bf66909cadc3e2c3f2a",
+    "docs/audits/assets/air-028/supplement/selection-4-bottom-375.png": "c19e34e6d2bd43e7820efa27edc016302d613d80cac8f743012c9f2ec5e84da6",
+    "docs/audits/assets/air-027/verified/after-comparison-1440.png": "b1a63616cb12485c1db91bfd79b292098a82e64a0efbe5b9f4162b297e243934",
+    "docs/audits/assets/air-027/verified/after-comparison-375.png": "8e5fde53814524542ed9c0f1633a74b28a01d1fece86279883ecfb5fdc2522bc",
+    "docs/audits/assets/air-027/verified/after-details-375.png": "753fe07da98ace75d6835c65ceb291c01e94c5852e076a00c66a4a3a14c4911b",
+    "docs/audits/assets/air-027/verified/after-empty-375.png": "9942debcf3399babd50a49f348f27a7d88c547b94feae61c1743ec43cd433c44",
+    "docs/audits/assets/air-027/verified/after-error-375.png": "89e61f58226bd389421a39f0540779f218f3f864a36db2c7a202f3465bd0ea37",
+    "docs/audits/assets/air-027/verified/after-filters-closed-375.png": "47cd4ffeb0206b5471e01a3d39443c6833dba41e18b746cda1b33da72429d7c1",
+    "docs/audits/assets/air-027/verified/after-filters-open-375.png": "ce55be7eca136ef3cd05a528ec80a1b2ff7ce481ef52b4e6edc5f1cfae1b323f",
+    "docs/audits/assets/air-027/verified/after-home-1440.png": "7fcf857c38c95e602c6908b2e01de3a8bb74e3292b178950262e7bff6c8e0599",
+    "docs/audits/assets/air-027/verified/after-home-375.png": "c28b01c374199840f1e5557c587d389ca0a18581627979034a1031f666a9d676",
+    "docs/audits/assets/air-027/verified/after-oneway-1440.png": "6946878685f588a2409e1936b261e428d228a2e47211216791a3b490101ee211",
+    "docs/audits/assets/air-027/verified/after-partial-375.png": "bc57b9cadac09b62156fa08977acb46707c8f03dc977f3ef6548cb08f1999222",
+    "docs/audits/assets/air-027/verified/after-results-1440.png": "75e95dd48a10ac1b49b1e756e109337ec12e6b1607602af72a88b5053c2de097",
+    "docs/audits/assets/air-027/verified/after-results-375.png": "7b57bd0542f98ea4ad0f2555f466368b38d22af1510a457fd5d9e1fd81207ad7",
+    "docs/audits/assets/air-027/verified/after-results-768.png": "b3c87336e549ac77f39bc35d673b8bfa67658b38ab1553824aa31fcfeb158ad0",
+    "docs/audits/assets/air-027/verified/after-roundtrip-selected-375.png": "95a6e8fba38e9ef43f6e74c3790369407c18b5582d6b6bfb8d314bc589df4cdb",
+    "docs/audits/assets/air-027/verified/after-unknown-price-375.png": "f89d7c55cb646a0cc694c07c959dde5a1373c6c75c7c24c9cb152ca047d73a99",
+    "docs/audits/assets/air-027/verified/after-zero-price-375.png": "add2b05c62fbb38d9597904fc52215ff1c5d200931f69c19dd3b8ae6d294ad61",
+    "backend/src/test/java/com/airwise/backend/BackendApplicationTests.java": "ea518ebd64545d6805eb19158ccbb2cc9d10e5f98026c29e9f050725938caef6",
+    "backend/src/test/java/com/airwise/backend/http/AdmissionLimiterTests.java": "a32f407f62a9c051624d58849129c6e4f1dfa0cad3a93f012bc541870c9cf978",
+    "backend/src/test/java/com/airwise/backend/http/BoundaryCorsTests.java": "c2c597bb5078304a1c773981a622c8fd2953158261df616b1cff86f32cbc464a",
+    "backend/src/test/java/com/airwise/backend/http/ComparisonErrorPathTests.java": "92ca521b62c48731268b7911786f731ecfd99cd997212204ce4abcbc0e0fa792",
+    "backend/src/test/java/com/airwise/backend/http/ComparisonHttpSecurityTests.java": "349df52c93abb427ed3a36389d9b502c5cbbc4f2a24b7f77c75aa09ac9aa487e",
+    "backend/src/test/java/com/airwise/backend/http/DemoBodyDeadlineTests.java": "9aa5c5476bcedf53d881eb65292fa9dba23e0c8a690b1a865047fa9cf9883de6",
+    "backend/src/test/java/com/airwise/backend/http/DemoHttpSecurityTests.java": "ef6c6322316e09538a0723e678a2a579f1019cdeb9b88ccd41eb7384888777e8",
+    "backend/src/test/java/com/airwise/backend/http/DemoTransportTests.java": "32003102ea92e983d7870afaaee7b529769465e6c18d3f71090efe9797567501",
+    "backend/src/test/java/com/airwise/backend/flightsearch/api/FlightSearchHttpTests.java": "cf9c31e7d79a75a4be9f72392b4aecfb07364e0ac94492268432ce4540ed8eb6",
+    "backend/src/test/java/com/airwise/backend/flightsearch/api/SearchValidationHttpTests.java": "fb48812007f312043a17e1171f2439f2149c3486d6d33e5ea025ccc8ff30a83c",
+    "backend/src/test/java/com/airwise/backend/flightsearch/application/DemoSearchServiceTests.java": "2267d5d28276fc6e72ac39ba612e79dbab6fa2fec7f5543f9023dd8dff5be4f6",
+    "backend/src/test/java/com/airwise/backend/flightsearch/application/ProviderCapabilitiesTests.java": "2e33387c76d79b9c74ac1a445541b93d2d52ec04db38ca6be805fa8a89284585",
+    "backend/src/test/java/com/airwise/backend/flightsearch/application/ProviderContractTests.java": "9b9aad4dce62fed041d0babc0a146ffe2ef24696bb0e97205318a8860980c3bc",
+    "backend/src/test/java/com/airwise/backend/flightsearch/domain/DomainContractTests.java": "affa97559db54fe1e0c2370d7c67d6855e969d1a863f830a160ab0bb52de237c",
+    "backend/src/test/java/com/airwise/backend/flightprovider/admission/AdmissionFailureTests.java": "8bdb7dc39131c8c9e285589e57cc941da17a2fb0c4d91a80d8187915fa0fd345",
+    "backend/src/test/java/com/airwise/backend/flightprovider/admission/AdmissionIsolationTests.java": "1c1d8fe56fe0185d9a399d93c3cf4fbaa6d39e4b75a575bbc72efa26d9f84e96",
+    "backend/src/test/java/com/airwise/backend/flightprovider/admission/AdmissionTests.java": "ff24b9e8c270ccf892033747db41a678bed8a159c842f39f1e98d5b31677c0ea",
+    "backend/src/test/java/com/airwise/backend/flightprovider/admission/FlowEstimatorTests.java": "5cfb4805af3b105fb43b42d00b64956037e1b9e31c57eae94784ae16a5fde5fd",
+    "backend/src/test/java/com/airwise/backend/flightprovider/demo/DemoCorpusValidationTests.java": "8725cb715fb074f3da5709f9b4296d16548e2210638e65b8ce539672dfe71f62",
+    "backend/src/test/java/com/airwise/backend/flightprovider/demo/DemoFlightProviderTests.java": "4021a7c09af047301bc7c6fd6c311afb7c0369395fc5736d17a6884c86bee30f",
+    "backend/src/test/java/com/airwise/backend/flightprovider/demo/DemoIsolationTests.java": "1021ad0a8fcae05eb255c2977d6ef2d1b2258c44d47b61c08b040103b887e500",
+    "backend/src/test/java/com/airwise/backend/flightcomparison/api/ComparisonProjectionTests.java": "a9bd134a47346baf6b638919c0e69b80e0e028dc79a0d405871c8cfbaddf8a15",
+    "backend/src/test/java/com/airwise/backend/flightcomparison/api/ComparisonRequestReaderTests.java": "8c3967a538b5ba7c1dab5f7cefa9658f61e1dd4e6fa21d9f201435a033ed24e8",
+    "backend/src/test/java/com/airwise/backend/flightcomparison/application/ComparisonEngineTests.java": "66e4126ce09bcbbd28721cbb35542103c1d7edea8e0462bf538e1fc8d5473239",
+    "backend/src/test/java/com/airwise/backend/flightcomparison/application/ComparisonTestData.java": "fa900c7e9cd8320a25ca0f4b2f3ebd675150a3e74d8f0e5f8e9f46c7e8f85a74",
+    "backend/src/test/java/com/airwise/backend/flightcomparison/application/DemoComparisonServiceTests.java": "6b469626e8a46234fcf227bceb071eadaa44dc7e689b84f62baddb73a2707c2c",
+    "backend/src/test/java/com/airwise/backend/config/demo/DemoRuntimeStartupTests.java": "36dbf84777fbe81e317e885bb71923a13d769f3b122a561f7e477a6fa09b1560",
+    "backend/src/test/java/com/airwise/backend/config/demo/DemoStartupGuardTests.java": "0d71ee6dd7d76d65dd1035df3966ecf0ce0b4094529f46798bba48b1fa7deaf2",
+    "backend/src/test/java/com/airwise/backend/airport/api/AirportHttpTests.java": "d0dc11e177892b21c70583d63a66ff8e5ca71f8974880f3d46b8177dfd2804f7",
+    "backend/src/main/resources/application-demo.properties": "cc9213e9b5d3f23a0e81b57a00bc0af4bda88aa2a1d4cc4e33ec3636d85c5875",
+    "backend/src/main/resources/application.properties": "01c234e5da41f73936e043030d8608f53b47ec50d52f905d1821fdc84c7cecca",
+    "backend/src/main/resources/demo/demo-v1.properties": "a6e684ed3852511fca6c1f6d16c791f47c29f0c53ce5cd1481126df4417349be",
+    "backend/src/main/java/com/airwise/backend/BackendApplication.java": "ad318bd97625ce7e9944c0925424c4a2b12f3da92e10ae94fdf92ecf4183eca7",
+    "backend/src/main/java/com/airwise/backend/api/NormalizedViews.java": "0443c27ce4d1df93afe9548ea991183e3776018a6128bfdc2b6e9ba50a4cf3a2",
+    "backend/src/main/java/com/airwise/backend/api/RequestValues.java": "c82931fb9dfa32d6fa2ff7cc8edb3bb8a39cedf44ed8725787648d6313da072a",
+    "backend/src/main/java/com/airwise/backend/http/AdmissionLimiter.java": "ca5e64c30fa4e9c416d7012dc1a6ba579507644773459c69cf04dafca58357bb",
+    "backend/src/main/java/com/airwise/backend/http/ApiError.java": "d5b63b0a6741c80f49e1ea3d27bc0413ad0a4edab9850419c8fc9056da29cac1",
+    "backend/src/main/java/com/airwise/backend/http/ApiErrorController.java": "0ca65a47dfa8b0340aa8e832e1399d6b2aa5141c09bc400c9cf3220604e812ec",
+    "backend/src/main/java/com/airwise/backend/http/ApiException.java": "36e27513ce46a7182f88407441ba87c2ec5e4ed075160cf4ee7be6bb3d98f9f0",
+    "backend/src/main/java/com/airwise/backend/http/ApiExceptionHandler.java": "c21875946c6560662fde67401f68c2146df2fdba2a58e9af9faf67cc6f815bf6",
+    "backend/src/main/java/com/airwise/backend/http/BodyReadDeadline.java": "ac569cddcd5d07c2cb3fe8a838bbd39da95c2ca1cca711f949876b25509f5967",
+    "backend/src/main/java/com/airwise/backend/http/BodyReadValve.java": "fe0361b4e5435f8d765373e6fe2f155ac277f60a794feaa8b26ae5dae614784f",
+    "backend/src/main/java/com/airwise/backend/http/BoundaryFilter.java": "edaeb41ce6f9550984905ffd2f0dc119092e4908af13f4a16fcee111f273bf67",
+    "backend/src/main/java/com/airwise/backend/http/DemoCors.java": "465b88cfa75473885f880cfce20ab9344b30ec3ffa44ceb1c02681a941012075",
+    "backend/src/main/java/com/airwise/backend/http/DemoDeadlineProtocol.java": "5cb4c5e255e853954ede4e9e8c8fbd1942b531895965f288ac59488e2ab9d766",
+    "backend/src/main/java/com/airwise/backend/http/DemoHttpConfiguration.java": "14ed9f1674d4a0c980ec40791cd6563c4d15615e635dce24d52785f82c3beb7a",
+    "backend/src/main/java/com/airwise/backend/http/ErrorWriter.java": "1a9a76d0944d5baeb928f5e43ef17a4f8f416c47c2550a076f845debd57308f3",
+    "backend/src/main/java/com/airwise/backend/http/FieldError.java": "f0600e995b0d3a1e5c9b3659c5d1c0da6e5787d14ddd188067be687d6c5dfb1b",
+    "backend/src/main/java/com/airwise/backend/http/ProviderIssueView.java": "35fb2a387507622bb94b794c7927ec454a556550f170fdfe90e9995ae386448a",
+    "backend/src/main/java/com/airwise/backend/http/ProviderSummary.java": "cf0c11c185920ddd600ad632aef24fa8ff3dc3385f2ac6f30a93b059daeb3ca4",
+    "backend/src/main/java/com/airwise/backend/http/PublicRouteGate.java": "a44dc71b18580b689f1010e98ec2e88acb5357878cc7e303d9e2f0a25f2893a9",
+    "backend/src/main/java/com/airwise/backend/http/RepresentationFilter.java": "d0f33831dd39048f58fc526f684351ac369044ff4dfc4766ff9201a6ab84491b",
+    "backend/src/main/java/com/airwise/backend/http/RequestContext.java": "226e343fdebe1de17a2d8b3c0de75f2726ebc1075a9bc684deab225c4604b964",
+    "backend/src/main/java/com/airwise/backend/http/ResponseHeaders.java": "ed91ac81836719441e8fc31d6e235b2601ee98575330fa29427b209667ac7949",
+    "backend/src/main/java/com/airwise/backend/http/RoutePolicy.java": "7a8d02ad9685511cb6cb314cc5e33a6a7a2885128ed006cfbfe2a677b9ee4ef3",
+    "backend/src/main/java/com/airwise/backend/flightsearch/api/DemoSearchConfiguration.java": "9215e619fc9b67b0bf0b62ddaa0b9b0c6c654a22b659b1fa9de5834f096ab27d",
+    "backend/src/main/java/com/airwise/backend/flightsearch/api/FlightSearchController.java": "34fe4e6704da870caebc1bafb1a6f007ab048f0ef5925bd57914c46783ed4150",
+    "backend/src/main/java/com/airwise/backend/flightsearch/api/SearchRequestReader.java": "20d4f5b884d73c199d5fa62dc5dc283fe388f0dcee5a530f58f078995923dd0a",
+    "backend/src/main/java/com/airwise/backend/flightsearch/application/CurrencyDefinition.java": "093385c9b2d65ed1c7e452444e96ba0d4842038c3ef9fdb02d1211f42940ce0c",
+    "backend/src/main/java/com/airwise/backend/flightsearch/application/DatasetDescriptor.java": "e16b9327f198be72d74a14a6b99c03416150253ccefa6b4140b2ea22ef14a525",
+    "backend/src/main/java/com/airwise/backend/flightsearch/application/DemoCatalog.java": "ff597773f110e3b3c7e7897930ed1c6c75fc853cfc8c712e2f379004c4cc08b9",
+    "backend/src/main/java/com/airwise/backend/flightsearch/application/DemoSearchService.java": "b6c75e5e3d44769f59b9df90d730c5ce9a677d7c78aa55f07c4b94ded094317e",
+    "backend/src/main/java/com/airwise/backend/flightsearch/application/FlightProvider.java": "211ada65d19f9067fd201c3f75ff9a786fb51222354143775496910ada6b143f",
+    "backend/src/main/java/com/airwise/backend/flightsearch/application/ProviderCapabilities.java": "e9972c262c44d326e5ebd9d3a0359bf30a58a700b3bc44d4a3bf376b166a0218",
+    "backend/src/main/java/com/airwise/backend/flightsearch/application/ProviderExecutionContext.java": "127fdf2f30600ba71fae2b2719fce9b480dd7219ac7fc71520cba59b0d208fcb",
+    "backend/src/main/java/com/airwise/backend/flightsearch/application/ProviderIssue.java": "f25000c3ef97a3ae2ea8af8c82b3193bf607f335a0dd0979e49951c7d854737a",
+    "backend/src/main/java/com/airwise/backend/flightsearch/application/ProviderResult.java": "d510ba024626c6fe12336e7608c28b860cbd08d35a6941a0952306ad2cebe796",
+    "backend/src/main/java/com/airwise/backend/flightsearch/application/ProviderSearchRequest.java": "1258060ad328431797243be40cc565881d0f6e3c186455b627dd4d424d6b7b5e",
+    "backend/src/main/java/com/airwise/backend/flightsearch/application/SearchView.java": "c2d2b759ac05da7bea138e3ca1ea6d1b312216744a2d6d318d9ee88f7eecc15f",
+    "backend/src/main/java/com/airwise/backend/flightsearch/application/StableIdentity.java": "aab0b07fd4402f7ab614daddfb322b319931967c72fa475d3955dc1b98e54f89",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/AdditionalCost.java": "6339c1753c9bac32d3adc110523e107735fd6f8ff44e507ad616c74340fddf51",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/Airline.java": "383ab0e4f1f328879a51520e7bac5cc978497127e1d0307c81e8ff7535ef71c9",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/BaggageAllowance.java": "fce9ab8ddf2b423526f29b329bb81d7b43207339aaaa90881847fb1bf5118445",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/BaggageInformation.java": "71332ad51d5badd21a1d6a01c9843f19b3d4ea314d757ba33938c15b62718d89",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/Connection.java": "4b45314f0c28d349310dbd8a4d849aa1ef78802b7c7819542679ac4c8c1aa67c",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/DataIssue.java": "246491b449dc4d5352bccc3b31eec66023c5e09d7804d9e9d3440db8d82ba79e",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/DomainChecks.java": "f2d24ce8c9c61b8dbf2ab8e903ab8641bf4b342250dad581895f8266936fde2f",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/FlightItinerary.java": "5dffa8def833a64b030a3a49acca090942e9bad3b198701e8fee14e5c7a23cff",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/FlightJourney.java": "a39280d3b7439a896a7cb469c44fe8757637b7951db373f99ed289c18a7191c5",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/FlightOffer.java": "3170da38dfe7754cf5ebaff696e72b8a6e08de57e38bbd928264cb37abf2ce5d",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/FlightSearchRequest.java": "2f39079576ccc5b4887c12d9a4eba84f4587986c54661555088afbe8b8cf11f3",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/FlightSegment.java": "4ba093d940b27c9058ec500f17efe10cab86bda282210fdd62d62ddaa79ef3a7",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/FlightTime.java": "38d823aa8f8725b722f573b29c60d0a0a4f90841117f442e2cb4e6c9dfea467b",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/FlightTypes.java": "c57eb8341a3537c999bc10c463caf8d39e85b1723faaa1b0b8ae0a5a382afbce",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/Money.java": "69b904dcb95be05353ed88d1d18309a306ea84cbe1e68935e804b38aa49a3e33",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/PriceInformation.java": "5ddd8f7dc62822e4547d0d672493495480f6d8a684621ca0b766bd9e8073c538",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/PriceObservation.java": "d51fcaa790ab49aa0f6a16cc8cf89dc303860d6ff79225836e8d9eacad01b4eb",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/PriceScope.java": "151b9b3761e02826c0672890010a3b08d611a8618027ec4cef5082b90009afec",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/Seller.java": "8f67d3b21f13f9ef185486167d4777f03734c7b3c36da62a5fef30e9b9ab5b45",
+    "backend/src/main/java/com/airwise/backend/flightsearch/domain/Travellers.java": "33d2966b3b45d87e2e1d840105d55064d4d17d5990a68136a6772bb520dec292",
+    "backend/src/main/java/com/airwise/backend/flightprovider/admission/AdmissionLedger.java": "c38970a291e8aac8c9b76c1f5030268d80e291013a1fe813f89e07dbf3bb8f31",
+    "backend/src/main/java/com/airwise/backend/flightprovider/admission/AdmissionModel.java": "b6d474300d7d622098bd9bad8ea1a3ba634dd48b6f0b448ecd21105e20526e37",
+    "backend/src/main/java/com/airwise/backend/flightprovider/admission/AdmissionService.java": "59483e1a52d9df359cc350e439120bf56964981927fc331dd1c6d09573419791",
+    "backend/src/main/java/com/airwise/backend/flightprovider/admission/FlowEstimator.java": "79de81ec98eac4cc3d565597c5fc0a14ae09865b707817f1c730a012fc7da40a",
+    "backend/src/main/java/com/airwise/backend/flightprovider/admission/InMemoryAdmissionLedger.java": "24d9448de386628820c5c0d3829aaf2ae4b9329d8d1e2bb47cc2e2b6180170ff",
+    "backend/src/main/java/com/airwise/backend/flightprovider/demo/DemoCorpus.java": "85db9ba7b154b18269515090aa12ba8c90e3f5421c61736c76eec4f086c4b368",
+    "backend/src/main/java/com/airwise/backend/flightprovider/demo/DemoFlightProvider.java": "eb59181009790f12321b75490b9bf0cb11a68b428cbbda0666d73b259c2997b8",
+    "backend/src/main/java/com/airwise/backend/flightcomparison/api/ComparisonController.java": "071e68ecd8bddb4ae2e8d46ace04ec8890395ab65c54049e2a04a0919a73d55d",
+    "backend/src/main/java/com/airwise/backend/flightcomparison/api/ComparisonRequestReader.java": "c0137a523ff4630adbe6286eb6a5904684bfd94d33444b5fd60d129b0413883b",
+    "backend/src/main/java/com/airwise/backend/flightcomparison/api/ComparisonViews.java": "a90549b8c8187eb831a477ad7440a353c613409944f00bc46e0f0bfd65e12ff0",
+    "backend/src/main/java/com/airwise/backend/flightcomparison/api/DemoComparisonConfiguration.java": "b57c405c65f1ef39a083026bc83f3dd0b2e17334f3b600846d690227b87d59c5",
+    "backend/src/main/java/com/airwise/backend/flightcomparison/application/ComparisonEngine.java": "dbb28a4f95bd02fd11adad14dcf05176e2022592f2279ee4cba54619859d9cf5",
+    "backend/src/main/java/com/airwise/backend/flightcomparison/application/DemoComparisonService.java": "8775d5e755284a50ea3b7357d26e3a96436bbd4bfd0813fead605d670c45c341",
+    "backend/src/main/java/com/airwise/backend/flightcomparison/domain/ComparisonRequest.java": "a7cc0468626c44beb12ca870741e18a90268518b9bde120ee13dc1fcffd49ac2",
+    "backend/src/main/java/com/airwise/backend/flightcomparison/domain/ComparisonResult.java": "343f6f7b03d243a172976b86657b4183cabb488ad8516f21e6deb4d194270c99",
+    "backend/src/main/java/com/airwise/backend/flightcomparison/domain/ComparisonTypes.java": "58285cb1d18c31883c8794e6ac0113b8342f40b09e7c76c0955127d32b99b76e",
+    "backend/src/main/java/com/airwise/backend/flightcomparison/domain/GroundTransportEstimate.java": "86f96e009b34f49ee61fe133ba2fa2f7bf8b1552df66355bb3c9264f512139c6",
+    "backend/src/main/java/com/airwise/backend/config/demo/DemoRuntimeConfiguration.java": "688923814c0b876bcf5e771dda9ee98b457a42b4a94b85770bd09882ea7eaad0",
+    "backend/src/main/java/com/airwise/backend/config/demo/DemoStartupGuard.java": "96759afdbf73dbb1a16539e7e90609677e6ea815a233c212334584bbdc9aec8d",
+    "backend/src/main/java/com/airwise/backend/airport/api/AirportController.java": "ac5c3404ec712ff7e388fd627ab1e108654e785a2f6cdeac0662831f198c6aee",
+    "backend/src/main/java/com/airwise/backend/airport/domain/Airport.java": "f85be7453e48d5286b37fb7b52033e9e028fafed029b57f5e0d4cb050a6cc325",
+    "backend/.mvn/wrapper/maven-wrapper.properties": "03e1f35df3e20ff2341e05980c8258a4ce94923884822fc2bab922060989862c",
+    ".github/ISSUE_TEMPLATE/bug_report.md": "86373cc955ab30dd145844c2170bb4f1df09e2decf1380388bdcd84c4b67b1e6",
+    ".github/ISSUE_TEMPLATE/feature_request.md": "5950cdf7a3b0c95d1ab6e65e61757de05c7cb3762ebb17500ffe61370d7bbfe8",
+    ".github/workflows/ci.yml": "4c248438d608e9654c85a4e28a8f64c9ff7244222f19bc715c3e81502a876b4c",
+    ".codex/agents/backend.toml": "0c8fd95becf1004f382ccf62ea871cb03a6f41ba695ae747710d2757ab9b1b51",
+    ".codex/agents/database.toml": "08dc96e70253961d9c0f55778ca048b342ab5ac15e10477c693b55a2024ec991",
+    ".codex/agents/devops.toml": "b34338c32af83b714dc6688dd8806274c9f3f6ce33c22307862289f15127b0db",
+    ".codex/agents/documentation.toml": "a4bb44e54d724b162ab8d4b0a1fc0236fda5453666733d90c9134caabe6313e2",
+    ".codex/agents/frontend.toml": "cc38111e636647a9e00be3b3477428e91713299050a3a7db85d3cccddf6f43b0",
+    ".codex/agents/security-qa.toml": "b327f4ddf0aedf4fa54ae55b3971059057bc682fd09322c1a90e09c9b4230c21",
+    ".agents/skills/api-integration/SKILL.md": "15454e2fbb247670c13de9ed75891b9f0fc9d725e3a9124efaeb94a98676e894",
+    ".agents/skills/database-migrations/SKILL.md": "e830d70cadd676ba19483e45d1c0d45fca9909da4742ee8faa4d5f779d9d6893",
+    ".agents/skills/documentation-sync/SKILL.md": "fead8b527d6936b2197a23e8db492c28230af64345990de9af8bbb9bceaaf08a",
+    ".agents/skills/task-planning/SKILL.md": "32fc451040eb07095949fec1712722cbe470ffed054b544ee61bf323fe6194d1",
+    ".agents/skills/testing-and-review/SKILL.md": "cdaf69a3745255b674ac84a867cd724cf24791f92799e811d8d40b7b0d41593a"
+  },
+  "overlay": [
+    "backend/.mvn/wrapper/maven-wrapper.properties"
+  ],
+  "initialAbsent": [
+    ".git",
+    ".local",
+    "backend/target",
+    "frontend/dist",
+    "frontend/node_modules"
+  ],
+  "initialCacheFiles": {
+    "repository": 0,
+    "wrapper": 0,
+    "npm-cache": 0
+  },
+  "gitBoundary": {
+    "reason": "Fresh local Git metadata prevents inherited parent ignore of .local; no source changes or remote clone claim",
+    "configSHA256": "05becdb83bb897f6103c8d91439e2e9092144edf5b3955a746fce4975c12bfdc",
+    "headSHA256": "e46d05aaf612a3dd67aa973f78e27121db0c6e06e59046bf71eef2314cfd22f2",
+    "noIndexNoCommitNoRemote": true,
+    "gitGlobalSystemConfig": "disabled in child",
+    "template": "empty owned directory"
+  },
+  "tools": {
+    "java": "Temurin21.0.12+8-LTS",
+    "javaRequired": "21",
+    "mavenWrapper": "3.3.4 only-script",
+    "maven": "3.10.0",
+    "node": "24.21.0",
+    "npm": "11.7.0",
+    "git": "2.52.0.windows.1",
+    "powershell": "5.1.26100.10068",
+    "platform": "Windows only, executed",
+    "python": "Optional documentation/evidence tooling; not app prerequisite",
+    "browser": "agent-browser0.39.1 / HeadlessChrome155 reduced UA"
+  },
+  "distributionProof": {
+    "officialSources": [
+      {
+        "url": "https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.10.0/apache-maven-3.10.0-bin.zip.sha256",
+        "http": 404,
+        "seconds": 0.478
+      },
+      {
+        "url": "https://archive.apache.org/dist/maven/maven-3/3.10.0/binaries/apache-maven-3.10.0-bin.zip.sha512",
+        "finalUrl": "https://archive.apache.org/dist/maven/maven-3/3.10.0/binaries/apache-maven-3.10.0-bin.zip.sha512",
+        "http": 200,
+        "seconds": 0.423,
+        "bytes": 128,
+        "dateUtc": "2026-12-04T19:15:25.932407+00:00"
+      },
+      {
+        "url": "https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.10.0/apache-maven-3.10.0-bin.zip",
+        "finalUrl": "https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.10.0/apache-maven-3.10.0-bin.zip",
+        "http": 200,
+        "seconds": 0.283,
+        "bytes": 10102082,
+        "dateUtc": "2026-12-04T19:15:26.216436+00:00"
+      }
+    ],
+    "verification": "PASS",
+    "publishedAlgorithm": "sha512",
+    "publishedDigest": "22d31676d5b92ed53308c19ecded3245d0efd0cddfec51ec7bab62f4f13ad70ddddceff8e62940e0e8e2421f3cde8106737f4becec0aa034ffeff2a754e88337",
+    "sha256": "1f6d9909266510f039f59aa0e13dcd2c66da85f043e56276e41f2918f8bddaff",
+    "sha512": "22d31676d5b92ed53308c19ecded3245d0efd0cddfec51ec7bab62f4f13ad70ddddceff8e62940e0e8e2421f3cde8106737f4becec0aa034ffeff2a754e88337",
+    "provenance": "Official HTTPS publisher/repository checksum and configured exact ZIP verified; no PGP signature verification claimed",
+    "isolatedResearchDownloadNotWrapperCache": true
+  },
+  "commands": [
+    {
+      "mode": "maven-version",
+      "label": "version",
+      "dateUtc": "2026-12-04T19:20:48.719316+00:00",
+      "command": [
+        "[workspace]\\.local\\air030\\copy\\backend\\mvnw.cmd",
+        "--version"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192048719316Z-maven-version-version.ps1"
+      ],
+      "cwd": ".local/air030/copy/backend",
+      "exit": 0,
+      "seconds": 9.98,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 14844,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192048719316Z-maven-version-version.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192048719316Z-maven-version-version.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "maven-version",
+      "label": "version",
+      "dateUtc": "2026-12-04T19:22:42.936324+00:00",
+      "command": [
+        "[workspace]\\.local\\air030\\negative-copy\\backend\\mvnw.cmd",
+        "--version"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192242936324Z-maven-version-version.ps1"
+      ],
+      "cwd": ".local/air030/negative-copy/backend",
+      "exit": 1,
+      "seconds": 6.12,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 18820,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192242936324Z-maven-version-version.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192242936324Z-maven-version-version.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/negative-isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/negative-isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/negative-isolated/npm-cache",
+        "npmUserConfig": ".local/air030/negative-isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/negative-isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "frontend-install",
+      "label": "ci",
+      "dateUtc": "2026-12-04T19:22:48.663609+00:00",
+      "command": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "ci",
+        "--no-audit",
+        "--no-fund"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192248663609Z-frontend-install-ci.ps1"
+      ],
+      "cwd": ".local/air030/copy/frontend",
+      "exit": 0,
+      "seconds": 11.36,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 7936,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192248663609Z-frontend-install-ci.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192248663609Z-frontend-install-ci.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "frontend-install",
+      "label": "dependency-tree",
+      "dateUtc": "2026-12-04T19:23:00.038393+00:00",
+      "command": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "ls",
+        "--depth=0"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192300038393Z-frontend-install-dependency-tree.ps1"
+      ],
+      "cwd": ".local/air030/copy/frontend",
+      "exit": 0,
+      "seconds": 3.319,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 16416,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192300038393Z-frontend-install-dependency-tree.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192300038393Z-frontend-install-dependency-tree.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "backend-online",
+      "label": "clean-verify",
+      "dateUtc": "2026-12-04T19:22:46.371262+00:00",
+      "command": [
+        "[workspace]\\.local\\air030\\copy\\backend\\mvnw.cmd",
+        "--batch-mode",
+        "--no-transfer-progress",
+        "--settings",
+        "[workspace]\\.local\\air030\\isolated\\settings.xml",
+        "--global-settings",
+        "[workspace]\\.local\\air030\\isolated\\global-settings.xml",
+        "-Dmaven.repo.local=[workspace]/.local/air030/isolated/repository",
+        "-Dlogging.level.org.springframework.boot.security.autoconfigure.UserDetailsServiceAutoConfiguration=ERROR",
+        "clean",
+        "verify"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192246371262Z-backend-online-clean-verify.ps1"
+      ],
+      "cwd": ".local/air030/copy/backend",
+      "exit": 0,
+      "seconds": 71.973,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 12484,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192246371262Z-backend-online-clean-verify.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192246371262Z-backend-online-clean-verify.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "frontend-checks",
+      "label": "typecheck",
+      "dateUtc": "2026-12-04T19:24:16.203446+00:00",
+      "command": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "run",
+        "typecheck"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192416203446Z-frontend-checks-typecheck.ps1"
+      ],
+      "cwd": ".local/air030/copy/frontend",
+      "exit": 0,
+      "seconds": 3.161,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 23972,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192416203446Z-frontend-checks-typecheck.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192416203446Z-frontend-checks-typecheck.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "frontend-checks",
+      "label": "lint",
+      "dateUtc": "2026-12-04T19:24:19.376859+00:00",
+      "command": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "run",
+        "lint"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192419376859Z-frontend-checks-lint.ps1"
+      ],
+      "cwd": ".local/air030/copy/frontend",
+      "exit": 1,
+      "seconds": 15.106,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 22856,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192419376859Z-frontend-checks-lint.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192419376859Z-frontend-checks-lint.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "frontend-checks",
+      "label": "typecheck",
+      "dateUtc": "2026-12-04T19:27:10.389930+00:00",
+      "command": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "run",
+        "typecheck"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192710389930Z-frontend-checks-typecheck.ps1"
+      ],
+      "cwd": ".local/air030/copy/frontend",
+      "exit": 0,
+      "seconds": 2.35,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 22812,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192710389930Z-frontend-checks-typecheck.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192710389930Z-frontend-checks-typecheck.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "frontend-checks",
+      "label": "lint",
+      "dateUtc": "2026-12-04T19:27:12.749584+00:00",
+      "command": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "run",
+        "lint"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192712749584Z-frontend-checks-lint.ps1"
+      ],
+      "cwd": ".local/air030/copy/frontend",
+      "exit": 0,
+      "seconds": 1.916,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 25340,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192712749584Z-frontend-checks-lint.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192712749584Z-frontend-checks-lint.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "frontend-checks",
+      "label": "test",
+      "dateUtc": "2026-12-04T19:27:14.670796+00:00",
+      "command": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "test",
+        "--",
+        "--reporter=dot"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192714670796Z-frontend-checks-test.ps1"
+      ],
+      "cwd": ".local/air030/copy/frontend",
+      "exit": 0,
+      "seconds": 28.178,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 1224,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192714670796Z-frontend-checks-test.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192714670796Z-frontend-checks-test.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "frontend-checks",
+      "label": "build",
+      "dateUtc": "2026-12-04T19:27:42.855692+00:00",
+      "command": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "run",
+        "build"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192742855692Z-frontend-checks-build.ps1"
+      ],
+      "cwd": ".local/air030/copy/frontend",
+      "exit": 0,
+      "seconds": 5.425,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 10000,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192742855692Z-frontend-checks-build.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192742855692Z-frontend-checks-build.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "backend-offline",
+      "label": "clean-verify",
+      "dateUtc": "2026-12-04T19:27:20.783923+00:00",
+      "command": [
+        "[workspace]\\.local\\air030\\copy\\backend\\mvnw.cmd",
+        "--batch-mode",
+        "--no-transfer-progress",
+        "--settings",
+        "[workspace]\\.local\\air030\\isolated\\settings.xml",
+        "--global-settings",
+        "[workspace]\\.local\\air030\\isolated\\global-settings.xml",
+        "-Dmaven.repo.local=[workspace]/.local/air030/isolated/repository",
+        "-Dlogging.level.org.springframework.boot.security.autoconfigure.UserDetailsServiceAutoConfiguration=ERROR",
+        "--offline",
+        "clean",
+        "verify"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192720783923Z-backend-offline-clean-verify.ps1"
+      ],
+      "cwd": ".local/air030/copy/backend",
+      "exit": 0,
+      "seconds": 57.163,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 12196,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192720783923Z-backend-offline-clean-verify.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192720783923Z-backend-offline-clean-verify.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "backend-literal",
+      "label": "clean-verify-literal",
+      "dateUtc": "2026-12-04T19:28:43.626189+00:00",
+      "command": [
+        "[workspace]\\.local\\air030\\copy\\backend\\mvnw.cmd",
+        "--batch-mode",
+        "--no-transfer-progress",
+        "-Dlogging.level.org.springframework.boot.security.autoconfigure.UserDetailsServiceAutoConfiguration=ERROR",
+        "clean",
+        "verify"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T192843626189Z-backend-literal-clean-verify-literal.ps1"
+      ],
+      "cwd": ".local/air030/copy/backend",
+      "exit": 0,
+      "seconds": 52.057,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 24504,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T192843626189Z-backend-literal-clean-verify-literal.stdout.log",
+      "stderr": ".local/air030/devops/20261204T192843626189Z-backend-literal-clean-verify-literal.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    },
+    {
+      "mode": "frontend-offline-build",
+      "label": "build-offline",
+      "dateUtc": "2026-12-04T19:34:03.783949+00:00",
+      "command": [
+        "C:\\Program Files\\nodejs\\npm.cmd",
+        "run",
+        "build"
+      ],
+      "launcher": [
+        "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "-NoProfile",
+        "-NonInteractive",
+        "-File",
+        "[workspace]\\.local\\air030\\devops\\20261204T193403783949Z-frontend-offline-build-build-offline.ps1"
+      ],
+      "cwd": ".local/air030/copy/frontend",
+      "exit": 0,
+      "seconds": 9.442,
+      "timedOut": false,
+      "timeoutSeconds": 300,
+      "ownPid": 24296,
+      "timeoutCleanupExit": null,
+      "stdout": ".local/air030/devops/20261204T193403783949Z-frontend-offline-build-build-offline.stdout.log",
+      "stderr": ".local/air030/devops/20261204T193403783949Z-frontend-offline-build-build-offline.stderr.log",
+      "isolation": {
+        "environmentInherited": false,
+        "mavenWrapperHome": ".local/air030/isolated/wrapper",
+        "mavenUserHomeJvm": ".local/air030/isolated/home",
+        "mavenRcDisabled": true,
+        "npmCache": ".local/air030/isolated/npm-cache",
+        "npmUserConfig": ".local/air030/isolated/npm-user.npmrc",
+        "npmGlobalConfig": ".local/air030/isolated/npm-global.npmrc",
+        "networkIsolation": "Configuration/cache isolation only; no OS firewall claim"
+      }
+    }
+  ],
+  "wrapperNegative": {
+    "result": "PASS expected rejection",
+    "nativeExit": 1,
+    "shaMismatchMessageObserved": true,
+    "installedMavenExecutables": 0,
+    "separateInitiallyEmptyDistributionCache": true
+  },
+  "backend": [
+    {
+      "mode": "backend-online",
+      "exit": 0,
+      "seconds": 71.973,
+      "tests": {
+        "run": 280,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "compiledMain": 79,
+      "compiledTest": 29
+    },
+    {
+      "mode": "backend-offline",
+      "exit": 0,
+      "seconds": 57.163,
+      "tests": {
+        "run": 280,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "compiledMain": 79,
+      "compiledTest": 29
+    },
+    {
+      "mode": "backend-literal",
+      "exit": 0,
+      "seconds": 52.057,
+      "tests": {
+        "run": 280,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "compiledMain": 79,
+      "compiledTest": 29
+    }
+  ],
+  "jar": {
+    "jar": "backend-0.0.1-SNAPSHOT.jar",
+    "bytes": 60299811,
+    "sha256": "df4b1785d1ca1021f07da4e202da4712453fd83e6d37c2e9d881bedc973a981a",
+    "bootLibraries": 87,
+    "devtools": [],
+    "testClasses": [],
+    "manifest": "Manifest-Version: 1.0\r\nCreated-By: Maven JAR Plugin 3.5.1\r\nJava-Version: 21\r\nBuild-Jdk-Spec: 21\r\nImplementation-Title: \r\nImplementation-Version: 0.0.1-SNAPSHOT\r\nMain-Class: org.springframework.boot.loader.launch.JarLauncher\r\nStart-Class: com.airwise.backend.BackendApplication\r\nSpring-Boot-Version: 4.1.2\r\nSpring-Boot-Classes: BOOT-INF/classes/\r\nSpring-Boot-Lib: BOOT-INF/lib/\r\nSpring-Boot-Classpath-Index: BOOT-INF/classpath.idx\r\nSpring-Boot-Layers-Index: BOOT-INF/layers.idx\r\n\r\n"
+  },
+  "frontend": {
+    "ciExit": 0,
+    "installedPackages": 100,
+    "lockEntries": 170,
+    "packageLockChanged": false,
+    "dependencyTreeExit": 0,
+    "typecheckExit": 0,
+    "lintExit": 0,
+    "lintFiles": 29,
+    "passed": 113,
+    "failed": 0,
+    "skipped": 1,
+    "buildExit": 0,
+    "offlineBuildExit": 0
+  },
+  "runtime": [
+    {
+      "phase": "online",
+      "dateUtc": "2026-12-04T19:34:48.497697+00:00",
+      "source": "Controlled export HEAD+wrapper overlay+empty Git boundary; no remote clone",
+      "result": "PASS",
+      "jarCommand": [
+        "java",
+        "-jar",
+        "backend/target/backend-0.0.1-SNAPSHOT.jar",
+        "--spring.profiles.active=demo",
+        "--server.address=127.0.0.1",
+        "--server.port=8080",
+        "--airwise.demo.cors.allowed-origins=http://127.0.0.1:5173"
+      ],
+      "viteCommand": [
+        "npm.cmd",
+        "run",
+        "dev"
+      ],
+      "jarSHA256": "df4b1785d1ca1021f07da4e202da4712453fd83e6d37c2e9d881bedc973a981a",
+      "integrations": [
+        {
+          "command": [
+            "node",
+            "scripts/verify-demo.mjs"
+          ],
+          "cwd": "copy/frontend",
+          "exit": 0,
+          "seconds": 2.252
+        },
+        {
+          "command": [
+            "node",
+            "scripts/verify-ui.mjs"
+          ],
+          "cwd": "copy/frontend",
+          "exit": 0,
+          "seconds": 11.116
+        },
+        {
+          "command": [
+            "node",
+            "scripts/verify-scenarios.mjs"
+          ],
+          "cwd": "copy/frontend",
+          "exit": 0,
+          "seconds": 2.056
+        }
+      ],
+      "ownedPids": [
+        22876,
+        19680
+      ],
+      "ownedProcessesStopped": true,
+      "portsReleased": true,
+      "offlineMeaning": "npm config offline; packaged local JAR and loopback; no OS network blockade or external-traffic capture claim"
+    },
+    {
+      "phase": "offline",
+      "dateUtc": "2026-12-04T19:35:57.028239+00:00",
+      "source": "Controlled export HEAD+wrapper overlay+empty Git boundary; no remote clone",
+      "result": "PASS",
+      "jarCommand": [
+        "java",
+        "-jar",
+        "backend/target/backend-0.0.1-SNAPSHOT.jar",
+        "--spring.profiles.active=demo",
+        "--server.address=127.0.0.1",
+        "--server.port=8080",
+        "--airwise.demo.cors.allowed-origins=http://127.0.0.1:5173"
+      ],
+      "viteCommand": [
+        "npm.cmd",
+        "run",
+        "dev"
+      ],
+      "jarSHA256": "df4b1785d1ca1021f07da4e202da4712453fd83e6d37c2e9d881bedc973a981a",
+      "integrations": [
+        {
+          "command": [
+            "node",
+            "scripts/verify-demo.mjs"
+          ],
+          "cwd": "copy/frontend",
+          "exit": 0,
+          "seconds": 2.324
+        },
+        {
+          "command": [
+            "node",
+            "scripts/verify-ui.mjs"
+          ],
+          "cwd": "copy/frontend",
+          "exit": 0,
+          "seconds": 6.172
+        },
+        {
+          "command": [
+            "node",
+            "scripts/verify-scenarios.mjs"
+          ],
+          "cwd": "copy/frontend",
+          "exit": 0,
+          "seconds": 0.902
+        }
+      ],
+      "ownedPids": [
+        25156,
+        12592
+      ],
+      "ownedProcessesStopped": true,
+      "portsReleased": true,
+      "offlineMeaning": "npm config offline; packaged local JAR and loopback; no OS network blockade or external-traffic capture claim"
+    }
+  ],
+  "scenarioHttp": {
+    "result": "PASS",
+    "requests": 10,
+    "verified": [
+      {
+        "id": "first-flight",
+        "query": {
+          "tripType": "ONE_WAY",
+          "origins": [
+            "OPO"
+          ],
+          "destination": "MAD",
+          "outboundDate": "2027-02-10",
+          "returnDate": null,
+          "travellers": {
+            "adults": 1
+          },
+          "cabin": "ECONOMY"
+        },
+        "http": 200,
+        "status": "COMPLETE",
+        "offers": 1,
+        "observations": 0,
+        "currencies": [
+          "EUR"
+        ],
+        "providerResults": [
+          {
+            "origin": "OPO",
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      {
+        "id": "airports-and-ground",
+        "query": {
+          "tripType": "ROUND_TRIP",
+          "origins": [
+            "OPO",
+            "SCQ"
+          ],
+          "destination": "MAD",
+          "outboundDate": "2027-02-10",
+          "returnDate": "2027-02-17",
+          "travellers": {
+            "adults": 1
+          },
+          "cabin": "ECONOMY"
+        },
+        "http": 200,
+        "status": "COMPLETE",
+        "offers": 2,
+        "observations": 1,
+        "currencies": [
+          "EUR"
+        ],
+        "providerResults": [
+          {
+            "origin": "OPO",
+            "status": "COMPLETE"
+          },
+          {
+            "origin": "SCQ",
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      {
+        "id": "prices-and-connections",
+        "query": {
+          "tripType": "ONE_WAY",
+          "origins": [
+            "OPO"
+          ],
+          "destination": "MAD",
+          "outboundDate": "2027-02-12",
+          "returnDate": null,
+          "travellers": {
+            "adults": 1
+          },
+          "cabin": "ECONOMY"
+        },
+        "http": 200,
+        "status": "COMPLETE",
+        "offers": 8,
+        "observations": 0,
+        "currencies": [
+          "EUR",
+          "UNKNOWN",
+          "USD"
+        ],
+        "providerResults": [
+          {
+            "origin": "OPO",
+            "status": "COMPLETE"
+          }
+        ]
+      },
+      {
+        "id": "partial",
+        "query": {
+          "tripType": "ROUND_TRIP",
+          "origins": [
+            "OPO",
+            "SCQ"
+          ],
+          "destination": "MAD",
+          "outboundDate": "2027-02-11",
+          "returnDate": "2027-02-18",
+          "travellers": {
+            "adults": 1
+          },
+          "cabin": "ECONOMY"
+        },
+        "http": 200,
+        "status": "PARTIAL",
+        "offers": 1,
+        "observations": 0,
+        "currencies": [
+          "EUR"
+        ],
+        "providerResults": [
+          {
+            "origin": "OPO",
+            "status": "COMPLETE"
+          },
+          {
+            "origin": "SCQ",
+            "status": "FAILED"
+          }
+        ]
+      },
+      {
+        "id": "empty",
+        "query": {
+          "tripType": "ONE_WAY",
+          "origins": [
+            "OPO"
+          ],
+          "destination": "MAD",
+          "outboundDate": "2027-02-14",
+          "returnDate": null,
+          "travellers": {
+            "adults": 1
+          },
+          "cabin": "ECONOMY"
+        },
+        "http": 200,
+        "status": "COMPLETE",
+        "offers": 0,
+        "observations": 0,
+        "currencies": [],
+        "providerResults": [
+          {
+            "origin": "OPO",
+            "status": "EMPTY"
+          }
+        ]
+      },
+      {
+        "id": "failure",
+        "query": {
+          "tripType": "ONE_WAY",
+          "origins": [
+            "OPO"
+          ],
+          "destination": "MAD",
+          "outboundDate": "2027-02-13",
+          "returnDate": null,
+          "travellers": {
+            "adults": 1
+          },
+          "cabin": "ECONOMY"
+        },
+        "http": 503,
+        "code": "PROVIDERS_FAILED"
+      }
+    ],
+    "comparison": {
+      "flightPriceWinnerOrigin": "OPO",
+      "subtotalWinnerOrigin": "SCQ",
+      "illustrativeEstimates": [
+        "40.00",
+        "0.00"
+      ],
+      "subtotals": [
+        "140.00",
+        "110.00"
+      ],
+      "requiredReturnWithoutEstimate": "UNKNOWN/no recommendation"
+    },
+    "limitations": "Local cached demo runtime only; no provider, browser or clean bootstrap claim."
+  },
+  "browser": {
+    "cliCommands": 43,
+    "cliFailures": 0,
+    "snapshots": [
+      {
+        "artifact": "docs/audits/assets/air-030/clean-copy-home-1440.png",
+        "sha256": "c82c4456c25732df8e48f2c6890a067a1ffc8965e01bcd9dd94cf682fcf84cff",
+        "obtainedAtUtc": "2026-12-04T19:34:32.713839+00:00",
+        "sourceRevision": "fc67ac6a89b3c85c981005bcf68de840dac188a4 + wrapper SHA256 overlay + empty local Git boundary",
+        "context": {
+          "url": "http://127.0.0.1:5173/",
+          "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1440,
+            "height": 844
+          },
+          "dpr": 1,
+          "zoom": 1,
+          "overflow": false,
+          "query": {
+            "tripType": "ONE_WAY",
+            "origins": [],
+            "destination": "",
+            "outboundDate": ""
+          },
+          "selected": [],
+          "details": [
+            {
+              "id": "demo-scenarios",
+              "summary": "Explora Airwise · 3 escenarios demo",
+              "open": false
+            },
+            {
+              "id": "",
+              "summary": "",
+              "open": false
+            },
+            {
+              "id": "demo-scenario-states",
+              "summary": "",
+              "open": false
+            }
+          ],
+          "estimates": [],
+          "text": "Saltar al contenido\n↗\nairwise\n.\nBuscar\nResultados\nComparar\n●\nModo demo\n\nVUELA CON CRITERIO\n\nMás alternativas.\nMejores decisiones.\n\nCompara aeropuertos de salida y entiende cada opción antes de decidir.\n\nDemo con datos sintéticos.\nSin reservas ni disponibilidad real. Precios y tiempos simulados, evaluados con el reloj fijo del dataset, no con la fecha actual.\n\n01 / BUSCA TU VIAJE\n\nTu viaje, con más perspectiva.\n1 adulto · Turista\n\nCalendario simulado: 01/01/2027 — 31/12/2027. Solo los escenarios con datos devolverán alternativas.\n\nExplora Airwise · 3 escenarios demo\nCriterios de búsqueda\nTipo de viaje\nSolo ida\nIda y vuelta\nAeropuertos de origen (obligatorio)\n\nCompara entre 1 y 3 aeropuertos concretos. No se amplían ciudades automáticamente.\n\nBCN\nBarcelona\nMAD\nMadrid\nOPO\nPorto\nSCQ\nSantiago de Compostela\nAeropuerto de destino (obligatorio)\nElige un destino\nBCN · Barcelona\nMAD · Madrid\nOPO · Porto\nSCQ · Santiago de Compostela\nFecha de ida (obligatorio)\nBuscar vuelos\n↗\nCargar ejemplo demo\nSin reservas. Sin disponibilidad real.\n\n02 / ENTIENDE CADA OPCIÓN\n\nResultados de tu búsqueda\n↗\nEl viaje empieza con una buena comparación.\n\nElige tus aeropuertos y fechas o carga el ejemplo demo. Aquí encontrarás itinerarios y condiciones para decidir con contexto.\n\n03 / DECIDE CON CONTEXTO\n\nCompara tus alternativas\nDe 2 a 4 ofertas\n\nBusca vuelos y selecciona al menos dos itinerarios para comparar precios, duración, conexiones o componentes conocidos con estimaciones.\n\nairwise\n.\n\nComparar mejor empieza por saber qué conocemos.\n\nDemo de portfolio · Sin compra, reserva ni datos en tiempo real."
+        }
+      },
+      {
+        "artifact": "docs/audits/assets/air-030/clean-copy-ground-comparison-1440.png",
+        "sha256": "ee805b889a417d17744a614f7272a3ab6f9149bee0eb909b77d933e7e410e423",
+        "obtainedAtUtc": "2026-12-04T19:34:41.072270+00:00",
+        "sourceRevision": "fc67ac6a89b3c85c981005bcf68de840dac188a4 + wrapper SHA256 overlay + empty local Git boundary",
+        "context": {
+          "url": "http://127.0.0.1:5173/",
+          "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1440,
+            "height": 844
+          },
+          "dpr": 1,
+          "zoom": 1,
+          "overflow": false,
+          "query": {
+            "tripType": "ROUND_TRIP",
+            "origins": [
+              "OPO",
+              "SCQ"
+            ],
+            "destination": "MAD",
+            "outboundDate": "2027-02-10",
+            "returnDate": "2027-02-17"
+          },
+          "dataset": "Versión demo demo-v1 · Evaluación simulada 01/01/2027 · 00:00:00Z UTC.",
+          "filters": "Aplicados a estos resultados\n\nSin filtros adicionales.\n\nMenor duración · 20 resultados por página.",
+          "selected": [
+            "select-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378",
+            "select-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df"
+          ],
+          "details": [
+            {
+              "id": "demo-scenarios",
+              "summary": "Explora Airwise · 3 escenarios demo",
+              "open": true
+            },
+            {
+              "id": "",
+              "summary": "Prueba el efecto de tus estimaciones",
+              "open": false
+            },
+            {
+              "id": "demo-scenario-states",
+              "summary": "Otros estados de la demo",
+              "open": false
+            },
+            {
+              "id": "",
+              "summary": "Filtrar y ordenar\nTodos los resultados, no solo esta página",
+              "open": true
+            },
+            {
+              "id": "",
+              "summary": "Ver itinerario y condiciones\nde la oferta b7b45378",
+              "open": false
+            },
+            {
+              "id": "",
+              "summary": "Ver itinerario y condiciones\nde la oferta 577b08df",
+              "open": false
+            },
+            {
+              "id": "",
+              "summary": "Procedencia y estado por origen",
+              "open": false
+            },
+            {
+              "id": "",
+              "summary": "Ver procedencia y cobertura de la observación",
+              "open": false
+            },
+            {
+              "id": "",
+              "summary": "Referencias de las alternativas seleccionadas",
+              "open": false
+            },
+            {
+              "id": "",
+              "summary": "Condiciones que definen este grupo",
+              "open": false
+            }
+          ],
+          "estimates": [
+            {
+              "id": "estimate-of_6243f8bd1c7b49e805e68b4bfb78b1e9407a6e1331d24c52c21163c0b7b45378-ORIGIN_GROUND_OUTBOUND",
+              "value": "0"
+            },
+            {
+              "id": "estimate-of_d76f2960d8421d80e8407e0484e0aae160d30b4fb644a688b3f204da577b08df-ORIGIN_GROUND_OUTBOUND",
+              "value": "40"
+            }
+          ],
+          "text": "Saltar al contenido\n↗\nairwise\n.\nBuscar\nResultados\nComparar\n●\nModo demo\n\nVUELA CON CRITERIO\n\nMás alternativas.\nMejores decisiones.\n\nCompara aeropuertos de salida y entiende cada opción antes de decidir.\n\nDemo con datos sintéticos.\nSin reservas ni disponibilidad real. Precios y tiempos simulados, evaluados con el reloj fijo del dataset, no con la fecha actual.\n\n01 / BUSCA TU VIAJE\n\nTu viaje, con más perspectiva.\n1 adulto · Turista\n\nCalendario simulado: 01/01/2027 — 31/12/2027. Solo los escenarios con datos devolverán alternativas.\n\nExplora Airwise · 3 escenarios demo\n\nConsultas preparadas con datos sintéticos. Carga una, revisa los campos y pulsa «Buscar vuelos». No se busca ni se seleccionan ofertas automáticamente.\n\nEmpieza con un vuelo de ida\n\nOPO → MAD\n\nSolo ida · 10/02/2027\n\nUna ruta sencilla para conocer el itinerario, su precio y las condiciones que faltan por confirmar.\n\nCargar escenario\n↗\nCompara aeropuertos y traslados\nEn el formulario\n\nOPO + SCQ → MAD\n\nIda y vuelta · 10/02/2027 — 17/02/2027\n\nBusca desde Oporto y Santiago. Después, compara vuelos y añade tus propias estimaciones para llegar al aeropuerto.\n\nPrueba el efecto de tus estimaciones\nCargar escenario\n↗\nExplora precios y conexiones\n\nOPO → MAD\n\nSolo ida · 12/02/2027\n\nPrueba filtros y ordenación con distintas duraciones, conexiones y monedas. Compara solo alternativas compatibles.\n\nCargar escenario\n↗\nOtros estados de la demo\nCriterios de búsqueda\nTipo de viaje\nSolo ida\nIda y vuelta\nAeropuertos de origen (obligatorio)\n\nCompara entre 1 y 3 aeropuertos concretos. No se amplían ciudades automáticamente.\n\nBCN\nBarcelona\nMAD\nMadrid\nOPO\nPorto\nSCQ\nSantiago de Compostela\nAeropuerto de destino (obligatorio)\nElige un destino\nBCN · Barcelona\nMAD · Madrid\nOPO · Porto\nSCQ · Santiago de Compostela\nFecha de ida (obligatorio)\nFecha de vuelta (obligatorio)\nBuscar vuelos\n↗\nCargar ejemplo demo\nSin reservas. Sin disponibilidad real.\n\n02 / ENTIENDE CADA OPCIÓN\n\nResultados de tu búsqueda\nDEMO · Completa\n\nAplicados a estos resultados\n\nSin filtros adicionales.\n\nMenor duración · 20 resultados por página.\n\nFiltrar y ordenar\nTodos los resultados, no solo esta página\n\nLos cambios se envían solo al aplicar o restablecer.\n\nFiltros y ordenación\nOrigen de las ofertas\nOPO\nSCQ\n\nSin selección: todos.\n\nAerolíneas\nD1\nD2\n\nComercializadora u operadora.\n\nConexiones máximas\nCualquiera\nSin conexiones\n1\n2\n3\n4\n5\n6\nDuración máxima (minutos)\nMoneda del precio\nTodas, sin conversión\nEUR\nUSD\nPrecio máximo\n\nOpcional. Usa punto decimal y elige moneda; vacío significa sin límite.\n\nPresentación de resultados\nOrdenar por\nOrden predeterminado\nPrecio dentro de cada grupo compatible\nMenor duración\nMenos conexiones\nResultados por página\n2\n5\n10\n20\n50\nAplicar filtros\nRestablecer filtros\n\n2 alternativas de 2 antes de aplicar filtros · Página 1\n\n2 ofertas visibles en esta página · Sin conversión de monedas.\n\nVer selección (2/4)\n\nSelecciona de 2 a 4 ofertas para compararlas con contexto. Datos demo sintéticos, sin disponibilidad ni reserva real.\n\nSCQ → MAD\n· Oferta b7b45378\nDEMO · Datos sintéticos\nIDA\nSalida:\n10:00\nSCQ\nSantiago de Compostela\n10/02/2027\n1 h 0 min\n→\nSin conexiones\nLlegada:\n11:00\nMAD\nMadrid-Barajas\n10/02/2027\nVUELTA\nSalida:\n18:00\nMAD\nMadrid-Barajas\n17/02/2027\n1 h 0 min\n→\nSin conexiones\nLlegada:\n19:00\nSCQ\nSantiago de Compostela\n17/02/2027\n\nDuración de vuelo total: 2 h 0 min · 0 conexiones. Excluye estancia y transporte terrestre.\n\n110,00 EUR\n\nItinerario completo · 1 adulto · Importe del grupo\n\nResultado reciente de búsqueda\n\nVigente en el escenario simulado\n\nImpuestos: Incluido\n\nSeleccionar oferta\nb7b45378\n\nSeleccionada · Desmarca para quitar\n\nVer itinerario y condiciones\nde la oferta b7b45378\nOPO → MAD\n· Oferta 577b08df\nDEMO · Datos sintéticos\nIDA\nSalida:\n09:00\nOPO\nPorto\n10/02/2027\n1 h 10 min\n→\nSin conexiones\nLlegada:\n11:10\nMAD\nMadrid-Barajas\n10/02/2027\nVUELTA\nSalida:\n18:00\nMAD\nMadrid-Barajas\n17/02/2027\n1 h 10 min\n→\nSin conexiones\nLlegada:\n18:10\nOPO\nPorto\n17/02/2027\n\nDuración de vuelo total: 2 h 20 min · 0 conexiones. Excluye estancia y transporte terrestre.\n\n100,00 EUR\n\nItinerario completo · 1 adulto · Importe del grupo\n\nResultado reciente de búsqueda\n\nVigente en el escenario simulado\n\nImpuestos: Incluido\n\nSeleccionar oferta\n577b08df\n\nSeleccionada · Desmarca para quitar\n\nVer itinerario y condiciones\nde la oferta 577b08df\nProcedencia y estado por origen\nInformación de equipaje desconocida\nObservación sin itinerario completo\nCobertura del precio incompleta o desconocida\nObservaciones de precio, sin itinerario completo\n\nSon evidencias separadas. No pueden seleccionarse ni prueban un viaje completo o disponibilidad real.\n\nDEMO · Observación\nOPO → MAD\n\n10/02/2027 — 17/02/2027\n\n45,00 EUR\n\nPrecio observado en caché\n\nVer procedencia y cobertura de la observación\n\n03 / DECIDE CON CONTEXTO\n\nCompara tus alternativas\nDe 2 a 4 ofertas\nTu selección para comparar\nDEMO · 1 adulto · Turista\n\n2 de 4 alternativas seleccionadas\n\nSe conservan al filtrar y cambiar de página. Cambiar la búsqueda o la versión inicia una selección nueva.\n\nSCQ → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n110,00 EUR\n2 h 0 min · 0 conexiones\n\nItinerario completo\n\nOPO → MAD\nQuitar\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\n100,00 EUR\n2 h 20 min · 0 conexiones\n\nItinerario completo\n\nReferencias de las alternativas seleccionadas\n¿Qué quieres priorizar?\nPreferencias de comparación\nCriterio de comparación\nPrecio del vuelo\nDuración de vuelo\nNúmero de conexiones\nSubtotal conocido con estimaciones\n\nCompara el vuelo y los componentes terrestres que marques, con tus estimaciones. El subtotal no es el coste final del viaje.\n\nÚltima respuesta válida: Subtotal conocido con estimaciones.\n\nTus estimaciones de transporte terrestre\nComponentes terrestres requeridos\n\nMarca qué componentes quieres comparar. Importes del grupo de 1 adulto aportados por ti: vacío significa desconocido; escribe 0 solo si esa es tu estimación. No son tarifas investigadas.\n\nTraslado al aeropuerto de ida\nTraslado desde el aeropuerto de regreso\nSCQ → MAD\n· b7b45378\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027 · Vuelo: 110,00 EUR\n\nTraslado al aeropuerto de ida\n· b7b45378\nMoneda\n· Traslado al aeropuerto de ida · b7b45378\nEUR\nUSD\nOPO → MAD\n· 577b08df\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027 · Vuelo: 100,00 EUR\n\nTraslado al aeropuerto de ida\n· 577b08df\nMoneda\n· Traslado al aeropuerto de ida · 577b08df\nEUR\nUSD\n\nDecimal con punto, máximo 1.000.000 por componente y en la moneda de la alternativa. Tus estimaciones son transitorias; no se guarda información personal. El servidor calcula el subtotal; equipaje y otros costes desconocidos siguen desconocidos.\n\nComparar selección\n↗\n\nRESULTADO DEL SERVIDOR\n\nCriterio utilizado: Subtotal conocido con estimaciones\nDEMO · Datos sintéticos\n\nCompara el vuelo y los componentes terrestres que marques, con tus estimaciones. El subtotal no es el coste final del viaje.\n\nClasificación del servidor por grupos compatibles. No existe un ganador global entre monedas, evidencias o condiciones diferentes. Una recomendación solo se refiere a las alternativas evaluables del grupo.\n\nInformación de equipaje desconocida\nGrupo compatible 1\nEUR · DEMO\n\nCriterio: Subtotal conocido con estimaciones\n\nResultado reciente de búsqueda · Itinerario completo · Grupo de 1 adulto · Impuestos: Incluido\n\nClasificación completa dentro del grupo.\n\n#1\nRango en el grupo\nSCQ → MAD\n· b7b45378\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nSubtotal de componentes seleccionados con estimaciones\n110,00 EUR\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n0,00 EUR\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes.\n\n#2\nRango en el grupo\nOPO → MAD\n· 577b08df\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nSubtotal de componentes seleccionados con estimaciones\n140,00 EUR\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n40,00 EUR\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes.\n\nCondiciones que definen este grupo\nairwise\n.\n\nComparar mejor empieza por saber qué conocemos.\n\nDemo de portfolio · Sin compra, reserva ni datos en tiempo real.\n\nComparación completada en 1 grupo compatible."
+        }
+      }
+    ],
+    "priceRows": [
+      {
+        "title": "OPO → MAD\n· 577b08df",
+        "text": "#1\nRango en el grupo\nOPO → MAD\n· 577b08df\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0",
+        "recommended": true
+      },
+      {
+        "title": "SCQ → MAD\n· b7b45378",
+        "text": "#2\nRango en el grupo\nSCQ → MAD\n· b7b45378\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0",
+        "recommended": false
+      }
+    ],
+    "groundRows": [
+      {
+        "title": "SCQ → MAD\n· b7b45378",
+        "text": "#1\nRango en el grupo\nSCQ → MAD\n· b7b45378\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nRecomendada entre las alternativas evaluables de este grupo\n\nSubtotal de componentes seleccionados con estimaciones\n110,00 EUR\nPrecio de vuelo\n110,00 EUR\nDuración de vuelo\n2 h 0 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n0,00 EUR\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes.",
+        "recommended": true
+      },
+      {
+        "title": "OPO → MAD\n· 577b08df",
+        "text": "#2\nRango en el grupo\nOPO → MAD\n· 577b08df\n\nIda y vuelta · Ida 10/02/2027 · Vuelta 17/02/2027\n\nSubtotal de componentes seleccionados con estimaciones\n140,00 EUR\nPrecio de vuelo\n100,00 EUR\nDuración de vuelo\n2 h 20 min\nConexiones\n0\nEstimaciones incluidas en la comparación\nTraslado al aeropuerto de ida\n40,00 EUR\n\nEstimaciones manuales de usuario para el grupo de 1 adulto. Este subtotal no acredita el coste final: pueden faltar equipaje, servicios u otros componentes.",
+        "recommended": false
+      }
+    ]
+  },
+  "sizesAfterResolution": {
+    "isolated/repository": {
+      "files": 2880,
+      "bytes": 101680741
+    },
+    "isolated/wrapper": {
+      "files": 113,
+      "bytes": 11784219
+    },
+    "isolated/npm-cache": {
+      "files": 211,
+      "bytes": 38491025
+    },
+    "copy/frontend/node_modules": {
+      "files": 4052,
+      "bytes": 129941057
+    }
+  },
+  "securitySkill": {
+    "origin": "Global local installation security-audit/SKILL.md",
+    "sha256": "2a68ab5531dfccedac2b054e0814f2b6517daae9887b3ee40afcc5d8a7063c3a",
+    "semanticVersion": "Not declared",
+    "scope": "Guidance only: dependency origins, integrity, isolated build boundary, evidence and limits. No integral audit or official validators."
+  },
+  "limitations": [
+    "Not a remote clone or unchanged HEAD: controlled exported source plus explicit wrapper property overlay",
+    "No Linux/macOS current execution or CI remote run",
+    "No OS network blockade/traffic capture; offline manager flags are not that guarantee",
+    "Official Apache HTTPS SHA512 plus exact ZIP verification; no PGP signature verification",
+    "Git boundary added only in controlled copy after inherited-ignore lint failure; no user index/commits/remotes",
+    "Ordinary suite skips one opt-in integration; it passes separately via verify-ui",
+    "No production deployment/publication/security audit completion"
+  ],
+  "cleanup": {
+    "date": "2026-12-06",
+    "removedDirectories": [
+      "copy",
+      "isolated",
+      "negative-copy",
+      "negative-isolated",
+      "git-empty-template"
+    ],
+    "removedFiles": [
+      "source-head.zip",
+      "distribution-proof/apache-maven-3.10.0-bin.zip"
+    ],
+    "filesRemoved": 8831,
+    "logicalBytesRemoved": 377005595,
+    "scope": "Only AIR030-created source copies, dependency caches and distribution archives",
+    "retained": [
+      "baseline/copy input hashes",
+      "command logs including initial lint failure and negative checksum test",
+      "official digest proof and checksum text",
+      "QA/DevOps diagnoses and accepted target decision",
+      "public report/manifest and two screenshots"
+    ],
+    "originalWorkspaceTargetUntouchedByCleanup": true,
+    "userCachesNodeModulesAndAIR023024Untouched": true
+  },
+  "preservation": {
+    "date": "2026-12-06",
+    "choice": "Conservar el target y cerrar con la salvedad (recomendado)",
+    "authorizationScope": "Keep current original target without restoring/deleting/recompiling it; close AIR030 with documented byte-preservation exception",
+    "originalTargetMutatedByTaskCommands": false,
+    "originalTargetBytesUnchanged": false,
+    "baselineRuntimeFiles": 9165,
+    "identicalRuntimeFiles": 8931,
+    "compiledEntriesDifferentOrAbsent": 234,
+    "absentSyntheticHelpers": 6,
+    "directWriterForensicallyConfirmed": false,
+    "compilerPattern": "ECJ/JDT enum switch tables; original sources unchanged",
+    "publicProtectedApiDifferences": 0,
+    "controlledMavenClassesMatchingOriginalBaseline": 234
+  },
+  "diagnosisDate": "2026-12-06",
+  "closureDate": "2026-12-06",
+  "deliveryChecks": {
+    "mode": "after-cleanup",
+    "result": "PASS with explicitly accepted compiled-target exception",
+    "sourceBaselineFiles": 327,
+    "protectedSourceFilesUnchanged": 314,
+    "runtimeFilesUnchanged": 8931,
+    "runtimeApprovedDifferences": 234,
+    "runtimeMissingSyntheticHelpers": 6,
+    "unqualifiedRuntimeImmutability": false,
+    "originalTargetRestoredOrRebuiltByTask": false,
+    "controlledCopySourceInputs": 327,
+    "photos": 2,
+    "HEADAndUserIndexUnchanged": true,
+    "portsReleased": true,
+    "documentValidatorExit": 0,
+    "diffCheckExit": 0,
+    "limitedSensitivePatternScan": "No new matches; historical VALIDATION paths retained"
+  },
+  "nextIncrement": {
+    "id": "AIR-032",
+    "improvement": "IMP-016",
+    "state": "Propuesta",
+    "implemented": false
+  }
+}
